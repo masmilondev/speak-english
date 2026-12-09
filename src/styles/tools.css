@@ -1,0 +1,315 @@
+/*
+  Tool screens: tools hub, emergency phrases, ইশ্ খাতা, meeting prep, role-plays, recordings,
+  method, settings. Widgets live in src/components/tools/. Settings and long-read styles are in
+  tools-pages.css.
+*/
+
+@import url("./tools-pages.css");
+
+/* Shared pieces */
+
+.tool-lead {
+  font-size: var(--text-md);
+}
+
+.tool-section > h2 {
+  scroll-margin-top: var(--s4);
+}
+
+.tool-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s5);
+}
+
+.tool-form__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.field > .tool-form__actions {
+  margin-top: var(--s2);
+}
+
+.tool-fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tool-fieldset > legend {
+  padding: 0;
+  margin-bottom: var(--s1);
+}
+
+.tool-fieldset > .field__hint {
+  margin-top: calc(-1 * var(--s2));
+}
+
+.tool-error {
+  color: var(--margin);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.field__input[aria-invalid="true"] {
+  border-color: var(--margin);
+}
+
+.tool-status {
+  font-size: var(--text-sm);
+}
+
+.tool-status--error {
+  color: var(--margin);
+  font-weight: 500;
+}
+
+.tool-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s2);
+  padding: var(--s3);
+  border-radius: var(--radius-control);
+  background: var(--pen-wash);
+}
+
+.tool-steps {
+  padding-left: var(--s5);
+  list-style-type: bengali;
+}
+
+.tool-steps > li + li {
+  margin-top: var(--s2);
+}
+
+.tool-steps > li::marker {
+  color: var(--pencil);
+}
+
+.tool-details > summary {
+  display: flex;
+  align-items: center;
+  gap: var(--s2);
+  min-height: var(--touch);
+  color: var(--pen);
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.tool-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.tool-details > summary > svg {
+  flex: none;
+  transition: transform 150ms var(--ease);
+}
+
+.tool-details[open] > summary > svg {
+  transform: rotate(90deg);
+}
+
+.tool-details__body {
+  padding-top: var(--s4);
+}
+
+/* Inline confirmation before deleting */
+
+.tool-confirm.is-open {
+  flex-basis: 100%;
+}
+
+.tool-confirm__panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+  padding: var(--s3);
+  border-left: 3px solid var(--margin);
+  border-radius: 0 var(--radius-sheet) var(--radius-sheet) 0;
+  background: var(--margin-wash);
+  scroll-margin-block: var(--s4) calc(var(--tabbar-height) + var(--s4) + env(safe-area-inset-bottom));
+}
+
+.tool-manage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--s2);
+  flex-basis: 100%;
+  padding-top: var(--s2);
+}
+
+/* Tools hub */
+
+.hub-list > :first-child {
+  border-top: 0;
+}
+
+.hub-row {
+  padding-block: var(--s3);
+}
+
+.hub-row__title {
+  display: block;
+  font-weight: 600;
+}
+
+.hub-row__about {
+  display: block;
+  color: var(--pencil);
+  font-size: var(--text-sm);
+  line-height: var(--leading-tight);
+}
+
+.hub-row > svg {
+  flex: none;
+  color: var(--pencil);
+}
+
+/* Emergency phrases */
+
+.toolkit-jumps {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin: calc(-1 * var(--s3)) calc(-1 * var(--s4)) var(--s5);
+  padding: var(--s2) var(--s4);
+  overflow-x: auto;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+  scrollbar-width: thin;
+}
+
+.toolkit-jumps__list {
+  display: flex;
+  gap: var(--s2);
+  width: max-content;
+}
+
+.toolkit-jump {
+  min-height: var(--touch);
+  padding-inline: var(--s4);
+  border: 0;
+  font-weight: 500;
+}
+
+.toolkit-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+}
+
+.toolkit-group__title {
+  scroll-margin-top: 5rem;
+}
+
+.toolkit-group > .ruled-list {
+  margin-top: var(--s2);
+}
+
+.phrase {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  padding: var(--s3) var(--s1);
+}
+
+.phrase__en {
+  color: var(--pen);
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  line-height: var(--leading-tight);
+  overflow-wrap: anywhere;
+}
+
+.phrase__bn {
+  margin-top: var(--s1);
+  color: var(--ink);
+  font-size: var(--text-sm);
+}
+
+/* Meeting prep */
+
+.tool-details.card > summary {
+  margin: calc(-1 * var(--s2)) 0;
+}
+
+.meeting-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.meeting-card__title {
+  font-size: var(--text-lg);
+  overflow-wrap: anywhere;
+}
+
+.meeting-card h4 {
+  margin: var(--s2) 0 0;
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.meeting-card .tool-confirm {
+  align-self: flex-start;
+}
+
+/* Role-plays */
+
+.roleplay {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s2);
+  padding-block: var(--s5);
+}
+
+.roleplay__title {
+  font-size: var(--text-lg);
+}
+
+.roleplay > .tool-details {
+  align-self: stretch;
+}
+
+.roleplay__prompt {
+  padding: var(--s3);
+  border-radius: var(--radius-sheet);
+  background: var(--paper-shade);
+  font-size: var(--text-sm);
+}
+
+/* Recordings */
+
+.recording-row {
+  padding: var(--s3) var(--s1);
+}
+
+.recording-row .grow {
+  flex-basis: 0;
+}
+
+.recording-row__label {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.recording-row .icon-btn.is-playing {
+  border-color: var(--pen);
+  background: var(--pen);
+  color: var(--paper);
+}
+
+.tool-confirm--compact .icon-btn {
+  color: var(--pencil);
+}

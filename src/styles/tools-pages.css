@@ -1,0 +1,127 @@
+/* Tool screens, part two: the method long read and the settings screen. Imported by tools.css. */
+
+/* Method */
+
+.method {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s6);
+}
+
+.method-contents {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s2);
+  padding-bottom: var(--s5);
+  border-bottom: 1px solid var(--rule);
+}
+
+.method-contents__title {
+  font-size: var(--text-lg);
+}
+
+.method-contents .tool-steps > li + li {
+  margin-top: 0;
+}
+
+.method-contents a {
+  display: inline-block;
+  padding-block: 0.625rem;
+}
+
+.method-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.method-section > h2 {
+  scroll-margin-top: var(--s4);
+}
+
+.method-points {
+  padding-left: var(--s5);
+  list-style-type: disc;
+}
+
+.method-points > li + li {
+  margin-top: var(--s2);
+}
+
+.method-points > li::marker {
+  color: var(--margin);
+}
+
+/* Settings */
+
+.settings-section {
+  padding-block: var(--s5);
+  border-top: 1px solid var(--rule);
+}
+
+.settings-section:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.settings-section > * + * {
+  margin-top: var(--s5);
+}
+
+.settings-section > .tool-status:empty {
+  margin-top: 0;
+}
+
+.settings-section h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  min-height: var(--touch);
+  padding: var(--s3);
+  border: 1.5px solid var(--rule);
+  border-radius: var(--radius-control);
+  background: var(--sheet);
+  cursor: pointer;
+}
+
+.choice:has(input:checked) {
+  border-color: var(--pen);
+  background: var(--pen-wash);
+}
+
+.choice > input {
+  flex: none;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin: 0.2rem 0 0;
+  accent-color: var(--pen);
+}
+
+.choice__title {
+  display: block;
+  font-weight: 600;
+}
+
+.choice__about {
+  display: block;
+  color: var(--pencil);
+  font-size: var(--text-sm);
+}
+
+.tool-range {
+  width: 100%;
+  min-height: var(--touch);
+  margin: 0;
+  accent-color: var(--pen);
+}
+
+.tool-range__value {
+  color: var(--pen);
+  font-weight: 600;
+}
