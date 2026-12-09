@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "bolo-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/dev-server.mjs"],
+      "port": 4173
+    },
+    {
+      "name": "bolo-dist",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/dev-server.mjs", "--root", "dist", "--port", "4174"],
+      "port": 4174
+    }
+  ]
+}

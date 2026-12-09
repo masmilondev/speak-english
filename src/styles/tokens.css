@@ -1,0 +1,65 @@
+/*
+  The look is a school exercise book: paper, pale blue ruling, a red margin line, ballpoint blue ink.
+  Use these tokens everywhere. Do not add colours or font families in screen stylesheets.
+*/
+
+:root {
+  color-scheme: light;
+
+  /* Paper and ink */
+  --paper: #fbf9f3;
+  --paper-shade: #f1ede1;
+  --sheet: #ffffff;
+  --rule: #c5d3e8;
+  --ink: #1c2333;
+  --pencil: #5d6472;
+  --pen: #1f3fb5;
+  --pen-pressed: #17308c;
+  --pen-wash: #e9eefb;
+  --margin: #d9463d;
+  --margin-wash: #fbe9e7;
+  --marker: #ffe45c;
+  --tick: #1b7f4b;
+  --tick-wash: #e3f3ea;
+
+  /* Type */
+  --font-display: "Tiro Bangla", "Noto Serif Bengali", Georgia, serif;
+  --font-body: "Anek Bangla", "Noto Sans Bengali", "Kohinoor Bangla", system-ui, sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.375rem;
+
+  --leading-tight: 1.3;
+  --leading-body: 1.65;
+
+  /* Space, on a 4px step */
+  --s1: 0.25rem;
+  --s2: 0.5rem;
+  --s3: 0.75rem;
+  --s4: 1rem;
+  --s5: 1.5rem;
+  --s6: 2rem;
+  --s7: 3rem;
+  --s8: 4rem;
+
+  /* Shape */
+  --radius-sheet: 6px;
+  --radius-control: 12px;
+  --radius-pill: 999px;
+  --shadow-sheet: 0 1px 0 rgb(28 35 51 / 0.1), 0 10px 22px -14px rgb(28 35 51 / 0.35);
+  --shadow-raised: 0 2px 0 rgb(28 35 51 / 0.12), 0 14px 28px -14px rgb(28 35 51 / 0.4);
+
+  /* Layout */
+  --page-width: 34rem;
+  --tabbar-height: 4rem;
+  --touch: 3rem;
+  --sheet-line: 2.5rem;
+  --sheet-gutter: 2.75rem;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
