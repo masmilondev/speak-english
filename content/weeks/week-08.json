@@ -1,0 +1,333 @@
+{
+  "week": 8,
+  "lessons": [
+    {
+      "id": "w08d1",
+      "title": "টেকনিক্যাল কথা সহজ করে বলা",
+      "titleEn": "Explaining technical things simply",
+      "goal": "তুমি একটা টেকনিক্যাল বিষয় দৈনন্দিন জীবনের একটা তুলনা দিয়ে এমনভাবে বলতে পারবে যে একজন দোকানদারও বোঝে।",
+      "idea": {
+        "title": "কঠিন শব্দ না, চেনা তুলনা",
+        "body": [
+          "আমরা যারা টেকনিক্যাল কাজ করি, ভাবি কঠিন শব্দ বললে বেশি জানা লোক মনে হবে। আসলে ক্লায়েন্ট না বুঝে চুপচাপ মাথা নাড়ে, আর মনে মনে দূরে সরে যায়। তার উপর কঠিন শব্দ ইংরেজিতে বলতে গিয়ে তুমি নিজেও আটকে যাও।",
+          "উপায় হলো দোকান, বাড়ি, রেস্টুরেন্টের মতো চেনা জিনিসের সাথে তুলনা। ডোমেইন হলো দোকানের ঠিকানা, হোস্টিং হলো দোকানের ভাড়া, API হলো রেস্টুরেন্টের ওয়েটার। \"Think of it like…\" বলে তুলনাটা দাও, তারপর এক বাক্যে বলো এতে ক্লায়েন্টের কী লাভ।",
+          "তুলনার পরে থেমে জিজ্ঞেস করো: \"Does that make sense so far?\" উত্তর শুনে বুঝবে তুলনাটা কাজ করেছে কি না। না করলে একই কথা আরও জোরে বলো না, আরেকটা তুলনা দাও।"
+        ]
+      },
+      "chunks": [
+        { "en": "Does that make sense so far?", "bn": "এ পর্যন্ত কি বোঝা যাচ্ছে?", "note": "তুলনা দেওয়ার পর থেমে এটা জিজ্ঞেস করো।" },
+        { "en": "Let me put it another way.", "bn": "অন্যভাবে বলি।", "note": "প্রথম তুলনা কাজ না করলে এটা বলে আরেকটা তুলনা দাও।" },
+        { "en": "In simple terms, a domain is your website's address.", "bn": "সহজ করে বললে, ডোমেইন হলো আপনার ওয়েবসাইটের ঠিকানা।", "note": "\"In simple terms\" শুনে ক্লায়েন্ট বোঝে, এবার সহজ কথা আসছে।" },
+        { "en": "Think of hosting like renting a shop for your website.", "bn": "হোস্টিংকে ভাবুন আপনার ওয়েবসাইটের জন্য একটা দোকান ভাড়া নেওয়ার মতো।" },
+        { "en": "What this means for you is that your pages will load faster.", "bn": "আপনার জন্য এর মানে হলো, পেজগুলো আরও দ্রুত খুলবে।", "note": "তুলনার পরে ক্লায়েন্টের লাভটা বলো। ক্লায়েন্ট আসলে এটাই শুনতে চায়।" },
+        { "en": "The easy way to understand an API is to think of a waiter.", "bn": "API সহজে বোঝার উপায় হলো একজন ওয়েটারের কথা ভাবা।", "note": "ওয়েটার অর্ডার রান্নাঘরে নিয়ে যায়, খাবার ফেরত আনে। API-ও দুটো সিস্টেমের মাঝে এভাবে কাজ করে।" }
+      ],
+      "dialogue": {
+        "setting": "একজন বেকারি মালিক বুঝতে পারছেন না ডোমেইন আর হোস্টিংয়ের জন্য আলাদা টাকা কেন দিতে হবে।",
+        "otherName": "Sarah",
+        "otherRole": "বেকারির মালিক",
+        "lines": [
+          { "who": "other", "en": "I don't understand. Why do I pay for a domain and hosting separately?", "bn": "বুঝলাম না। ডোমেইন আর হোস্টিংয়ের জন্য আলাদা করে টাকা দিতে হবে কেন?" },
+          { "who": "you", "en": "Good question. In simple terms, a domain is your website's address. It's the name people type to find you.", "bn": "ভালো প্রশ্ন। সহজ করে বললে, ডোমেইন হলো আপনার ওয়েবসাইটের ঠিকানা। মানুষ আপনাকে খুঁজতে যে নামটা টাইপ করে, সেটা।" },
+          { "who": "other", "en": "Okay. And what's hosting?", "bn": "আচ্ছা। আর হোস্টিং কী?" },
+          { "who": "you", "en": "Think of hosting like renting a shop for your website. The address tells people where to go, and the shop is where everything is kept.", "bn": "হোস্টিংকে ভাবুন আপনার ওয়েবসাইটের জন্য একটা দোকান ভাড়া নেওয়ার মতো। ঠিকানা বলে দেয় কোথায় যেতে হবে, আর দোকানে সব জিনিস রাখা থাকে।" },
+          { "who": "other", "en": "Oh, I see. So the domain is the address, and hosting is the rent.", "bn": "ও, বুঝেছি। তাহলে ডোমেইন হলো ঠিকানা, আর হোস্টিং হলো ভাড়া।" },
+          { "who": "you", "en": "Exactly. Does that make sense so far?", "bn": "একদম। এ পর্যন্ত কি বোঝা যাচ্ছে?" },
+          { "who": "other", "en": "Yes, much clearer. But why did you suggest the more expensive hosting plan?", "bn": "হ্যাঁ, এখন অনেক পরিষ্কার। কিন্তু আপনি বেশি দামের হোস্টিং প্ল্যানটা কেন বললেন?" },
+          { "who": "you", "en": "It runs on a faster server. What this means for you is that your pages will load faster, even when many people visit.", "bn": "ওটা আরও দ্রুত সার্ভারে চলে। আপনার জন্য এর মানে হলো, অনেক মানুষ একসাথে এলেও পেজগুলো দ্রুত খুলবে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন দোকান মালিককে তিনটা জিনিস চেনা তুলনা দিয়ে বোঝাও: ডোমেইন, হোস্টিং আর API। প্রতিটার পরে বলো এতে ওর কী লাভ, আর মাঝে একবার জিজ্ঞেস করো ও বুঝতে পারছে কি না।",
+        "frame": [
+          "In simple terms, …",
+          "Think of it like …",
+          "The easy way to understand this is …",
+          "What this means for you is …"
+        ],
+        "seconds": 180,
+        "sample": "Let me explain three words you'll hear from me. First, the domain. In simple terms, a domain is your website's address. It's the name people type to find you. Second, hosting. Think of it like renting a shop for your website. The address tells people where to go, and the shop is where your website is kept. A better shop means a faster website. Does that make sense so far? Third, an API. The easy way to understand this is to think of a waiter. The waiter takes your order to the kitchen and brings back your food. An API does the same job between two systems, like your website and a payment service. What this means for you is that your website can take payments safely."
+      },
+      "mission": "তোমার কাজের একটা টেকনিক্যাল শব্দ বেছে নাও, যেমন সার্ভার বা ডাটাবেস। দোকান বা বাড়ির সাথে একটা তুলনা বানাও, তারপর \"Think of it like…\" দিয়ে শুরু করে তিরিশ সেকেন্ড জোরে বলো।"
+    },
+    {
+      "id": "w08d2",
+      "title": "ওয়েবসাইট আর সফটওয়্যার নিয়ে কথা",
+      "titleEn": "Talking about websites and software",
+      "goal": "তুমি ফ্রন্ট এন্ড, ব্যাক এন্ড, ডাটাবেস, লগইন, মোবাইল-ফ্রেন্ডলি আর স্পিড, প্রতিটা এক বাক্যে সহজ করে বোঝাতে পারবে।",
+      "idea": {
+        "title": "প্রতিটা শব্দের জন্য একটা তৈরি বাক্য",
+        "body": [
+          "এই শব্দগুলো তুমি রোজ ব্যবহার করো, তাই ভাবো বোঝানো সহজ। কিন্তু ক্লায়েন্ট যখন জিজ্ঞেস করে \"What's a back end?\", তখন মাথায় একসাথে দশটা কথা আসে, আর মুখ দিয়ে একটাও বের হয় না। সমস্যাটা না জানার না, বেছে নিতে না পারার।",
+          "সমাধান হলো প্রতিটা শব্দের জন্য আগে থেকে একটা বাক্য ঠিক করে রাখা। একটাই, ছোট, আর ক্লায়েন্টের ব্যবসার ভাষায়। ফ্রন্ট এন্ড মানে কাস্টমার যা দেখে, ব্যাক এন্ড মানে পেছনে চলা কাজ। ক্লায়েন্ট আরও জানতে চাইলে তখন দ্বিতীয় বাক্য।",
+          "প্রতিটা ব্যাখ্যার সাথে ক্লায়েন্টের লাভটা জুড়ে দাও। মোবাইল-ফ্রেন্ডলি শুধু একটা ফিচার না, এর মানে ফোন থেকে আসা কাস্টমার বিরক্ত হয়ে চলে যাবে না। লাভের কথা শুনলে ক্লায়েন্ট শব্দটাও মনে রাখে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Mobile-friendly means it looks good on any phone.", "bn": "মোবাইল-ফ্রেন্ডলি মানে যেকোনো ফোনে সাইটটা সুন্দর দেখায়।", "note": "বেশিরভাগ কাস্টমার ফোন থেকে আসে, তাই এই লাইনটা প্রায় প্রতিটা কলে কাজে লাগবে।" },
+        { "en": "The front end is the part your customers see.", "bn": "ফ্রন্ট এন্ড হলো সেই অংশ, যেটা আপনার কাস্টমাররা দেখে।", "note": "স্ক্রিন শেয়ার করে দেখাতে দেখাতে বললে আরও সহজ।" },
+        { "en": "With a login, each customer sees only their own information.", "bn": "লগইন থাকলে প্রত্যেক কাস্টমার শুধু নিজের তথ্যই দেখতে পায়।" },
+        { "en": "The database is where all your customer details are stored.", "bn": "ডাটাবেস হলো সেই জায়গা, যেখানে আপনার সব কাস্টমারের তথ্য জমা থাকে।", "note": "চাইলে যোগ করো: \"It's like a very organized filing cabinet.\"" },
+        { "en": "The back end is the part that does the work in the background.", "bn": "ব্যাক এন্ড হলো সেই অংশ, যেটা পেছনে থেকে আসল কাজগুলো করে।", "note": "আরও জানতে চাইলে উদাহরণ দাও: অর্ডার সেভ করা, ইমেইল পাঠানো।" },
+        { "en": "Speed matters, because many people leave if a page takes more than three seconds to load.", "bn": "স্পিড জরুরি, কারণ পেজ খুলতে তিন সেকেন্ডের বেশি লাগলে অনেকেই চলে যায়।", "note": "সংখ্যা থাকলে কথা বিশ্বাসযোগ্য হয়। \"three seconds\"-এ জোর দাও।" }
+      ],
+      "dialogue": {
+        "setting": "একজন জিম মালিক জানতে চাইছেন তাঁর মেম্বারশিপ ওয়েবসাইট বানাতে ছয় সপ্তাহ কেন লাগবে।",
+        "otherName": "Chen",
+        "otherRole": "জিমের মালিক",
+        "lines": [
+          { "who": "other", "en": "The design looks simple. Why will it take six weeks?", "bn": "ডিজাইনটা তো সহজ দেখাচ্ছে। তাহলে ছয় সপ্তাহ লাগবে কেন?" },
+          { "who": "you", "en": "Good question. The front end is the part your customers see. That's the simple part. The back end is the part that does the work in the background.", "bn": "ভালো প্রশ্ন। ফ্রন্ট এন্ড হলো সেই অংশ, যেটা আপনার কাস্টমাররা দেখে। ওটা সহজ অংশ। ব্যাক এন্ড হলো সেই অংশ, যেটা পেছনে থেকে আসল কাজগুলো করে।" },
+          { "who": "other", "en": "What kind of work?", "bn": "কী ধরনের কাজ?" },
+          { "who": "you", "en": "Things like saving class bookings and sending reminder emails. The database is where all your member details are stored.", "bn": "যেমন ক্লাসের বুকিং সেভ করা, রিমাইন্ডার ইমেইল পাঠানো। ডাটাবেস হলো সেই জায়গা, যেখানে আপনার সব মেম্বারের তথ্য জমা থাকে।" },
+          { "who": "other", "en": "And members will need to log in, right?", "bn": "আর মেম্বারদের তো লগইন করতে হবে, তাই না?" },
+          { "who": "you", "en": "Yes. With a login, each member sees only their own information. And the whole site will be mobile-friendly, so it looks good on any phone.", "bn": "হ্যাঁ। লগইন থাকলে প্রত্যেক মেম্বার শুধু নিজের তথ্যই দেখতে পায়। আর পুরো সাইটটা মোবাইল-ফ্রেন্ডলি হবে, তাই যেকোনো ফোনে সুন্দর দেখাবে।" },
+          { "who": "other", "en": "Okay, now I understand why it takes time.", "bn": "আচ্ছা, এখন বুঝলাম কেন সময় লাগবে।" },
+          { "who": "you", "en": "Thanks. I'll also keep it fast. Speed matters, because many people leave if a page takes more than three seconds to load.", "bn": "ধন্যবাদ। সাইটটা দ্রুতও রাখব। স্পিড জরুরি, কারণ পেজ খুলতে তিন সেকেন্ডের বেশি লাগলে অনেকেই চলে যায়।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্ট জানতে চাইছে তার অনলাইন দোকানের ওয়েবসাইটের ভেতরে কী কী থাকে। ফ্রন্ট এন্ড, ব্যাক এন্ড, ডাটাবেস, লগইন, মোবাইল-ফ্রেন্ডলি আর স্পিড, প্রতিটা এক-দুই বাক্যে বলো, সাথে ওর লাভটাও।",
+        "frame": [
+          "The front end is …",
+          "The back end is …",
+          "The database is …",
+          "Mobile-friendly means …",
+          "Speed matters, because …"
+        ],
+        "seconds": 180,
+        "sample": "Let me explain what's inside your online shop. The front end is the part your customers see, like the product pages and the cart. The back end is the part that does the work in the background. It saves orders, updates stock and sends emails. The database is where all your customer details and orders are stored. It's like a very organized filing cabinet. With a login, each customer sees only their own information, so their details stay private. Mobile-friendly means the site looks good on any phone. This is important, because most online shoppers use their phones. And finally, speed matters, because many people leave if a page takes more than three seconds to load. So I'll keep the images light and the pages simple."
+      },
+      "mission": "তোমার বানানো কোনো ওয়েবসাইট ফোনে খোলো। স্ক্রিনের দিকে তাকিয়ে আজকের ছয়টা শব্দই একবার করে নিজের কথায় ইংরেজিতে বোঝাও। ফোনে রেকর্ড করে একবার শুনে দেখো।"
+    },
+    {
+      "id": "w08d3",
+      "title": "SEO বুঝিয়ে বলা",
+      "titleEn": "Explaining SEO and results",
+      "goal": "তুমি SEO কী, কেন কয়েক মাস লাগে, কেন গ্যারান্টি নেই আর মাসিক রিপোর্টের সংখ্যা কী বলছে, সৎভাবে সহজ ভাষায় বলতে পারবে।",
+      "idea": {
+        "title": "সৎ প্রত্যাশাই সবচেয়ে ভালো বিক্রি",
+        "body": [
+          "SEO-তে ক্লায়েন্ট হারানোর বড় কারণ খারাপ কাজ না, ভুল প্রত্যাশা। কাজ পাওয়ার লোভে শুরুতে \"first page in one month\" ধরনের কথা বললে তিন মাস পরে সেই কথাই তোমার বিরুদ্ধে যায়। আর সত্যি হলো, কেউই গুগলের প্রথম পাতার গ্যারান্টি দিতে পারে না।",
+          "শুরুতেই পরিষ্কার বলো: পরিষ্কার ফল দেখতে সাধারণত তিন থেকে ছয় মাস লাগে, আর নিশ্চয়তা নেই। তুলনাটা দাও: বিজ্ঞাপন হলো ভাড়া করা বিলবোর্ড, টাকা বন্ধ হলে লোক আসাও বন্ধ। SEO হলো নিজের জমিতে বাগান করা, সময় লাগে, কিন্তু ফল টিকে থাকে।",
+          "মাসিক রিপোর্ট বলার সময় সংখ্যার পাশে তার মানে বলো। \"Traffic went up by twenty percent\" বলেই থেমো না, বলো কতজন বেশি মানুষ এলো। সংখ্যা কমলে সেটাও লুকিয়ো না, কারণটা আর পরের মাসের পরিকল্পনা বলো।"
+        ]
+      },
+      "chunks": [
+        { "en": "A keyword is what people type into Google.", "bn": "কিওয়ার্ড হলো মানুষ গুগলে যা লিখে খোঁজে।", "note": "সাথে একটা উদাহরণ দাও, যেমন \"birthday cake near me\"।" },
+        { "en": "Traffic went up by twenty percent this month.", "bn": "এই মাসে ট্রাফিক বিশ শতাংশ বেড়েছে।", "note": "বাড়লে \"went up by\", কমলে \"went down by\"। সংখ্যার পরে \"percent\" বলতে ভুলো না।" },
+        { "en": "Ranking means how high your page shows up on Google.", "bn": "র‍্যাংকিং মানে গুগলে আপনার পেজটা কত উপরে দেখায়।" },
+        { "en": "That means about three hundred more people visited your site.", "bn": "মানে প্রায় তিনশো জন বেশি মানুষ আপনার সাইটে এসেছে।", "note": "শতাংশের পরে আসল সংখ্যাটা বলো। ক্লায়েন্ট এটাই বেশি মনে রাখে।" },
+        { "en": "SEO usually takes three to six months to show clear results.", "bn": "SEO-তে পরিষ্কার ফল দেখতে সাধারণত তিন থেকে ছয় মাস লাগে।", "note": "কাজ শুরুর আগেই বলো। পরে বললে অজুহাতের মতো শোনায়।" },
+        { "en": "Honestly, no one can guarantee a first-page ranking on Google.", "bn": "সত্যি বলতে, গুগলের প্রথম পাতায় আসার গ্যারান্টি কেউই দিতে পারে না।", "note": "guarantee-তে জোর শেষ অংশে: গ্যা-রান-টি।" }
+      ],
+      "dialogue": {
+        "setting": "তিন মাস SEO কাজের পর একজন অনলাইন চায়ের দোকানের মালিকের সাথে মাসিক রিপোর্ট নিয়ে কল।",
+        "otherName": "Emma",
+        "otherRole": "অনলাইন চায়ের দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "So, how did we do this month?", "bn": "তো, এই মাসে কেমন হলো?" },
+          { "who": "you", "en": "Good news. Traffic went up by twenty percent this month. That means about three hundred more people visited your site.", "bn": "ভালো খবর। এই মাসে ট্রাফিক বিশ শতাংশ বেড়েছে। মানে প্রায় তিনশো জন বেশি মানুষ আপনার সাইটে এসেছে।" },
+          { "who": "other", "en": "That's great. But we're still not on the first page for green tea, right?", "bn": "দারুণ। কিন্তু \"green tea\" লিখে খুঁজলে আমরা এখনো প্রথম পাতায় নেই, তাই না?" },
+          { "who": "you", "en": "Not yet. You're on page two now. In the beginning, you were on page five.", "bn": "এখনো না। এখন আপনি দ্বিতীয় পাতায় আছেন। শুরুতে ছিলেন পঞ্চম পাতায়।" },
+          { "who": "other", "en": "A friend told me another agency promised him first place in one month.", "bn": "এক বন্ধু বলল, আরেকটা এজেন্সি নাকি ওকে এক মাসে প্রথম জায়গার কথা দিয়েছে।" },
+          { "who": "you", "en": "Honestly, no one can guarantee a first-page ranking on Google. SEO usually takes three to six months to show clear results.", "bn": "সত্যি বলতে, গুগলের প্রথম পাতায় আসার গ্যারান্টি কেউই দিতে পারে না। SEO-তে পরিষ্কার ফল দেখতে সাধারণত তিন থেকে ছয় মাস লাগে।" },
+          { "who": "other", "en": "Okay, that makes sense. So what's the plan for next month?", "bn": "আচ্ছা, বুঝলাম। তাহলে আগামী মাসের পরিকল্পনা কী?" },
+          { "who": "you", "en": "I'll improve the green tea page and write two new articles on keywords your customers search for. I'll email you the full report today.", "bn": "\"green tea\" পেজটা আরও ভালো করব, আর আপনার কাস্টমাররা যেসব কিওয়ার্ড খোঁজে, সেগুলো নিয়ে দুটো নতুন লেখা লিখব। পুরো রিপোর্ট আজকেই ইমেইল করে দিচ্ছি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন নতুন ক্লায়েন্টকে SEO বোঝাও: কিওয়ার্ড, র‍্যাংকিং আর ট্রাফিক কী, কেন কয়েক মাস লাগে, আর কেন কেউ গ্যারান্টি দিতে পারে না। শেষে একটা মাসিক রিপোর্টের দুটো সংখ্যা জোরে পড়ে তার মানে বলো।",
+        "frame": [
+          "A keyword is …",
+          "Ranking means …",
+          "SEO usually takes …",
+          "Honestly, no one can …",
+          "Traffic went up by …"
+        ],
+        "seconds": 180,
+        "sample": "Let me explain how SEO works in simple terms. A keyword is what people type into Google, like green tea online. Ranking means how high your page shows up on Google for that keyword. Traffic is the number of people who visit your site. My job is to help your pages rank higher, so more of the right people find you. SEO usually takes three to six months to show clear results, because it takes time to build good content and for Google to notice it. Honestly, no one can guarantee a first-page ranking on Google. But good work makes it much more likely. Every month, I'll send you a short report. For example, traffic went up by twenty percent this month. That means about three hundred more people visited your site."
+      },
+      "mission": "Google Search Console বা যেকোনো রিপোর্ট থেকে দুটো সংখ্যা নাও, আর জোরে বলো: \"Traffic went up by… That means…\"। হাতে রিপোর্ট না থাকলে নিজে দুটো সংখ্যা বানিয়ে নিয়ে বলো।"
+    },
+    {
+      "id": "w08d4",
+      "title": "AI কী পারে, কী পারে না",
+      "titleEn": "What AI can and can't do",
+      "goal": "তুমি ক্লায়েন্টকে সৎভাবে বলতে পারবে AI কোন কাজে ভালো, কোথায় ভুল করে, আর কেন একজন মানুষকে দেখে নিতে হয়।",
+      "idea": {
+        "title": "AI নিয়ে বাড়িয়ে বললে পরে তোমাকেই সামলাতে হয়",
+        "body": [
+          "এখন অনেক ক্লায়েন্ট ভাবে AI সব পারে, আবার কেউ ভাবে কিছুই পারে না। দুটোই বিপদের। বাড়িয়ে বললে প্রথম ভুলটাতেই ক্লায়েন্টের রাগ এসে পড়বে তোমার উপর। আর ছোট করে বললে কাজটাই পাবে না।",
+          "একটা সহজ ছবি দাও: AI খুব দ্রুত কিন্তু নতুন একজন সহকারীর মতো। খসড়া লেখা, সাধারণ প্রশ্নের উত্তর, লম্বা লেখা ছোট করা, এসবে ভালো। কিন্তু মাঝে মাঝে খুব আত্মবিশ্বাসের সাথে ভুল কথা বলে। তাই দাম, রিফান্ড বা জরুরি কিছু কাস্টমারের কাছে যাওয়ার আগে একজন মানুষ দেখে নেয়।",
+          "AI-এর সীমাটা কাজ শুরুর আগেই বলো, আর বলো ভুল ধরার জন্য তুমি কী ব্যবস্থা রাখছ। ক্লায়েন্টের আস্থা আসে তোমার সততা থেকে, AI কত বুদ্ধিমান তা থেকে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "AI is very good at writing first drafts.", "bn": "প্রথম খসড়া লেখায় AI খুব ভালো।", "note": "draft মানে প্রথম লেখা, যেটা পরে কেউ দেখে ঠিক করে।" },
+        { "en": "That's why a person should check anything important.", "bn": "এই কারণেই জরুরি যেকোনো জিনিস একজন মানুষের দেখে নেওয়া উচিত।", "note": "important-এ জোর মাঝখানে: im-POR-tant।" },
+        { "en": "It can answer common customer questions any time of day.", "bn": "কাস্টমারদের সাধারণ প্রশ্নের উত্তর এটা দিনের যেকোনো সময় দিতে পারে।" },
+        { "en": "But it sometimes makes mistakes and sounds very sure about them.", "bn": "কিন্তু মাঝে মাঝে এটা ভুল করে, আর ভুলটাও খুব নিশ্চিত গলায় বলে।", "note": "এটা লুকিয়ো না। আগে বলে রাখলে পরে ভুল হলে ক্লায়েন্ট অবাক হয় না।" },
+        { "en": "It will save your team time, but it won't replace them.", "bn": "এতে আপনার টিমের সময় বাঁচবে, কিন্তু টিমের জায়গা এটা নেবে না।", "note": "won't বলো \"ওউন্ট\", want-এর মতো \"ওয়ান্ট\" না। নইলে মানে উল্টে যায়।" },
+        { "en": "Think of it like a fast new assistant whose work still needs checking.", "bn": "একে ভাবুন খুব দ্রুত কাজ করা একজন নতুন সহকারীর মতো, যার কাজ এখনো কাউকে দেখে দিতে হয়।", "note": "মানুষের সাথে তুলনা দিলে ক্লায়েন্ট AI-এর সীমা সহজে বোঝে।" }
+      ],
+      "dialogue": {
+        "setting": "একজন অনলাইন জুতার দোকানের মালিক চান একটা AI চ্যাটবট একাই সব কাস্টমার সাপোর্ট সামলাক।",
+        "otherName": "James",
+        "otherRole": "অনলাইন জুতার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "I want an AI chatbot that handles all customer support, so I don't need support staff.", "bn": "আমি এমন একটা AI চ্যাটবট চাই যেটা সব কাস্টমার সাপোর্ট সামলাবে, যাতে সাপোর্টের লোক রাখতে না হয়।" },
+          { "who": "you", "en": "AI can help a lot. It can answer common customer questions any time of day, like delivery times and sizes.", "bn": "AI অনেক সাহায্য করতে পারে। ডেলিভারি কবে বা কোন সাইজ, এমন সাধারণ প্রশ্নের উত্তর এটা দিনের যেকোনো সময় দিতে পারে।" },
+          { "who": "other", "en": "Great. So it can do everything?", "bn": "দারুণ। তাহলে তো সবই পারবে?" },
+          { "who": "you", "en": "Not everything. It sometimes makes mistakes and sounds very sure about them. That's why a person should check anything important, like refunds.", "bn": "সব না। মাঝে মাঝে এটা ভুল করে, আর ভুলটাও খুব নিশ্চিত গলায় বলে। এই কারণেই রিফান্ডের মতো জরুরি জিনিস একজন মানুষের দেখে নেওয়া উচিত।" },
+          { "who": "other", "en": "Hmm. And what happens when it doesn't know the answer?", "bn": "হুম। আর উত্তর না জানলে কী হবে?" },
+          { "who": "you", "en": "I'll set it up to pass the customer to your team. Think of it like a fast new assistant whose work still needs checking.", "bn": "আমি এমনভাবে সেট করব যাতে তখন কাস্টমারকে আপনার টিমের কাছে পাঠিয়ে দেয়। একে ভাবুন খুব দ্রুত কাজ করা একজন নতুন সহকারীর মতো, যার কাজ এখনো কাউকে দেখে দিতে হয়।" },
+          { "who": "other", "en": "Okay. So I still need my support person.", "bn": "আচ্ছা। তাহলে সাপোর্টের লোকটা আমার লাগবেই।" },
+          { "who": "you", "en": "Yes. It will save your team time, but it won't replace them.", "bn": "হ্যাঁ। এতে আপনার টিমের সময় বাঁচবে, কিন্তু টিমের জায়গা এটা নেবে না।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্ট ভাবছে AI তার সব কাজ করে দেবে। সৎভাবে বলো AI কী ভালো পারে, কোথায় ভুল করে, কেন মানুষকে দেখে নিতে হবে, আর বাস্তবে সে কী আশা করতে পারে।",
+        "frame": [
+          "AI is very good at …",
+          "But it sometimes …",
+          "That's why …",
+          "Think of it like …",
+          "So what you can expect is …"
+        ],
+        "seconds": 180,
+        "sample": "Let me be honest about what AI can and can't do. AI is very good at writing first drafts, making long documents shorter and answering common customer questions any time of day. But it sometimes makes mistakes and sounds very sure about them. It can give a wrong price or a wrong date in a very confident way. That's why a person should check anything important, like refunds, prices or legal text. Think of it like a fast new assistant whose work still needs checking. So what you can expect is this. The chatbot will handle the simple questions, and your team will handle the rest. It will save your team time, but it won't replace them. After the first month, we'll read the chats together and improve the answers."
+      },
+      "mission": "যেকোনো AI টুলকে এমন একটা প্রশ্ন করো যার উত্তর তুমি নিশ্চিত জানো, যেমন তোমার এলাকা বা কাজ নিয়ে। উত্তরে ভুল পেলে সেটা জোরে ইংরেজিতে বলো, তারপর এক লাইনে বলো কেন মানুষের দেখে নেওয়া দরকার।"
+    },
+    {
+      "id": "w08d5",
+      "title": "পরামর্শ দেওয়া",
+      "titleEn": "Making recommendations",
+      "goal": "ক্লায়েন্ট জানতে চাইলে কোনটা করা উচিত, তুমি একটা স্পষ্ট পরামর্শ, তার কারণ আর নিজের অভিজ্ঞতা থেকে একটা কথা বলতে পারবে।",
+      "idea": {
+        "title": "ক্লায়েন্ট তোমার মত চায়, বিকল্পের তালিকা না",
+        "body": [
+          "ক্লায়েন্ট \"What do you think?\" জিজ্ঞেস করলে আমরা প্রায়ই সব বিকল্প সমান করে সাজিয়ে দিই, আর সিদ্ধান্তটা ওর উপর ছেড়ে দিই। মনে হয় নিজের মত দিলে বেশি বলা হবে, বা ভুল হলে দায় নিতে হবে। কিন্তু ক্লায়েন্ট তোমাকে টাকা দিচ্ছে তোমার অভিজ্ঞতার জন্যই।",
+          "তিনটা অংশে বলো: একটা স্পষ্ট পরামর্শ, একটা কারণ, আর নিজের কাজ থেকে একটা ছোট অভিজ্ঞতা। \"I'd recommend… The reason is… In my experience…\" ব্যস। অভিজ্ঞতা শুধু সত্যিটাই বলো। শেষ সিদ্ধান্ত ক্লায়েন্টের, কিন্তু রাস্তাটা দেখাবে তুমি।",
+          "\"If I were you, I'd…\" লাইনটা খুব কাজের। এতে তুমি আদেশ দিচ্ছ না, নিজেকে ওর জায়গায় বসিয়ে বলছ। ক্লায়েন্ট এটাকে পরামর্শ হিসেবেই নেয়, চাপ হিসেবে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "I'd recommend starting with the website.", "bn": "আমার পরামর্শ হলো ওয়েবসাইট দিয়ে শুরু করা।", "note": "I'd মানে I would। মুখে সবসময় ছোট করে \"আইড\" বলো।" },
+        { "en": "It's your decision, of course, but that's what I'd do.", "bn": "সিদ্ধান্ত অবশ্যই আপনার, তবে আমি হলে এটাই করতাম।", "note": "শেষে এটা বললে ক্লায়েন্ট চাপ অনুভব করে না।" },
+        { "en": "If I were you, I'd leave the app for later.", "bn": "আমি আপনার জায়গায় থাকলে অ্যাপটা পরের জন্য রেখে দিতাম।", "note": "আদেশ না দিয়ে পরামর্শ দেওয়ার সবচেয়ে ভদ্র উপায়।" },
+        { "en": "In my experience, a fast and simple website brings in more orders.", "bn": "আমার অভিজ্ঞতায়, দ্রুত আর সহজ একটা ওয়েবসাইট বেশি অর্ডার আনে।", "note": "নিজের কাজ থেকে পাওয়া কথা ক্লায়েন্ট বেশি বিশ্বাস করে।" },
+        { "en": "Once the website is working well, we can look at the app again.", "bn": "ওয়েবসাইট ভালোভাবে চলতে শুরু করলে আমরা আবার অ্যাপের কথা ভাবতে পারি।" },
+        { "en": "The reason is that most customers won't install an app just to see a menu.", "bn": "কারণ হলো, শুধু মেনু দেখার জন্য বেশিরভাগ কাস্টমার অ্যাপ ইনস্টল করবে না।", "note": "পরামর্শের পরে সবসময় একটা কারণ দাও।" }
+      ],
+      "dialogue": {
+        "setting": "একজন রেস্টুরেন্ট মালিক জানতে চাইছেন আগে মোবাইল অ্যাপ বানাবেন, নাকি পুরনো ওয়েবসাইটটা ঠিক করবেন।",
+        "otherName": "Maria",
+        "otherRole": "রেস্টুরেন্ট মালিক",
+        "lines": [
+          { "who": "other", "en": "My nephew says we need a mobile app. What do you think?", "bn": "আমার ভাগ্নে বলছে আমাদের একটা মোবাইল অ্যাপ লাগবে। আপনার কী মনে হয়?" },
+          { "who": "you", "en": "Honestly, I'd recommend starting with the website. If I were you, I'd leave the app for later.", "bn": "সত্যি বলতে, আমার পরামর্শ হলো ওয়েবসাইট দিয়ে শুরু করা। আমি আপনার জায়গায় থাকলে অ্যাপটা পরের জন্য রেখে দিতাম।" },
+          { "who": "other", "en": "Why? Everyone has an app these days.", "bn": "কেন? আজকাল তো সবারই অ্যাপ আছে।" },
+          { "who": "you", "en": "The reason is that most customers won't install an app just to see a menu. They search on Google and open your website.", "bn": "কারণ হলো, শুধু মেনু দেখার জন্য বেশিরভাগ কাস্টমার অ্যাপ ইনস্টল করবে না। ওরা গুগলে খুঁজে আপনার ওয়েবসাইটে ঢোকে।" },
+          { "who": "other", "en": "That's true. I don't install restaurant apps either.", "bn": "কথা ঠিক। আমিও রেস্টুরেন্টের অ্যাপ ইনস্টল করি না।" },
+          { "who": "you", "en": "In my experience, a fast and simple website brings in more orders. Once the website is working well, we can look at the app again.", "bn": "আমার অভিজ্ঞতায়, দ্রুত আর সহজ একটা ওয়েবসাইট বেশি অর্ডার আনে। ওয়েবসাইট ভালোভাবে চলতে শুরু করলে আমরা আবার অ্যাপের কথা ভাবতে পারি।" },
+          { "who": "other", "en": "Okay. That sounds sensible.", "bn": "আচ্ছা। কথাটা যুক্তিসঙ্গত।" },
+          { "who": "you", "en": "It's your decision, of course, but that's what I'd do.", "bn": "সিদ্ধান্ত অবশ্যই আপনার, তবে আমি হলে এটাই করতাম।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্ট জানতে চাইছে প্রথমে কী করবে: বিজ্ঞাপন, SEO, নাকি নতুন ওয়েবসাইট। একটা স্পষ্ট পরামর্শ দাও, কারণ বলো, নিজের অভিজ্ঞতা থেকে একটা কথা বলো, কোন ক্রমে করবে বলো, আর শেষে সিদ্ধান্ত ওর হাতে দাও।",
+        "frame": [
+          "I'd recommend …",
+          "The reason is …",
+          "In my experience, …",
+          "If I were you, I'd …",
+          "It's your decision, of course, but …"
+        ],
+        "seconds": 180,
+        "sample": "Thanks for asking. I'd recommend fixing the website first, before ads or SEO. The reason is that your site is slow, and it doesn't work well on phones. If we send people there now, many of them will leave. In my experience, a fast and simple website brings in more orders, even with the same number of visitors. If I were you, I'd spend the first month on the website. After that, I'd start SEO, because it takes a few months to work. Then we can try a small ad budget, once we know the site turns visitors into customers. It's your decision, of course, but that's what I'd do."
+      },
+      "mission": "পরিবারের বা বন্ধুর একটা ছোট সমস্যা মনে করো, যেমন কোন ফোন কিনবে। আয়নার সামনে ইংরেজিতে পরামর্শ দাও, তিনটা লাইন ব্যবহার করে: \"I'd recommend…\", \"The reason is…\", \"If I were you, I'd…\"।"
+    },
+    {
+      "id": "w08d6",
+      "title": "দুটো উপায়ের তুলনা",
+      "titleEn": "Comparing options",
+      "goal": "তুমি দুটো বিকল্পের মূল পার্থক্য, দুই দিকের সুবিধা-অসুবিধা আর কোন অবস্থায় কোনটা ভালো, সহজ ভাষায় বলতে পারবে।",
+      "idea": {
+        "title": "একটা বড় পার্থক্য, তারপর একটা প্রশ্ন",
+        "body": [
+          "দুটো জিনিস তুলনা করতে গিয়ে আমরা প্রতিটার দশটা করে ফিচার বলে ফেলি। পাঁচ নম্বরে গিয়ে ক্লায়েন্ট হারিয়ে যায়, আর লম্বা তালিকা ইংরেজিতে সামলাতে গিয়ে আমরাও আটকে যাই।",
+          "আসলে বেশিরভাগ তুলনায় একটাই বড় পার্থক্য থাকে: দাম, সময়, নাকি পরে বাড়ানোর সুযোগ। সেটা আগে বলো: \"The main difference is…\"। তারপর \"This one is cheaper, but that one is faster\" ধরনের এক বাক্যে দুই দিক দেখাও। বাকি খুঁটিনাটি ক্লায়েন্ট জিজ্ঞেস করলে।",
+          "শেষে \"It depends on…\" বলে ক্লায়েন্টের অবস্থার সাথে মিলিয়ে দাও, তারপর একটা প্রশ্ন করো, যেমন বাজেট কত বা কবের মধ্যে লাগবে। ওর উত্তর শুনলেই কোনটা ঠিক তা পরিষ্কার হয়ে যায়, আর তোমার পরামর্শও সহজ হয়।"
+        ]
+      },
+      "chunks": [
+        { "en": "The main difference is the price.", "bn": "মূল পার্থক্য হলো দামে।", "note": "তুলনা শুরু করো সবচেয়ে বড় পার্থক্যটা দিয়ে।" },
+        { "en": "This one is cheaper, but that one is more flexible.", "bn": "এটা সস্তা, কিন্তু ওটাতে বেশি কিছু বদলানো যায়।", "note": "this one কাছেরটা, that one অন্যটা। স্ক্রিনে দেখিয়ে বললে আরও পরিষ্কার।" },
+        { "en": "It depends on your budget and your plans for next year.", "bn": "এটা নির্ভর করে আপনার বাজেট আর আগামী বছরের পরিকল্পনার উপর।", "note": "সরাসরি উত্তর দিতে না পারলে এটা বলো, তারপর একটা প্রশ্ন করো।" },
+        { "en": "Compared to a custom site, a template site is much faster to launch.", "bn": "কাস্টম সাইটের তুলনায় টেমপ্লেট দিয়ে অনেক তাড়াতাড়ি সাইট চালু করা যায়।", "note": "\"Compared to\" শুনলেই শ্রোতা বোঝে, এবার তুলনা আসছে।" },
+        { "en": "A custom site takes longer, but it can grow with your business.", "bn": "কাস্টম সাইটে সময় বেশি লাগে, কিন্তু ব্যবসা বাড়লে সাইটটাও সাথে বাড়ানো যায়।" },
+        { "en": "If you want to start selling quickly, the template is the better choice.", "bn": "আপনি তাড়াতাড়ি বিক্রি শুরু করতে চাইলে টেমপ্লেটই ভালো।" }
+      ],
+      "dialogue": {
+        "setting": "হাতে বানানো গয়নার একজন ব্যবসায়ী অনলাইন দোকানের জন্য টেমপ্লেট সাইট নেবেন নাকি কাস্টম সাইট, ঠিক করতে পারছেন না।",
+        "otherName": "Priya",
+        "otherRole": "হাতে বানানো গয়নার ব্যবসায়ী",
+        "lines": [
+          { "who": "other", "en": "You sent me two options, a template site and a custom site. Which one is better?", "bn": "আপনি দুটো অপশন পাঠিয়েছেন, টেমপ্লেট সাইট আর কাস্টম সাইট। কোনটা ভালো?" },
+          { "who": "you", "en": "It depends on your budget and your plans for next year. The main difference is the price.", "bn": "এটা নির্ভর করে আপনার বাজেট আর আগামী বছরের পরিকল্পনার উপর। মূল পার্থক্য হলো দামে।" },
+          { "who": "other", "en": "How big is the difference?", "bn": "পার্থক্যটা কত বড়?" },
+          { "who": "you", "en": "The template site is about eight hundred dollars, and the custom site is about three thousand. Compared to a custom site, a template site is much faster to launch.", "bn": "টেমপ্লেট সাইট আটশো ডলারের মতো, আর কাস্টম সাইট প্রায় তিন হাজার। কাস্টম সাইটের তুলনায় টেমপ্লেট দিয়ে অনেক তাড়াতাড়ি সাইট চালু করা যায়।" },
+          { "who": "other", "en": "So why would anyone pay more?", "bn": "তাহলে কেউ বেশি টাকা দেবে কেন?" },
+          { "who": "you", "en": "A custom site takes longer, but it can grow with your business. The template is cheaper, but the custom site is more flexible.", "bn": "কাস্টম সাইটে সময় বেশি লাগে, কিন্তু ব্যবসা বাড়লে সাইটটাও সাথে বাড়ানো যায়। টেমপ্লেট সস্তা, কিন্তু কাস্টম সাইটে বেশি কিছু বদলানো যায়।" },
+          { "who": "other", "en": "Right now, I just want to start selling before the holidays.", "bn": "এই মুহূর্তে আমি শুধু ছুটির মৌসুমের আগে বিক্রি শুরু করতে চাই।" },
+          { "who": "you", "en": "In that case, the template is the better choice. If sales grow, we can move to a custom site next year.", "bn": "তাহলে টেমপ্লেটই ভালো হবে। বিক্রি বাড়লে আগামী বছর কাস্টম সাইটে যাওয়া যাবে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্টকে দুটো বিকল্প তুলনা করে বলো: বিজ্ঞাপন নাকি SEO। মূল পার্থক্য, দুই দিকের সুবিধা-অসুবিধা, কোন অবস্থায় কোনটা ভালো বলো, তারপর ওর অবস্থা জানতে একটা প্রশ্ন করো।",
+        "frame": [
+          "The main difference is …",
+          "Compared to …",
+          "This one is …, but that one is …",
+          "It depends on …",
+          "If you want …"
+        ],
+        "seconds": 180,
+        "sample": "There are two main ways to get more visitors, ads and SEO. The main difference is how fast you see results, and how long they last. Compared to SEO, ads are much faster. You can get visitors on the first day. But when you stop paying, the visitors stop too. SEO is slower. It usually takes three to six months to show clear results. But once your pages rank well, they can bring visitors for a long time, without paying for each click. So ads are faster, but SEO lasts longer. Which one is better? It depends on your budget and how quickly you need sales. If you want sales this month, start with a small ad budget. If you're planning for next year, SEO is the better choice. So, how soon do you need new customers?"
+      },
+      "mission": "দুটো জিনিস বেছে নাও যা তুমি ভালো চেনো, যেমন দুটো হোস্টিং কোম্পানি বা দুটো ফোন। ফোনে রেকর্ড চালিয়ে এক মিনিট তুলনা করো, \"The main difference is…\" দিয়ে শুরু করে \"It depends on…\" দিয়ে শেষ করে।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w08cp",
+    "title": "সপ্তাহ ৮ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি নিজের কাজ সহজ ভাষায় বলা শিখলে: তুলনা দিয়ে বোঝানো, ওয়েবসাইটের অংশগুলো, SEO-র সময় আর রিপোর্ট, AI-এর সীমা, পরামর্শ আর দুটো উপায়ের তুলনা। মূল কথা একটাই: ক্লায়েন্টের ভাষায় বলো, আর সৎ থাকো।",
+    "selfCheck": [
+      "আমি এখন একটা টেকনিক্যাল বিষয় চেনা জিনিসের সাথে তুলনা করে বোঝাতে পারি।",
+      "আমি এখন ফ্রন্ট এন্ড, ব্যাক এন্ড আর ডাটাবেস এক বাক্যে বোঝাতে পারি।",
+      "আমি এখন SEO-তে কেন কয়েক মাস লাগে আর কেন গ্যারান্টি নেই, সেটা সৎভাবে বলতে পারি।",
+      "আমি এখন AI কোথায় ভালো আর কোথায় ভুল করে, বাড়িয়ে না বলে বোঝাতে পারি।",
+      "আমি এখন কারণসহ একটা স্পষ্ট পরামর্শ দিতে আর দুটো বিকল্প তুলনা করতে পারি।"
+    ],
+    "talk": {
+      "prompt": "পাঁচ মিনিট ধরে একজন দোকান মালিককে বলো তুমি কী কী করতে পারো: ওয়েবসাইট কীভাবে কাজ করে, SEO কীভাবে কাজ করে আর কত সময় লাগে, AI কী পারে আর কী পারে না, আর ওর ব্যবসার জন্য তোমার পরামর্শ কী।",
+      "frame": [
+        "In simple terms, …",
+        "Think of it like …",
+        "SEO usually takes …",
+        "AI is very good at …, but …",
+        "I'd recommend …",
+        "The reason is …"
+      ],
+      "seconds": 300
+    },
+    "roleplay": {
+      "title": "বেকারি মালিককে সহজ ভাষায় বোঝানো",
+      "scenario": "একজন বেকারি মালিক অনলাইনে বেশি অর্ডার চান, কিন্তু টেকনিক্যাল কিছুই বোঝেন না। তিনি জানতে চাইবেন ওয়েবসাইট, SEO আর AI চ্যাটবট দিয়ে কী হবে। তুমি চেনা তুলনা দিয়ে, সৎভাবে বোঝাবে আর একটা স্পষ্ট পরামর্শ দেবে।",
+      "prompt": "You are Maria, the owner of a small family bakery in Chicago. You know nothing about technology, and technical words confuse you. The learner is a web developer from Bangladesh who also does SEO and AI work. You want more online orders, and you are on a video call to understand your options. Ask him simple questions, one at a time, about what your website needs, why SEO takes so long, whether an AI chatbot can answer your customers, and what he would do first. If he uses a technical word without explaining it, say you don't understand and ask what it means. If he promises fast or guaranteed results, sound a little doubtful and ask how sure he is. Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for his answer. Do not correct his mistakes during the conversation. After about eight exchanges, or when he says \"feedback please\", stop the role play and give feedback in simple English: two things he did well, and three sentences he said, each with a more natural way to say it."
+    }
+  }
+}

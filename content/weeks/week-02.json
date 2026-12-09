@@ -1,0 +1,291 @@
+{
+  "week": 2,
+  "lessons": [
+    {
+      "id": "w02d1",
+      "title": "ভাবার সময় নেওয়া",
+      "titleEn": "Buying time to think",
+      "goal": "কঠিন বা হঠাৎ প্রশ্নে চুপ করে না থেকে, ভদ্রভাবে কয়েক সেকেন্ড ভাবার সময় নিতে পারবে।",
+      "idea": {
+        "title": "চুপ না থেকে একটা বাক্য দিয়ে সময় নাও",
+        "body": [
+          "প্রশ্ন শুনেই মাথা ফাঁকা, আর তুমি চুপ। তিন সেকেন্ডের নীরবতা তোমার কাছে তিন মিনিট মনে হয়, আর ক্লায়েন্ট ভাবে লাইন কেটে গেছে বা তুমি জানো না। আসলে তুমি জানো, শুধু উত্তরটা গোছাতে কয়েক সেকেন্ড লাগছে।",
+          "নেটিভ স্পিকাররাও ভাবার সময় নেয়, তবে চুপ থেকে না, একটা বাক্য বলে। \"That's a good question.\" \"Let me think about that for a second.\" এগুলো বলতে দুই-তিন সেকেন্ড লাগে, আর ওই সময়েই মাথা উত্তর সাজিয়ে ফেলে। ক্লায়েন্ট শোনে একজন ভেবেচিন্তে কথা বলা মানুষকে।",
+          "এই বাক্যগুলো এতবার বলো যে আর ভাবতে না হয়। ভয় পেলে মুখ যেন নিজে থেকেই এগুলো বলে ফেলে, আজকের লক্ষ্য এটাই।"
+        ]
+      },
+      "chunks": [
+        { "en": "That's a good question.", "bn": "ভালো প্রশ্ন।", "note": "প্রশ্ন শুনেই এটা বলো, দুই সেকেন্ড সময় পাবে। ধীরে, শান্ত গলায় বললে আত্মবিশ্বাসী শোনায়।" },
+        { "en": "One second, let me think.", "bn": "এক সেকেন্ড, একটু ভেবে নিই।", "note": "সবচেয়ে ছোট আর সহজ। মাথা পুরো ফাঁকা হয়ে গেলে আগে এটাই বলো।" },
+        { "en": "Let me think about that for a second.", "bn": "এটা নিয়ে এক সেকেন্ড ভেবে নিই।", "note": "বলার পর সত্যিই দুই সেকেন্ড চুপ থাকো। আগে বলে নিয়েছ বলে এই নীরবতা একদম স্বাভাবিক।" },
+        { "en": "Let me put it this way.", "bn": "ব্যাপারটা এভাবে বলি।", "note": "উত্তর জানো কিন্তু গুছিয়ে উঠতে পারছ না, তখন এটা বলে সহজ একটা বাক্য দিয়ে শুরু করো।" },
+        { "en": "Well, it depends on a few things.", "bn": "আসলে, এটা কয়েকটা জিনিসের ওপর নির্ভর করে।", "note": "\"Well\" একটু টেনে বলো, ওতেই এক সেকেন্ড পাবে। তারপর একটা-দুটো জিনিসের নাম বলো।" },
+        { "en": "I haven't thought about that before, but here's what I think.", "bn": "এটা আগে ভাবিনি, তবে আমার যা মনে হয় বলি।", "note": "হঠাৎ প্রশ্নে সৎ থাকো, তারপর যা মাথায় আসে ছোট করে বলো। সততা ক্লায়েন্টের কাছে দুর্বলতা না।" }
+      ],
+      "dialogue": {
+        "setting": "কলের মাঝে ক্লায়েন্ট হঠাৎ এমন একটা প্রশ্ন করলেন যার উত্তর তৈরি ছিল না।",
+        "otherName": "Maria",
+        "otherRole": "রেস্টুরেন্টের মালিক",
+        "lines": [
+          { "who": "other", "en": "Do you think we really need an app, or is a website enough?", "bn": "আপনার কী মনে হয়, আমাদের কি সত্যিই একটা অ্যাপ লাগবে, নাকি ওয়েবসাইটই যথেষ্ট?" },
+          { "who": "you", "en": "That's a good question. Let me think about that for a second.", "bn": "ভালো প্রশ্ন। এটা নিয়ে এক সেকেন্ড ভেবে নিই।" },
+          { "who": "other", "en": "Sure, take your time.", "bn": "অবশ্যই, সময় নিন।" },
+          { "who": "you", "en": "Well, it depends on a few things. How do your customers order now?", "bn": "আসলে, এটা কয়েকটা জিনিসের ওপর নির্ভর করে। আপনার কাস্টমাররা এখন কীভাবে অর্ডার করে?" },
+          { "who": "other", "en": "Mostly by phone, and some through our website.", "bn": "বেশিরভাগ ফোনে, কিছু আমাদের ওয়েবসাইট দিয়ে।" },
+          { "who": "you", "en": "Let me put it this way. A good website is enough for now. An app can come later.", "bn": "ব্যাপারটা এভাবে বলি। এখনকার জন্য একটা ভালো ওয়েবসাইটই যথেষ্ট। অ্যাপ পরে করা যাবে।" },
+          { "who": "other", "en": "Okay. And what about AI? Could it take orders for us?", "bn": "আচ্ছা। আর AI? ওটা কি আমাদের হয়ে অর্ডার নিতে পারবে?" },
+          { "who": "you", "en": "I haven't thought about that before, but here's what I think. A simple chatbot could really help.", "bn": "এটা আগে ভাবিনি, তবে আমার যা মনে হয় বলি। একটা সাধারণ চ্যাটবট বেশ কাজে আসতে পারে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্ট জিজ্ঞেস করলেন: \"Should we use AI in our business?\" প্রথমে একটা বাক্য দিয়ে সময় নাও, তারপর ধীরে উত্তর দাও।",
+        "frame": ["That's a good question. …", "Well, it depends on …", "Let me put it this way. …", "So, in short, …"],
+        "seconds": 60,
+        "sample": "That's a good question. Let me think about that for a second. Well, it depends on a few things. It depends on your business, your customers and your budget. Let me put it this way. AI is very good at simple work that repeats every day. For example, it can answer common customer questions, or write the first draft of a product description. But it still needs a person to check its work. So, in short, yes, I think you should try AI, but start small. Pick one simple task, test it for a month, and then decide."
+      },
+      "mission": "ফোনের নোটে নিজের জন্য তিনটা কঠিন প্রশ্ন লেখো, যেমন \"Why should I hire you?\"। প্রতিটা জোরে পড়ো, তারপর আজকের একটা বাক্য দিয়ে সময় নিয়ে উত্তর দাও। উত্তর ছোট হলেও চলবে।"
+    },
+    {
+      "id": "w02d2",
+      "title": "আবার বলতে বলা",
+      "titleEn": "Asking someone to repeat",
+      "goal": "কথা ধরতে না পারলে লজ্জা না পেয়ে কাউকে আবার বলতে বা একটু ধীরে বলতে অনুরোধ করতে পারবে।",
+      "idea": {
+        "title": "না বুঝে \"Yes\" বলাটাই আসল ভুল",
+        "body": [
+          "সবচেয়ে বিপজ্জনক অভ্যাস হলো না বুঝে মাথা নাড়ানো। লজ্জায় আমরা \"Yes, yes\" বলে দিই, তারপর ভুল জিনিস বানাই। একবার \"Sorry, could you say that again?\" বলতে লাগে দুই সেকেন্ড, ভুল কাজ ঠিক করতে লাগে দুই সপ্তাহ।",
+          "মনে রাখো, নেটিভ স্পিকাররাও কলে একে অপরকে আবার বলতে বলে। ইন্টারনেট খারাপ, উচ্চারণ আলাদা, মাইক দূরে, এগুলো রোজকার ব্যাপার। দরকার হলে দোষটা অডিওর ঘাড়ে দাও: \"Sorry, the audio cut out for a second.\"",
+          "আর ভালো ক্লায়েন্ট এতে খুশিই হয়। সে বোঝে, তুমি আন্দাজে না, ঠিকঠাক বুঝে কাজ করতে চাও।"
+        ]
+      },
+      "chunks": [
+        { "en": "Sorry, could you say that again?", "bn": "দুঃখিত, আরেকবার বলবেন?", "note": "\"Sorry\" এর পরে একটু থামো। নরম গলায় বললে একদম স্বাভাবিক শোনায়, লজ্জার কিছু নেই।" },
+        { "en": "Could you speak a little slower, please?", "bn": "একটু ধীরে বলবেন, প্লিজ?", "note": "\"please\" শেষে রাখলে অনুরোধটা ভদ্র শোনায়। একই কলে দরকার হলে দুইবারও বলতে পারো।" },
+        { "en": "Sorry, I missed the last part.", "bn": "দুঃখিত, শেষের অংশটা ধরতে পারিনি।", "note": "পুরোটা না, শুধু শেষটা মিস করলে এটা বলো। ক্লায়েন্ট তখন শুধু ওই অংশটাই আবার বলবে।" },
+        { "en": "Sorry, the audio cut out for a second.", "bn": "দুঃখিত, এক সেকেন্ডের জন্য আওয়াজ কেটে গিয়েছিল।", "note": "দোষটা অডিওর, তোমার না। ভিডিও কলে এটা সবাই বোঝে, কেউ কিছু মনে করে না।" },
+        { "en": "Sorry, did you say Tuesday or Thursday?", "bn": "দুঃখিত, মঙ্গলবার বললেন নাকি বৃহস্পতিবার?", "note": "যেটা নিয়ে সন্দেহ, শুধু সেটাই জিজ্ঞেস করো। দিন, সংখ্যা আর নামের বেলায় এটা সবচেয়ে কাজের।" },
+        { "en": "Sorry, I didn't catch the name of the tool. Could you repeat it?", "bn": "দুঃখিত, টুলটার নাম ধরতে পারিনি। আবার বলবেন?", "note": "\"catch\" মানে এখানে কানে ধরতে পারা। নাম, টুল বা কোম্পানির নাম মিস করলে এটা বলো।" }
+      ],
+      "dialogue": {
+        "setting": "তাড়াহুড়োয় থাকা এক ক্লায়েন্ট দ্রুত কথা বলছেন, আর ইন্টারনেটও একটু খারাপ।",
+        "otherName": "James",
+        "otherRole": "অস্ট্রেলিয়ার অনলাইন দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "So, we need the new pages live before the sale on Thursday, and all the banners should match the new brand colors.", "bn": "তো, বৃহস্পতিবারের সেলের আগে নতুন পেজগুলো লাইভ করতে হবে, আর সব ব্যানার নতুন ব্র্যান্ড কালারের সাথে মিলতে হবে।" },
+          { "who": "you", "en": "Sorry, could you speak a little slower, please?", "bn": "দুঃখিত, একটু ধীরে বলবেন, প্লিজ?" },
+          { "who": "other", "en": "Of course. The new pages need to go live before the sale on Thursday.", "bn": "অবশ্যই। সেলের আগে, বৃহস্পতিবারের মধ্যে, নতুন পেজগুলো লাইভ হতে হবে।" },
+          { "who": "you", "en": "Thanks. Sorry, did you say Tuesday or Thursday?", "bn": "ধন্যবাদ। দুঃখিত, মঙ্গলবার বললেন নাকি বৃহস্পতিবার?" },
+          { "who": "other", "en": "Thursday. And we'll make the banners in Canva, with the new colors.", "bn": "বৃহস্পতিবার। আর ব্যানারগুলো আমরা Canva তে বানাব, নতুন রঙে।" },
+          { "who": "you", "en": "Sorry, the audio cut out for a second. I didn't catch the name of the tool.", "bn": "দুঃখিত, এক সেকেন্ডের জন্য আওয়াজ কেটে গিয়েছিল। টুলটার নাম ধরতে পারিনি।" },
+          { "who": "other", "en": "Canva. C, A, N, V, A.", "bn": "Canva। সি, এ, এন, ভি, এ।" },
+          { "who": "you", "en": "Got it, thank you. So, the pages by Thursday, and the banners in Canva.", "bn": "বুঝেছি, ধন্যবাদ। তাহলে পেজগুলো বৃহস্পতিবারের মধ্যে, আর ব্যানার Canva তে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন নতুন ক্লায়েন্টকে কলের শুরুতেই ভদ্রভাবে জানিয়ে রাখো যে দরকার হলে তুমি আবার বা ধীরে বলতে বলবে, আর কেন বলবে। সাথে একটা-দুটো উদাহরণ দাও।",
+        "frame": ["Before we start, …", "English is my second language, so …", "If I miss a date or a name, …", "I just want to make sure …"],
+        "seconds": 60,
+        "sample": "Before we start, I have a quick request. English is my second language, and the audio is not always perfect. So sometimes I may ask you to repeat something, or to speak a little slower. I just want to make sure I get everything right. If I miss a date or a name, I'll ask you about it. For example, I might say, sorry, did you say Tuesday or Thursday? Or, sorry, I missed the last part. I'd rather ask now than make a mistake later. I hope that's okay with you. Thank you for understanding. Now, let's get started."
+      },
+      "mission": "YouTube এ যেকোনো একটা English ভিডিও চালাও। প্রতি মিনিটে থামিয়ে জোরে বলো \"Sorry, could you say that again?\", তারপর একটু পিছিয়ে আবার শোনো। পাঁচবার করলেই বাক্যটা মুখে বসে যাবে।"
+    },
+    {
+      "id": "w02d3",
+      "title": "ঠিক বুঝেছি কি না মিলিয়ে নেওয়া",
+      "titleEn": "Checking you understood",
+      "goal": "ক্লায়েন্ট যা বললেন সেটা নিজের মুখে ফিরিয়ে বলে, কাজ শুরুর আগেই ঠিক বুঝেছ কি না মিলিয়ে নিতে পারবে।",
+      "idea": {
+        "title": "ফিরিয়ে বললে ভুল বোঝাবুঝি থাকে না",
+        "body": [
+          "কখনো তুমি সব শব্দই শুনলে, কিন্তু পুরো মানেটা নিয়ে আধা নিশ্চিত। তখন আন্দাজে কাজ শুরু করা সবচেয়ে বড় ঝুঁকি। ক্লায়েন্ট চায় একটা, তুমি বানাও আরেকটা, আর দোষ গিয়ে পড়ে তোমার English এর ঘাড়ে।",
+          "উপায় সহজ: ক্লায়েন্ট যা বলল, ছোট করে নিজের মুখে ফিরিয়ে বলো, শেষে \"right?\" জুড়ে দাও। \"So the deadline is next Friday, right?\" ঠিক হলে ক্লায়েন্ট বলবে \"Yes\", ভুল হলে সাথে সাথে ঠিক করে দেবে। দুই দিকেই তোমার জিত।",
+          "এর আরেকটা লাভ আছে। ক্লায়েন্ট টের পায় তুমি মন দিয়ে শুনছ। অভিজ্ঞ প্রফেশনালরা কলে এটা বারবার করে, দুর্বল বলে না, সাবধান বলে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Did I get that right?", "bn": "ঠিক বুঝেছি তো?", "note": "শেষে গলা একটু উপরে তোলো, প্রশ্নের মতো। যেকোনো সারাংশের পরে এটা বসিয়ে দেওয়া যায়।" },
+        { "en": "Let me make sure I understood.", "bn": "দেখি, ঠিক বুঝেছি কি না।", "note": "ক্লায়েন্ট লম্বা কিছু বলার পর এটা বলো, তারপর ছোট করে মূল কথাটা ফিরিয়ে বলো।" },
+        { "en": "So the deadline is next Friday, right?", "bn": "তাহলে ডেডলাইন সামনের শুক্রবার, তাই তো?", "note": "তারিখ, টাকা, সংখ্যা সবসময় এভাবে মিলিয়ে নাও। শেষের \"right?\" এ গলা উঠবে।" },
+        { "en": "So you mean the homepage, not the blog, right?", "bn": "মানে হোমপেজের কথা বলছেন, ব্লগ না, তাই তো?", "note": "দুটো জিনিস গুলিয়ে গেলে \"not\" দিয়ে আলাদা করো, আর \"not\" এ জোর দাও।" },
+        { "en": "Just to confirm, you want me to start with the mobile version?", "bn": "নিশ্চিত হয়ে নিই, আপনি চান আমি মোবাইল ভার্সন দিয়ে শুরু করি?", "note": "কাজ শুরুর আগে এটা বললে পরে আর \"আমি তো এটা চাইনি\" শুনতে হয় না।" },
+        { "en": "So the main goal is more sales, not just more visitors. Is that right?", "bn": "তাহলে মূল লক্ষ্য বেশি বিক্রি, শুধু বেশি ভিজিটর না। ঠিক তো?", "note": "ক্লায়েন্টের আসল লক্ষ্যটা ফিরিয়ে বলো। এতে বোঝায় তুমি শুধু কাজ না, তার ব্যবসাটাও বুঝছ।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্ট একটানা অনেক কিছু চাইলেন, কাজ শুরুর আগে তুমি সব মিলিয়ে নিচ্ছ।",
+        "otherName": "Ahmed",
+        "otherRole": "ইলেকট্রনিক্স দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Most people visit our site on their phones, but they leave quickly. I want that fixed first, and I need it by next Friday.", "bn": "বেশিরভাগ মানুষ ফোন দিয়ে আমাদের সাইটে আসে, কিন্তু তাড়াতাড়ি চলে যায়। আমি চাই আগে এটা ঠিক হোক, আর সামনের শুক্রবারের মধ্যে চাই।" },
+          { "who": "you", "en": "Let me make sure I understood. Just to confirm, you want me to start with the mobile version?", "bn": "দেখি, ঠিক বুঝেছি কি না। নিশ্চিত হয়ে নিই, আপনি চান আমি মোবাইল ভার্সন দিয়ে শুরু করি?" },
+          { "who": "other", "en": "Yes, exactly. The mobile site is too slow.", "bn": "হ্যাঁ, ঠিক তাই। মোবাইলে সাইটটা খুব ধীর।" },
+          { "who": "you", "en": "Okay. So the deadline is next Friday, right?", "bn": "আচ্ছা। তাহলে ডেডলাইন সামনের শুক্রবার, তাই তো?" },
+          { "who": "other", "en": "Right. After that, the homepage needs some work too.", "bn": "হ্যাঁ। তারপর হোমপেজেও কিছু কাজ লাগবে।" },
+          { "who": "you", "en": "So you mean the homepage, not the blog, right?", "bn": "মানে হোমপেজের কথা বলছেন, ব্লগ না, তাই তো?" },
+          { "who": "other", "en": "Yes, the homepage. Forget the blog for now. We just need more people to buy.", "bn": "হ্যাঁ, হোমপেজ। ব্লগ এখন থাক। আমাদের শুধু দরকার আরও বেশি মানুষ কিনুক।" },
+          { "who": "you", "en": "So the main goal is more sales, not just more visitors. Did I get that right?", "bn": "তাহলে মূল লক্ষ্য বেশি বিক্রি, শুধু বেশি ভিজিটর না। ঠিক বুঝেছি তো?" }
+        ]
+      },
+      "speak": {
+        "prompt": "কল্পনা করো এক বেকারির মালিক তোমাকে নতুন ওয়েবসাইটের কাজ বুঝিয়েছেন। কাজ শুরুর আগে তিনি যা যা চাইলেন, সেটা নিজের মুখে ফিরিয়ে বলে মিলিয়ে নাও।",
+        "frame": ["Let me make sure I understood. …", "So you mean …", "Just to confirm, you want …", "And the deadline is …"],
+        "seconds": 60,
+        "sample": "Thanks for explaining everything. Let me make sure I understood. You want a new website for your bakery. The main goal is more online orders, not just a nice design. So you mean people should be able to order cakes from the website, right? Just to confirm, you want me to start with the mobile version, because most of your customers use their phones. And the deadline is the end of next month. You'll send me the photos and the menu by Monday. You also want a simple contact form. Did I get that right? Great. Then I'll send you a short plan by email today."
+      },
+      "mission": "আজ কোনো ক্লায়েন্ট বা সহকর্মীর মেসেজের উত্তরে শুরুতেই লেখো \"Just to confirm, you want\", তারপর তার চাওয়াটা নিজের ভাষায় ফিরিয়ে লেখো। পাঠানোর আগে একবার জোরে পড়ো।"
+    },
+    {
+      "id": "w02d4",
+      "title": "শব্দ মনে না পড়লে",
+      "titleEn": "When you can't find the word",
+      "goal": "কোনো শব্দ মনে না পড়লে থেমে না গিয়ে জিনিসটা বর্ণনা করে কথা চালিয়ে যেতে পারবে।",
+      "idea": {
+        "title": "শব্দ হারালে জিনিসটা বর্ণনা করো",
+        "body": [
+          "কথার মাঝে একটা শব্দ মনে পড়ছে না, আর পুরো বাক্য থেমে গেল। তুমি শব্দটার পেছনে দৌড়াও, ক্লায়েন্ট অপেক্ষা করে, চাপ বাড়ে, আরও কিছু মনে পড়ে না। এটা মেমরির দোষ না। বাংলাতেও আমরা শব্দ ভুলি, শুধু তখন ঘাবড়াই না।",
+          "উপায়: শব্দ খুঁজো না, জিনিসটা বর্ণনা করো। এটা কী ধরনের জিনিস, কী কাজে লাগে, কোথায় থাকে। \"It's a kind of...\", \"It's the thing you use to...\"। বেশিরভাগ সময় ক্লায়েন্ট নিজেই শব্দটা বলে দেবে, তুমি শুধু বলবে \"Yes, exactly.\"",
+          "আর ক্লায়েন্ট যে শব্দটা বলে দিল, সেটা মনে রাখার সবচেয়ে ভালো সুযোগ। কল শেষে খাতায় লিখে রাখো। এভাবে শেখা শব্দ সহজে ভোলে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "What's the word for it?", "bn": "শব্দটা যেন কী?", "note": "শব্দ মনে না পড়লে এটা জোরে বলো। নিজেকে বলছ নাকি ক্লায়েন্টকে, তাতে কিছু যায় আসে না।" },
+        { "en": "It's a kind of copy of the whole website.", "bn": "এটা পুরো ওয়েবসাইটের এক ধরনের কপি।", "note": "\"It's a kind of\" এর পরে একটা সাধারণ শব্দ বসাও, যেমন \"copy\", \"tool\", \"page\"। এখানে শব্দটা ছিল \"backup\"।" },
+        { "en": "It's like a small window that opens on the page.", "bn": "পেজের ওপর খুলে যাওয়া ছোট একটা জানালার মতো।", "note": "\"It's like\" দিয়ে চেনা কোনো জিনিসের সাথে মিলিয়ে দাও। এখানে শব্দটা ছিল \"popup\"।" },
+        { "en": "It's the part of the website where people pay.", "bn": "ওয়েবসাইটের যে অংশে মানুষ টাকা দেয়।", "note": "কোনো জায়গা বোঝাতে \"the part where\"। এখানে শব্দটা ছিল \"checkout\"।" },
+        { "en": "It's the thing you use to send emails to many customers.", "bn": "যেটা দিয়ে একসাথে অনেক কাস্টমারকে ইমেইল পাঠানো যায়।", "note": "কোনো কাজ বোঝাতে \"the thing you use to\"। এখানে শব্দটা ছিল \"email marketing tool\"।" },
+        { "en": "I don't know the exact word, but it's the number of people who actually buy.", "bn": "ঠিক শব্দটা মনে পড়ছে না, তবে এটা হলো কতজন আসলে কেনে তার সংখ্যা।", "note": "আগে সহজভাবে স্বীকার করো, তারপর মানেটা বলো। এখানে শব্দটা ছিল \"conversion rate\"।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্টকে সাইটের নতুন আইডিয়া বলছ, মাঝপথে কয়েকটা শব্দ মনে পড়ছে না।",
+        "otherName": "Emma",
+        "otherRole": "অনলাইন বইয়ের দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "So, what should we add to the site next?", "bn": "তো, সাইটে এরপর কী যোগ করা যায়?" },
+          { "who": "you", "en": "I think we should add something new. What's the word for it? It's like a small window that opens on the page.", "bn": "আমার মনে হয় নতুন একটা জিনিস যোগ করা উচিত। শব্দটা যেন কী? পেজের ওপর খুলে যাওয়া ছোট একটা জানালার মতো।" },
+          { "who": "other", "en": "Oh, you mean a popup?", "bn": "ও, পপআপের কথা বলছেন?" },
+          { "who": "you", "en": "Yes, exactly. A popup with a discount for new visitors.", "bn": "হ্যাঁ, ঠিক তাই। নতুন ভিজিটরদের জন্য একটা ডিসকাউন্টসহ পপআপ।" },
+          { "who": "other", "en": "Nice. And how do we contact those people later?", "bn": "ভালো। পরে ওদের সাথে যোগাযোগ করব কীভাবে?" },
+          { "who": "you", "en": "We need a tool for that. It's the thing you use to send emails to many customers.", "bn": "এর জন্য একটা টুল লাগবে। যেটা দিয়ে একসাথে অনেক কাস্টমারকে ইমেইল পাঠানো যায়।" },
+          { "who": "other", "en": "Right, an email marketing tool. And how will we know if it's working?", "bn": "ঠিক, ইমেইল মার্কেটিং টুল। আর কাজ করছে কি না বুঝব কীভাবে?" },
+          { "who": "you", "en": "We'll watch one number. I don't know the exact word, but it's the number of people who actually buy.", "bn": "আমরা একটা সংখ্যার দিকে নজর রাখব। ঠিক শব্দটা মনে পড়ছে না, তবে এটা হলো কতজন আসলে কেনে তার সংখ্যা।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তিনটা জিনিসের নাম না বলে বর্ণনা করো, যেন শুনে কেউ আন্দাজ করতে পারে: পাসওয়ার্ড, ব্যাকআপ আর সার্চ বক্স।",
+        "frame": ["It's a kind of …", "It's the thing you use to …", "It's like …", "I don't know the exact word, but …"],
+        "seconds": 60,
+        "sample": "Let me describe the first one. It's a kind of secret word. It's the thing you use to log in to your account, and you shouldn't share it with anyone. Now the second one. It's a kind of copy of the whole website. If something breaks, you can go back to this copy. I make one every week for my clients. And the third one. I don't know the exact word, but it's the box at the top of a website. You type a word in it, and the site shows you the right pages. It's like asking the website a question."
+      },
+      "mission": "ঘরের পাঁচটা জিনিস বেছে নাও যেগুলোর English নাম তুমি জানো না বা মনে পড়ছে না। প্রতিটা আজকের বাক্য দিয়ে জোরে বর্ণনা করো। তারপর নামগুলো খুঁজে বের করে খাতায় লিখে রাখো।"
+    },
+    {
+      "id": "w02d5",
+      "title": "\"জানি না\" সুন্দর করে বলা",
+      "titleEn": "Saying \"I don't know\" professionally",
+      "goal": "কোনো প্রশ্নের উত্তর জানা না থাকলে আন্দাজে না বলে, সৎভাবে স্বীকার করে কবে জানাবে তা বলতে পারবে।",
+      "idea": {
+        "title": "\"জানি না\" এর সাথে পরের ধাপটা বলো",
+        "body": [
+          "অনেকে মনে করে সব প্রশ্নের উত্তর সাথে সাথে না দিলে ক্লায়েন্ট ভরসা হারাবে। তাই আন্দাজে একটা সংখ্যা বা তারিখ বলে দেয়, পরে সেটা রাখতে পারে না। ভরসা আসলে ভাঙে ঠিক এখানেই।",
+          "পেশাদার \"জানি না\" এর দুইটা অংশ: সৎভাবে স্বীকার করা, আর কবে জানাবে সেটা বলা। \"I'm not sure about that. Let me check and get back to you.\" তারপর একটা সময়: \"I'll confirm by email today.\" এখন কেউ তোমাকে অজ্ঞ ভাববে না, ভাববে দায়িত্বশীল।",
+          "শর্ত একটাই: যে সময় দিলে, সেই সময়ের মধ্যে সত্যিই জানাও। কথা রাখলে এই বাক্যটাই তোমার সবচেয়ে বড় শক্তি হয়ে যাবে।"
+        ]
+      },
+      "chunks": [
+        { "en": "I'm not sure about that.", "bn": "এটা নিয়ে আমি নিশ্চিত না।", "note": "শান্ত, সোজা গলায় বলো। এটা স্বীকার করা, ক্ষমা চাওয়া না, তাই মাথা নিচু করার কিছু নেই।" },
+        { "en": "Let me check and get back to you.", "bn": "দেখে নিয়ে আপনাকে জানাচ্ছি।", "note": "\"get back to you\" মানে পরে জানাব। ক্লায়েন্টের সাথে কাজে সবচেয়ে বেশি লাগে এমন বাক্যগুলোর একটা।" },
+        { "en": "I'll need to look into that.", "bn": "এটা একটু খতিয়ে দেখতে হবে।" },
+        { "en": "I'll confirm by email today.", "bn": "আজই ইমেইলে নিশ্চিত করে জানাব।", "note": "সবসময় একটা সময় দাও: \"today\", \"tomorrow\", \"by Friday\"। সময় ছাড়া কথা দিলে সেটা ফাঁকা শোনায়।" },
+        { "en": "I don't want to guess, so let me check first.", "bn": "আন্দাজে বলতে চাই না, তাই আগে দেখে নিই।", "note": "আন্দাজে একটা সংখ্যা বা তারিখ বলে দেওয়ার লোভ হলে এটা বলো। ক্লায়েন্ট সততাকে সম্মান করে।" },
+        { "en": "Good question. I'll check with the hosting company and get back to you tomorrow.", "bn": "ভালো প্রশ্ন। হোস্টিং কোম্পানির সাথে কথা বলে কাল আপনাকে জানাব।", "note": "কার কাছ থেকে জানবে আর কবে জানাবে, দুটোই বললে কথাটা পুরোপুরি পেশাদার শোনায়।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্ট এমন দুটো প্রশ্ন করলেন যার উত্তর তুমি এখনই নিশ্চিত জানো না।",
+        "otherName": "David",
+        "otherRole": "ডেন্টাল ক্লিনিকের ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Can our current hosting handle an online booking system?", "bn": "আমাদের এখনকার হোস্টিং কি অনলাইন বুকিং সিস্টেম চালাতে পারবে?" },
+          { "who": "you", "en": "I'm not sure about that. I don't want to guess, so let me check first.", "bn": "এটা নিয়ে আমি নিশ্চিত না। আন্দাজে বলতে চাই না, তাই আগে দেখে নিই।" },
+          { "who": "other", "en": "Okay. When will you know?", "bn": "আচ্ছা। কবে জানতে পারবেন?" },
+          { "who": "you", "en": "I'll check with the hosting company and get back to you this afternoon.", "bn": "হোস্টিং কোম্পানির সাথে কথা বলে আজ বিকেলেই আপনাকে জানাব।" },
+          { "who": "other", "en": "Great. And how much will the booking system cost?", "bn": "ভালো। আর বুকিং সিস্টেমে খরচ কত পড়বে?" },
+          { "who": "you", "en": "I'll need to look into that. It depends on the features you need.", "bn": "এটা একটু খতিয়ে দেখতে হবে। আপনার কোন কোন ফিচার লাগবে, তার ওপর নির্ভর করে।" },
+          { "who": "other", "en": "That's fine. Can you send me the details in writing?", "bn": "ঠিক আছে। বিস্তারিত লিখে পাঠাতে পারবেন?" },
+          { "who": "you", "en": "Of course. I'll confirm by email today.", "bn": "অবশ্যই। আজই ইমেইলে নিশ্চিত করে জানাব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্ট জিজ্ঞেস করলেন: \"How many visitors will we get after the SEO work?\" তুমি নিশ্চিত জানো না। সৎভাবে বলো, কী কী দেখবে আর কবে জানাবে।",
+        "frame": ["To be honest, I'm not sure …", "I don't want to guess, so …", "First, I'll …", "I'll confirm …"],
+        "seconds": 60,
+        "sample": "That's a good question. To be honest, I'm not sure about the exact number yet. I don't want to guess, so let me check first. It depends on a few things, like your competitors, your keywords and the age of your website. First, I'll look at your current traffic. Then I'll check what your competitors are doing. After that, I can give you a realistic number. I'll need about two days for this. I'll confirm by email on Thursday, with the numbers and a short plan. If you have any other questions before that, just send me a message."
+      },
+      "mission": "ক্লায়েন্টের এমন একটা প্রশ্ন খুঁজে বের করো যার উত্তর এখনো দাওনি। তাকে লেখো \"I'm checking this, and I'll confirm by\", তারপর একটা দিন। আর সেই দিনের মধ্যেই সত্যিই জানাও।"
+    },
+    {
+      "id": "w02d6",
+      "title": "ভুল হলে ঠিক করে এগিয়ে যাওয়া",
+      "titleEn": "Correcting yourself and moving on",
+      "goal": "কথার মাঝে ভুল হলে এক বাক্যে ঠিক করে নিয়ে, না থেমে কথা চালিয়ে যেতে পারবে।",
+      "idea": {
+        "title": "এক বাক্যে ঠিক করো, তারপর এগিয়ে যাও",
+        "body": [
+          "একটা ভুল বলার পর অনেকে পুরো কথাই থামিয়ে দেয়। মাথায় ঘোরে, ক্লায়েন্ট কী ভাবল। তারপর পরের বাক্যে আরও ভুল হয়, কারণ মন তখনো পেছনের ভুলটায় আটকে আছে।",
+          "সত্যি হলো, ক্লায়েন্ট তোমার ভুল নিয়ে তোমার মতো করে ভাবে না। সে শুধু মানেটা চায়। ভুল হলে এক বাক্যে ঠিক করো, \"Sorry, I mean Friday.\" তারপর সোজা এগিয়ে যাও। এক সেকেন্ডের কাজ, এর বেশি না।",
+          "আর ছোট ভুল, যেমন \"he\" আর \"she\" গুলিয়ে ফেলা, মানে না বদলালে ঠিক করারও দরকার নেই। বাংলায় এই পার্থক্য নেই বলে এটা আমাদের সবারই হয়। শুধু তারিখ, সংখ্যা, নাম আর \"not\" এর ভুল সাথে সাথে ঠিক করো।"
+        ]
+      },
+      "chunks": [
+        { "en": "Sorry, I mean Friday.", "bn": "দুঃখিত, মানে শুক্রবার।", "note": "ভুল দিন, সংখ্যা বা নাম বলে ফেললে সাথে সাথে এটা বলো, ঠিক শব্দটায় জোর দাও, তারপর এগিয়ে যাও।" },
+        { "en": "Let me say that again.", "bn": "কথাটা আবার বলি।", "note": "পুরো বাক্যটা জট পাকিয়ে গেলে এটা বলে শান্তভাবে আবার শুরু করো। আগেরটা নিয়ে আর ভেবো না।" },
+        { "en": "Sorry, I said that wrong.", "bn": "দুঃখিত, ভুল বলেছি।", "note": "ছোট আর হালকা। হাসিমুখে বললে ভুলটা কোনো ব্যাপারই মনে হয় না।" },
+        { "en": "What I'm trying to say is, the site needs to be faster.", "bn": "আমি আসলে যেটা বলতে চাইছি, সাইটটা আরও দ্রুত হওয়া দরকার।", "note": "অনেক কথা বলে মূল কথাটা হারিয়ে গেলে এটা দিয়ে এক বাক্যে মূল কথায় ফেরো।" },
+        { "en": "Sorry, that wasn't clear. What I mean is, we need one more week.", "bn": "দুঃখিত, কথাটা পরিষ্কার হলো না। মানে, আমাদের আর এক সপ্তাহ লাগবে।", "note": "ক্লায়েন্টের চেহারা দেখে মনে হলো বোঝেনি? এটা বলে আরও সহজ করে বলো।" },
+        { "en": "Let me start again. The problem isn't the design, it's the speed.", "bn": "শুরু থেকে আবার বলি। সমস্যা ডিজাইনে না, সমস্যা স্পিডে।", "note": "\"isn't\" আর \"speed\" এ জোর দাও। আবার শুরু করা দুর্বলতা না, পরিষ্কার থাকার চেষ্টা।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্টকে কাজের আপডেট দিতে গিয়ে কয়েকটা ভুল হয়ে গেল, তুমি ঠিক করে নিয়ে এগোচ্ছ।",
+        "otherName": "Sarah",
+        "otherRole": "রিয়েল এস্টেট কোম্পানির মার্কেটিং ম্যানেজার",
+        "lines": [
+          { "who": "you", "en": "Hi Sarah. The new pages will be ready on Thursday. Sorry, I mean Friday.", "bn": "হাই সারা। নতুন পেজগুলো বৃহস্পতিবার তৈরি হবে। দুঃখিত, মানে শুক্রবার।" },
+          { "who": "other", "en": "Friday works. Any idea why the site is losing visitors?", "bn": "শুক্রবার হলেও চলবে। সাইটটা কেন ভিজিটর হারাচ্ছে, কিছু বুঝলেন?" },
+          { "who": "you", "en": "Yes. The design is very old. Let me start again. The problem isn't the design, it's the speed.", "bn": "হ্যাঁ। ডিজাইনটা অনেক পুরনো। শুরু থেকে আবার বলি। সমস্যা ডিজাইনে না, সমস্যা স্পিডে।" },
+          { "who": "other", "en": "Okay. What do you mean by speed?", "bn": "আচ্ছা। স্পিড বলতে কী বোঝাচ্ছেন?" },
+          { "who": "you", "en": "The pages open slowly, so people leave. What I'm trying to say is, the site needs to be faster.", "bn": "পেজগুলো ধীরে খোলে, তাই মানুষ চলে যায়। আমি আসলে যেটা বলতে চাইছি, সাইটটা আরও দ্রুত হওয়া দরকার।" },
+          { "who": "other", "en": "Got it. So what do we need to do?", "bn": "বুঝেছি। তাহলে আমাদের কী করতে হবে?" },
+          { "who": "you", "en": "You need to buy a new website. Sorry, I said that wrong. You need a better hosting plan, not a new website.", "bn": "আপনাদের নতুন ওয়েবসাইট কিনতে হবে। দুঃখিত, ভুল বলেছি। নতুন ওয়েবসাইট না, আপনাদের দরকার আরও ভালো একটা হোস্টিং প্ল্যান।" },
+          { "who": "other", "en": "Oh, that's a relief. Please send me the details.", "bn": "ওহ, তাহলে তো স্বস্তি। বিস্তারিত পাঠিয়ে দিন।" }
+        ]
+      },
+      "speak": {
+        "prompt": "এক মিনিট ধরে ক্লায়েন্টকে একটা প্রজেক্টের আপডেট দাও। ইচ্ছে করে দুই-তিনটা ভুল বলো আর সাথে সাথে ঠিক করে এগিয়ে যাও, থামবে না।",
+        "frame": ["Here's a quick update. …", "Sorry, I mean …", "Let me say that again. …", "What I'm trying to say is …"],
+        "seconds": 60,
+        "sample": "Hi David, here's a quick update. The new homepage is ready, and I sent it to you on Monday. Sorry, I mean Tuesday. The contact form is also working now. Next, I'll fix the photos on the product pages. They load very slowly, so customers wait too long. Let me say that again. The photos are too big, so the pages load slowly. I'll make them smaller without losing quality. After that, the site will be much faster. What I'm trying to say is, by the end of this week, the site should feel quick on every phone. I'll send you another update on Friday."
+      },
+      "mission": "এক মিনিট ধরে আজকের দিনের কথা ফোনে রেকর্ড করো। ভুল হলে থামবে না, \"Sorry, I mean\" বলে ঠিক করে এগোবে। পরে শুনে গুনে দেখো, কয়বার না থেমে ঠিক করতে পারলে।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w02cp",
+    "title": "সপ্তাহ ২ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি আটকে গেলে বাঁচার বাক্যগুলো শিখেছ: ভাবার সময় নেওয়া, আবার বলতে বলা, মিলিয়ে নেওয়া, শব্দ না পেলে বর্ণনা করা, না জানলে পরে জানানো, আর ভুল ঠিক করে এগোনো। এখন থেকে কোনো কলেই তোমাকে চুপ করে বসে থাকতে হবে না।",
+    "selfCheck": [
+      "আমি এখন কঠিন প্রশ্নে চুপ না থেকে একটা বাক্য বলে ভাবার সময় নিতে পারি।",
+      "আমি এখন লজ্জা না পেয়ে কাউকে আবার বলতে বা ধীরে বলতে বলতে পারি।",
+      "আমি এখন ক্লায়েন্টের কথা নিজের মুখে ফিরিয়ে বলে মিলিয়ে নিতে পারি।",
+      "আমি এখন শব্দ মনে না পড়লে জিনিসটা বর্ণনা করে কথা চালিয়ে যেতে পারি।",
+      "আমি এখন না জানলে সৎভাবে বলে কবে জানাব তা বলতে পারি, আর ভুল হলে ঠিক করে এগিয়ে যেতে পারি।"
+    ],
+    "talk": {
+      "prompt": "দুই মিনিট ধরে বলো, একটা কঠিন কলে তুমি কীভাবে শান্ত থাকবে। প্রতিটা অবস্থায় কোন বাক্য বলবে, উদাহরণসহ বলো।",
+      "frame": ["If I need time to think, I'll say …", "If I don't hear something, I'll say …", "If I can't find a word, I'll …", "If I don't know the answer, I'll …", "If I make a mistake, I'll …"],
+      "seconds": 120
+    },
+    "roleplay": {
+      "title": "একটার পর একটা প্রশ্ন করা ক্লায়েন্ট",
+      "scenario": "ডেভিড নামের এক ক্লায়েন্ট তার ক্লিনিকের ওয়েবসাইট নিয়ে একটার পর একটা প্রশ্ন করবেন, কিছু কঠিন, কিছু অস্পষ্ট। তুমি এই সপ্তাহের বাক্যগুলো দিয়ে সময় নেবে, আবার বলতে বলবে, মিলিয়ে নেবে, আর না জানলে পরে জানানোর কথা দেবে।",
+      "prompt": "Let's do a speaking practice. You are David, the manager of a small dental clinic in the UK. I'm a web developer, and you're thinking about hiring me to rebuild your clinic's website and add online booking. Ask me practical questions, one at a time: how long it will take, how much it will cost, whether patients can book from their phones, whether AI can answer patient questions, and how I'll keep the site safe. Sometimes ask a question that's hard to answer right away. Sometimes say something a little unclear, so I have to ask you to repeat it or check that I understood. Speak simple English at a calm pace, one or two sentences at a time, and wait for my answer. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Start now by greeting me as David."
+    }
+  }
+}

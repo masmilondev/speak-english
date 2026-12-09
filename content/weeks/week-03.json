@@ -1,0 +1,291 @@
+{
+  "week": 3,
+  "lessons": [
+    {
+      "id": "w03d1",
+      "title": "ধীরে বলা আর থামা",
+      "titleEn": "Slowing down and pausing",
+      "goal": "স্বাভাবিকের চেয়ে একটু ধীরে, প্রতিটা ভাবনার পরে থেমে, এক বাক্যে একটা কথা বলতে পারবে।",
+      "idea": {
+        "title": "একটু ধীরে বললে বেশি আত্মবিশ্বাসী শোনায়",
+        "body": [
+          "নার্ভাস হলে আমরা দ্রুত বলি, যেন তাড়াতাড়ি শেষ করে বাঁচি। তাতে শব্দগুলো একটার গায়ে আরেকটা লেগে যায়, ক্লায়েন্ট বোঝে না, আবার বলতে বলে, আর তুমি আরও নার্ভাস হও। অনেক সময় সমস্যা উচ্চারণে না, গতিতে।",
+          "উপায় উল্টো দিকে: যতটা ধীরে বলা তোমার কাছে স্বাভাবিক লাগে, তার চেয়েও একটু ধীরে বলো। কমায় আধা সেকেন্ড থামো, বাক্যের শেষে পুরো এক সেকেন্ড। এক বাক্যে একটাই কথা। তোমার কাছে ধীর লাগবে, ক্লায়েন্টের কাছে লাগবে শান্ত আর নিশ্চিত।",
+          "থামার সময়টা নষ্ট না। ওই আধা সেকেন্ডেই মাথা পরের বাক্য তৈরি করে, আর নিঃশ্বাসও নেওয়া হয়। থামতে শিখলে আটকে যাওয়াও কমে আসবে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Good morning. Thanks for joining.", "bn": "শুভ সকাল। যোগ দেওয়ার জন্য ধন্যবাদ।", "note": "\"morning\" এর পরে পুরো এক সেকেন্ড থামো। শুরুটা ধীর হলে পুরো কলটাই শান্ত গতিতে চলে।" },
+        { "en": "The website is ready. I sent you the link this morning.", "bn": "ওয়েবসাইট তৈরি। আজ সকালে আপনাকে লিংকটা পাঠিয়েছি।", "note": "দুই বাক্য, দুই ভাবনা। \"ready\" এর পরে পুরো থামো, যেন একটা দরজা বন্ধ করে পরেরটা খুলছ।" },
+        { "en": "First, I fixed the menu. Then, I updated the photos.", "bn": "প্রথমে মেনুটা ঠিক করেছি। তারপর ছবিগুলো বদলেছি।", "note": "\"First\" আর \"Then\" এর পরে কমায় আধা সেকেন্ড থামো। ধাপগুলো তখন আলাদা আলাদা শোনাবে।" },
+        { "en": "The site is faster now, and it works well on phones.", "bn": "সাইটটা এখন আরও দ্রুত, আর ফোনেও ভালো চলে।", "note": "\"now\" এর পরে কমায় একটু থামো। দুই অংশ, দুই নিঃশ্বাস, একটানা বলবে না।" },
+        { "en": "There are two problems. The first is speed. The second is the old design.", "bn": "দুইটা সমস্যা আছে। প্রথমটা স্পিড। দ্বিতীয়টা পুরনো ডিজাইন।", "note": "তিনটা ছোট বাক্য। প্রতিটার পরে থামো, যাতে ক্লায়েন্ট মনে মনে গুনতে পারে, এক, দুই।" },
+        { "en": "If everything looks good, we can go live on Friday, after a final check.", "bn": "সব ঠিক থাকলে, শেষবার দেখে নিয়ে শুক্রবার লাইভ করতে পারব।", "note": "দুইটা কমা, দুইবার থামা। পুরোটা এক নিঃশ্বাসে বলার চেষ্টা কোরো না, \"Friday\" তে একটু জোর দাও।" }
+      ],
+      "dialogue": {
+        "setting": "সাপ্তাহিক কলের শুরুতে ক্লায়েন্টকে ধীরে, থেমে থেমে কাজের আপডেট দিচ্ছ।",
+        "otherName": "Chen",
+        "otherRole": "ট্রাভেল এজেন্সির মালিক",
+        "lines": [
+          { "who": "other", "en": "Hi, sorry I'm a few minutes late.", "bn": "হাই, কয়েক মিনিট দেরি হয়ে গেল, দুঃখিত।" },
+          { "who": "you", "en": "No problem. Good morning. Thanks for joining.", "bn": "কোনো সমস্যা নেই। শুভ সকাল। যোগ দেওয়ার জন্য ধন্যবাদ।" },
+          { "who": "other", "en": "So, where are we with the website?", "bn": "তো, ওয়েবসাইটের কাজ কতদূর?" },
+          { "who": "you", "en": "The website is ready. I sent you the link this morning.", "bn": "ওয়েবসাইট তৈরি। আজ সকালে আপনাকে লিংকটা পাঠিয়েছি।" },
+          { "who": "other", "en": "Great. What did you change since last week?", "bn": "দারুণ। গত সপ্তাহের পর কী কী বদলালেন?" },
+          { "who": "you", "en": "First, I fixed the menu. Then, I updated the photos. The site is faster now, and it works well on phones.", "bn": "প্রথমে মেনুটা ঠিক করেছি। তারপর ছবিগুলো বদলেছি। সাইটটা এখন আরও দ্রুত, আর ফোনেও ভালো চলে।" },
+          { "who": "other", "en": "Sounds good. When can we go live?", "bn": "ভালো শোনাচ্ছে। কবে লাইভ করতে পারব?" },
+          { "who": "you", "en": "If everything looks good, we can go live on Friday, after a final check.", "bn": "সব ঠিক থাকলে, শেষবার দেখে নিয়ে শুক্রবার লাইভ করতে পারব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দেড় মিনিট ধরে একটা প্রজেক্টের আপডেট দাও। এক বাক্যে একটাই কথা, প্রতিটা কমায় একটু থামো, প্রতিটা বাক্যের শেষে এক সেকেন্ড চুপ থাকো।",
+        "frame": ["Thanks for joining. …", "First, …", "Then, …", "There are two …", "If everything looks good, …"],
+        "seconds": 90,
+        "sample": "Good morning. Thanks for joining. I have a short update. The website is ready. I sent you the link this morning. First, I fixed the menu. It was hard to use on phones. Then, I updated the photos. They're smaller now, so the pages load faster. The site is faster now, and it works well on phones. There are two small things left. The first is the contact form. The second is the footer. I'll finish both tomorrow. If everything looks good, we can go live on Friday, after a final check. Do you have any questions so far?"
+      },
+      "mission": "আজকের ছয়টা বাক্য প্রথমে তোমার স্বাভাবিক গতিতে রেকর্ড করো, তারপর অর্ধেক গতিতে, প্রতিটা কমায় থেমে। দুটো পরপর শোনো। কোনটা বেশি আত্মবিশ্বাসী শোনায়, নিজেই বুঝবে।"
+    },
+    {
+      "id": "w03d2",
+      "title": "দরকারি শব্দে জোর দেওয়া",
+      "titleEn": "Stressing the key words",
+      "goal": "বাক্যের দরকারি শব্দে জোর দিয়ে, আর কাজের সাধারণ শব্দগুলো ঠিক জায়গায় ভর দিয়ে বলতে পারবে।",
+      "idea": {
+        "title": "সব শব্দ সমান না, দরকারিটায় জোর দাও",
+        "body": [
+          "বাংলায় আমরা প্রায় সব শব্দ সমান ভারে বলি। English এ তা করলে বাক্যটা একঘেয়ে শোনায়, আর ক্লায়েন্ট ধরতে পারে না কোনটা আসল খবর। শব্দ সব ঠিক, তবু মানেটা হারিয়ে যায়।",
+          "নিয়ম সহজ: যে শব্দ বাদ দিলে মানে বদলে যায়, সেটা একটু জোরে আর একটু লম্বা করে বলো। সংখ্যা, নাম, তারিখ, \"not\", \"new\"। ছোট শব্দগুলো, যেমন \"the\", \"to\", \"is\", হালকা আর দ্রুত। বিশেষ করে \"not\" হালকা বললে ক্লায়েন্ট উল্টো মানে শুনবে।",
+          "আর কিছু কাজের শব্দে আমরা ভুল জায়গায় ভর দিই। \"develop\" এর ভর মাঝে: de-VEL-op। \"important\" এর ভরও মাঝে: im-POR-tant। \"website\" আর \"deadline\" এর ভর শুরুতে: WEB-site, DEAD-line। এই চারটা ঠিক করলেই অনেক পরিষ্কার শোনাবে।"
+        ]
+      },
+      "chunks": [
+        { "en": "It's not ready yet.", "bn": "এখনো তৈরি হয়নি।", "note": "\"not\" এ পরিষ্কার জোর দাও। \"not\" হালকা বললে ক্লায়েন্ট শুনবে \"It's ready\", একদম উল্টো খবর।" },
+        { "en": "The deadline is Friday.", "bn": "ডেডলাইন শুক্রবার।", "note": "ভর দুই জায়গায়: DEAD-line আর FRI-day। মাঝের \"the\" আর \"is\" হালকা, দ্রুত।" },
+        { "en": "This step is really important.", "bn": "এই ধাপটা খুবই জরুরি।", "note": "im-POR-tant, ভর মাঝখানে। \"really\" তেও একটু জোর দাও, তাহলে কথাটার গুরুত্ব কানে পৌঁছায়।" },
+        { "en": "I develop websites for small businesses.", "bn": "আমি ছোট ব্যবসার জন্য ওয়েবসাইট ডেভেলপ করি।", "note": "de-VEL-op, ভর মাঝে, \"ডেভেলপ\" এর মতো শুরুতে না। WEB-site, ভর শুরুতে।" },
+        { "en": "We need two new pages, not three.", "bn": "নতুন পেজ লাগবে দুইটা, তিনটা না।", "note": "তিনটা শব্দে জোর: \"two\", \"new\", \"three\"। \"not\" এর আগে একটু থামো, যেন তুলনাটা কানে পৌঁছায়।" },
+        { "en": "Sarah needs the new homepage by March fifteenth.", "bn": "সারার নতুন হোমপেজটা লাগবে মার্চের পনেরো তারিখের মধ্যে।", "note": "নাম, নতুন জিনিস আর তারিখে জোর: SAR-ah, NEW, HOME-page, MARCH, fif-TEENTH। বাকি শব্দ হালকা।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্টের সাথে কাজের পরিকল্পনা মেলাচ্ছ, যেখানে সংখ্যা, নাম আর \"not\" ভুল শোনা চলবে না।",
+        "otherName": "Priya",
+        "otherRole": "স্কিনকেয়ার ব্র্যান্ডের মার্কেটিং ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Is the new homepage ready?", "bn": "নতুন হোমপেজ কি তৈরি?" },
+          { "who": "you", "en": "It's not ready yet. I'm working on the last section.", "bn": "এখনো তৈরি হয়নি। শেষের অংশটার কাজ করছি।" },
+          { "who": "other", "en": "Okay. Do we still need three new pages?", "bn": "আচ্ছা। আমাদের কি এখনো তিনটা নতুন পেজ লাগবে?" },
+          { "who": "you", "en": "We need two new pages, not three. The about page can stay as it is.", "bn": "নতুন পেজ লাগবে দুইটা, তিনটা না। অ্যাবাউট পেজটা যেমন আছে তেমনই থাকতে পারে।" },
+          { "who": "other", "en": "Got it. Remind me, who needs the homepage, and by when?", "bn": "বুঝেছি। আবার বলুন তো, হোমপেজটা কার লাগবে, আর কবের মধ্যে?" },
+          { "who": "you", "en": "Sarah needs the new homepage by March fifteenth.", "bn": "সারার নতুন হোমপেজটা লাগবে মার্চের পনেরো তারিখের মধ্যে।" },
+          { "who": "other", "en": "That's soon. Is there anything I should do?", "bn": "সময় তো কম। আমার কিছু করার আছে?" },
+          { "who": "you", "en": "Yes, please send me the product photos this week. This step is really important.", "bn": "হ্যাঁ, এই সপ্তাহের মধ্যে প্রোডাক্টের ছবিগুলো পাঠিয়ে দিন। এই ধাপটা খুবই জরুরি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দেড় মিনিট ধরে ক্লায়েন্টকে একটা ওয়েবসাইটের পরিকল্পনা বলো, যেখানে নাম, সংখ্যা, তারিখ আর \"not\" আছে। প্রতিটা দরকারি শব্দে জোর দাও, ছোট শব্দগুলো হালকা রাখো।",
+        "frame": ["The deadline is …", "We need …, not …", "It's not … yet, but …", "This step is really important, because …"],
+        "seconds": 90,
+        "sample": "Here's the plan for the new website. The deadline is Friday, March fifteenth. We need two new pages, not three, because the about page can stay. James will send the photos on Monday. I'll develop the pages on Tuesday and Wednesday. The contact form is not ready yet, but it will be ready by Thursday. On Thursday, I'll test the website on phones and laptops. This step is really important, because most visitors use their phones. On Friday morning, I'll send you the final link. If you find any problems, tell me before noon, and I'll fix them the same day."
+      },
+      "mission": "\"develop\", \"website\", \"important\", \"deadline\" প্রতিটা দশবার জোরে বলো, ভরের জায়গায় টেবিলে একটা টোকা দিয়ে। তারপর প্রতিটা দিয়ে নিজের কাজের একটা করে বাক্য বলো।"
+    },
+    {
+      "id": "w03d3",
+      "title": "কঠিন ধ্বনি ১: F, V, W",
+      "titleEn": "Tricky sounds 1: F, V, W",
+      "goal": "F, V আর W তিনটা আলাদা ধ্বনি মুখের ঠিক ভঙ্গিতে বলতে পারবে, যাতে \"five files\" আর \"very\" পরিষ্কার শোনায়।",
+      "idea": {
+        "title": "তিনটা ধ্বনি, তিনটা মুখের ভঙ্গি",
+        "body": [
+          "বাংলায় F, V আর W নেই, তাই আমরা কাছের ধ্বনি দিয়ে চালাই। F হয়ে যায় দুই ঠোঁটের \"ফ\", প্রায় প এর মতো। V হয়ে যায় \"ভ\" বা \"ব\"। W ও হয়ে যায় \"ভ\"। ফলে \"we will work\" শোনায় \"ভি ভিল ভার্ক\", আর ক্লায়েন্টকে কষ্ট করে বুঝে নিতে হয়।",
+          "ঠিক করার চাবি কান না, মুখের ভঙ্গি। F: নিচের ঠোঁট ওপরের দাঁতে আলতো ছোঁয়াও, তারপর বাতাস ছাড়ো, দুই ঠোঁট এক হবে না। V: একই ভঙ্গি, শুধু গলা কাঁপবে, গলায় আঙুল রাখলে টের পাবে। W: দাঁত ঠোঁট ছোঁবে না, ঠোঁট গোল করে সামনে আনো, যেন \"উ\" বলছ, তারপর খুলে দাও।",
+          "প্রথম কয়েক দিন আয়না লাগবে। ধীরে বলো, ভঙ্গিটা চোখে দেখো। মুখ একবার শিখে গেলে পরে আর ভাবতে হবে না, নিজে থেকেই ঠিক হবে।"
+        ]
+      },
+      "chunks": [
+        { "en": "We will work on it.", "bn": "আমরা এটা নিয়ে কাজ করব।", "note": "তিনটা W। প্রতিবার ঠোঁট গোল করে সামনে আনো, যেন \"উ\" বলছ, দাঁত ঠোঁট ছোঁবে না। \"ভি ভিল ভার্ক\" যেন না শোনায়।" },
+        { "en": "That's very helpful.", "bn": "এটা খুব কাজে লাগল।", "note": "\"very\" তে নিচের ঠোঁট ওপরের দাঁতে, আর গলা কাঁপবে। ভ এর মতো দুই ঠোঁট এক করবে না। \"helpful\" এর F এ শুধু বাতাস।" },
+        { "en": "I sent five files.", "bn": "পাঁচটা ফাইল পাঠিয়েছি।", "note": "F এ নিচের ঠোঁট দাঁতে, তারপর বাতাস ছাড়ো। প এর মতো দুই ঠোঁটে ফাটাবে না। \"five\" এর শেষের V এ গলা কাঁপবে।" },
+        { "en": "The first version is fine.", "bn": "প্রথম ভার্সনটা ঠিক আছে।", "note": "\"first\" আর \"fine\" এ শুধু বাতাস, \"version\" এ কাঁপুনি। ঠোঁট-দাঁতের ভঙ্গি একই, শুধু গলা চালু আর বন্ধ।" },
+        { "en": "We found a few problems with the video.", "bn": "ভিডিওটাতে কয়েকটা সমস্যা পেয়েছি।", "note": "\"We\" তে গোল ঠোঁট, \"found\" আর \"few\" তে বাতাস, \"video\" তে কাঁপুনি। খুব ধীরে শুরু করো, তারপর গতি বাড়াও।" },
+        { "en": "I'll fix the form and the footer by Wednesday evening.", "bn": "বুধবার সন্ধ্যার মধ্যে ফর্ম আর ফুটার ঠিক করে দেব।", "note": "আগে শুধু \"fix the form\", তারপর \"Wednesday evening\", শেষে পুরোটা। \"Wednesday\" তে ঠোঁট গোল, \"evening\" এ দাঁত।" }
+      ],
+      "dialogue": {
+        "setting": "ফিটনেস স্টুডিওর ক্লায়েন্টের সাথে ফাইল আর নতুন ভার্সন নিয়ে কথা, যেখানে F, V আর W বারবার আসছে।",
+        "otherName": "Emma",
+        "otherRole": "ফিটনেস স্টুডিওর মালিক",
+        "lines": [
+          { "who": "other", "en": "Hi! Did you get my feedback on the website?", "bn": "হাই। ওয়েবসাইট নিয়ে আমার মতামতটা পেয়েছেন?" },
+          { "who": "you", "en": "Yes, I did. That's very helpful. We will work on it this week.", "bn": "হ্যাঁ, পেয়েছি। খুব কাজে লাগল। এই সপ্তাহেই আমরা এটা নিয়ে কাজ করব।" },
+          { "who": "other", "en": "Great. Did you send the new design?", "bn": "দারুণ। নতুন ডিজাইনটা পাঠিয়েছেন?" },
+          { "who": "you", "en": "Yes, I sent five files this morning. The first version is fine, but we found a few problems with the video.", "bn": "হ্যাঁ, আজ সকালে পাঁচটা ফাইল পাঠিয়েছি। প্রথম ভার্সনটা ঠিক আছে, তবে ভিডিওটাতে কয়েকটা সমস্যা পেয়েছি।" },
+          { "who": "other", "en": "What kind of problems?", "bn": "কী ধরনের সমস্যা?" },
+          { "who": "you", "en": "It loads very slowly on phones. I'll make the file smaller.", "bn": "ফোনে খুব ধীরে লোড হয়। ফাইলটা ছোট করে দেব।" },
+          { "who": "other", "en": "Okay. And what about the contact form?", "bn": "আচ্ছা। আর কন্টাক্ট ফর্মটা?" },
+          { "who": "you", "en": "I'll fix the form and the footer by Wednesday evening.", "bn": "বুধবার সন্ধ্যার মধ্যে ফর্ম আর ফুটার ঠিক করে দেব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দেড় মিনিট ধরে একটা ফিটনেস ওয়েবসাইটের কাজের খবর দাও, যেখানে F, V আর W ওয়ালা শব্দ অনেক। ধীরে বলো, প্রতিটা ধ্বনিতে মুখের ভঙ্গি ঠিক রাখো।",
+        "frame": ["We will …", "The first version …", "We found a few …", "I'll fix … by …"],
+        "seconds": 90,
+        "sample": "We will work on a new website for a fitness studio. The first version is almost finished. It has five pages, a video on the homepage and a form for free classes. We found a few problems last week. The video was very slow on phones, so I made the file smaller. The form was fine on laptops, but it failed on some phones. I'll fix the form by Wednesday evening. After that, we will add the new photos. The owner, Emma, is very happy with the work so far. We will go live in five days, if everything works well."
+      },
+      "mission": "আয়নার সামনে \"five\", \"very\", \"we\" প্রতিটা দশবার বলো, মুখের দিকে তাকিয়ে। F আর V তে দাঁত ঠোঁট ছুঁচ্ছে কি না, W তে ঠোঁট গোল হচ্ছে কি না দেখো। শেষে আজকের শেষ বাক্যটা তিনবার।"
+    },
+    {
+      "id": "w03d4",
+      "title": "কঠিন ধ্বনি ২: Z, SH, TH",
+      "titleEn": "Tricky sounds 2: Z, SH, TH",
+      "goal": "Z, S, SH আর TH আলাদা করে বলতে পারবে, যাতে \"easy\", \"she\" আর \"three\" পরিষ্কার শোনায়।",
+      "idea": {
+        "title": "জিভ আর ঠোঁট কোথায় থাকে, সেটাই আসল",
+        "body": [
+          "আমরা Z কে বলি \"জ\", তাই \"easy\" শোনায় \"ইজি\", \"busy\" শোনায় \"বিজি\", যেখানে জিভ তালুতে ঠেকে যায়। S আর SH গুলিয়ে যায়, \"see\" আর \"she\", \"same\" আর \"shame\" একই শোনায়। আর TH হয়ে যায় \"থ\" বা \"দ\": \"three\" হয় \"থ্রি\", \"this\" হয় \"দিস\"।",
+          "Z আসলে S এর মতোই, জিভ ওপরের দাঁতের ঠিক পেছনে, তালু ছোঁবে না। পার্থক্য শুধু গলায়: Z এ গলা কাঁপে, মৌমাছির গুঞ্জনের মতো। S এ ঠোঁট হাসির মতো চওড়া, সাপের হিসহিস। SH এ ঠোঁট সামনে গোল, কাউকে চুপ করতে বলার \"শশশ\" এর মতো।",
+          "TH এ জিভের ডগা দুই সারি দাঁতের মাঝে আলতো বের করো, তারপর বাতাস ছাড়ো। \"think\", \"three\" তে শুধু বাতাস। \"this\", \"the\" তে একই ভঙ্গি, সাথে গলার কাঁপুনি। আয়নায় জিভের ডগা একটু দেখা গেলে বুঝবে ঠিক হচ্ছে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Thanks, this is easy.", "bn": "ধন্যবাদ, এটা সহজ।", "note": "\"Thanks\" এ জিভের ডগা দাঁতের মাঝে, শুধু বাতাস, থ না। \"this\" এ একই জায়গা, সাথে কাঁপুনি, দ না। \"easy\" তে জ না, গুঞ্জনের Z।" },
+        { "en": "She sees the same problem.", "bn": "উনিও একই সমস্যা দেখছেন।", "note": "\"She\" তে ঠোঁট সামনে গোল, শ। \"sees\" আর \"same\" এ ঠোঁট হাসির মতো চওড়া, স। \"sees\" এর শেষটা Z, গলা কাঁপবে।" },
+        { "en": "I think the design is ready.", "bn": "আমার মনে হয় ডিজাইনটা তৈরি।", "note": "\"think\" এ জিভ দাঁতের মাঝে, বাতাস। \"design\" এর মাঝে Z: জিভ তালু ছোঁবে না, দাঁতের পেছনে থেকে গুঞ্জন করবে।" },
+        { "en": "I'm busy this week, but I'm free next Thursday.", "bn": "এই সপ্তাহে ব্যস্ত, তবে সামনের বৃহস্পতিবার ফাঁকা আছি।", "note": "\"busy\" তে মাঝে মৌমাছির মতো Z, \"বিজি\" না। \"this\" আর \"Thursday\" তে জিভ দাঁতের মাঝে, দ বা থ না।" },
+        { "en": "These three pages should share the same colors.", "bn": "এই তিনটা পেজে একই রং থাকা উচিত।", "note": "শব্দ ধরে ধরে ধীরে বলো। \"these\", \"three\" তে জিভ বাইরে, \"share\" এ ঠোঁট গোল, \"same\" এ চওড়া, \"colors\" এর শেষে Z।" },
+        { "en": "I think there's a small issue, but it's easy to fix this week.", "bn": "মনে হচ্ছে ছোট একটা সমস্যা আছে, তবে এই সপ্তাহেই সহজে ঠিক করা যাবে।", "note": "\"issue\" এর মাঝে SH, \"ইস্যু\" না, প্রায় \"ইশু\"। \"easy\" তে Z, \"this\" এ জিভ বাইরে। প্রথমে অর্ধেক গতিতে বলো।" }
+      ],
+      "dialogue": {
+        "setting": "ইন্টেরিয়র ডিজাইন কোম্পানির ক্লায়েন্টের সাথে সাইটের একটা সমস্যা আর নতুন পেজ নিয়ে কথা।",
+        "otherName": "Maria",
+        "otherRole": "ইন্টেরিয়র ডিজাইন কোম্পানির মালিক",
+        "lines": [
+          { "who": "other", "en": "Hi. I think there's a problem with the gallery page.", "bn": "হাই। মনে হচ্ছে গ্যালারি পেজে একটা সমস্যা আছে।" },
+          { "who": "you", "en": "Yes, I saw it. I think there's a small issue, but it's easy to fix this week.", "bn": "হ্যাঁ, দেখেছি। মনে হচ্ছে ছোট একটা সমস্যা, তবে এই সপ্তাহেই সহজে ঠিক করা যাবে।" },
+          { "who": "other", "en": "Good. My partner Priya noticed it too, on her phone.", "bn": "ভালো। আমার পার্টনার প্রিয়াও এটা খেয়াল করেছেন, ওনার ফোনে।" },
+          { "who": "you", "en": "Yes, she sees the same problem. The photos are too big for phones.", "bn": "হ্যাঁ, উনিও একই সমস্যা দেখছেন। ছবিগুলো ফোনের জন্য অনেক বড়।" },
+          { "who": "other", "en": "I see. And what about the three new pages?", "bn": "বুঝলাম। আর নতুন তিনটা পেজের কী অবস্থা?" },
+          { "who": "you", "en": "I think the design is ready. These three pages should share the same colors.", "bn": "আমার মনে হয় ডিজাইনটা তৈরি। এই তিনটা পেজে একই রং থাকা উচিত।" },
+          { "who": "other", "en": "Great. Can we meet this week to go through it?", "bn": "দারুণ। এই সপ্তাহে একবার বসে সব দেখে নিতে পারি?" },
+          { "who": "you", "en": "I'm busy this week, but I'm free next Thursday.", "bn": "এই সপ্তাহে ব্যস্ত, তবে সামনের বৃহস্পতিবার ফাঁকা আছি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দেড় মিনিট ধরে একটা ডিজাইন রিভিউয়ের কথা বলো: কী ঠিক আছে, কী সমস্যা, কবে ঠিক হবে। Z, SH আর TH ওয়ালা শব্দগুলো ধীরে, ঠিক ভঙ্গিতে বলো।",
+        "frame": ["I think …", "These three pages …", "She says …", "I'm busy this week, but …"],
+        "seconds": 90,
+        "sample": "I think the new design is almost ready. These three pages share the same colors, so the site looks clean. The client, Maria, is happy with it. She says the homepage is easy to use. But she sees one problem. The photos load slowly on phones. I think this is easy to fix. I'll make the photos smaller and test them again. There's also a small issue with the share button. It shows the wrong image. I'm busy this week with another project, but I'll fix both things by Thursday. Then I'll share the new link with her. That should be the last change."
+      },
+      "mission": "চারটা জোড়া দশবার করে বলো: \"see, she\", \"same, shame\", \"sink, think\", \"ice, eyes\"। Z এর বেলায় গলায় হাত রেখে কাঁপুনি টের পাও কি না দেখো, আর TH এ আয়নায় জিভের ডগা দেখা যাচ্ছে কি না।"
+    },
+    {
+      "id": "w03d5",
+      "title": "সংখ্যা, তারিখ, সময়, টাকা",
+      "titleEn": "Numbers, dates, times and money",
+      "goal": "সংখ্যা, দাম, তারিখ, সময় আর শতাংশ এমনভাবে বলতে পারবে যাতে কোনো ভুল বোঝাবুঝি না হয়।",
+      "idea": {
+        "title": "সংখ্যায় ভুল মানে টাকায় ভুল",
+        "body": [
+          "কলে সবচেয়ে দামি ভুল হয় সংখ্যায়। \"fifteen\" আর \"fifty\", \"thirteen\" আর \"thirty\" খারাপ লাইনে প্রায় একই শোনায়। তুমি বললে পনেরো দিন, ক্লায়েন্ট শুনল পঞ্চাশ। একটা সংখ্যার ভুলে দাম, ডেডলাইন, সব গোলমাল হয়ে যায়।",
+          "পার্থক্যটা ভরে। \"fifteen\" এ ভর শেষে, fif-TEEN, শেষের \"টিন\" লম্বা আর জোরে। \"fifty\" তে ভর শুরুতে, FIF-ty, শেষটা ছোট আর হালকা। \"thirteen\" আর \"thirty\", \"fourteen\" আর \"forty\" তেও একই নিয়ম।",
+          "আর জরুরি সংখ্যা বলার পর একটা অভ্যাস করো: অঙ্ক ধরে আবার বলো। \"Fifteen, one five.\" বড় অঙ্ক দুইভাবে বলো: \"twelve hundred, that's one thousand two hundred.\" তাহলে ভুল শোনার আর সুযোগই থাকে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "It's thirteen, not thirty.", "bn": "তেরো, ত্রিশ না।", "note": "thir-TEEN, ভর শেষে, \"টিন\" লম্বা। THIR-ty, ভর শুরুতে, শেষটা ছোট। মাঝের \"not\" এ জোর দাও।" },
+        { "en": "That's fifteen, one five.", "bn": "মানে পনেরো, এক পাঁচ।", "note": "fif-TEEN বলে একটু থামো, তারপর অঙ্ক দুটো আলাদা করে বলো। ভুল শোনার আর কোনো সুযোগ থাকে না।" },
+        { "en": "The meeting is at three thirty, your time.", "bn": "মিটিং আপনার সময় সাড়ে তিনটায়।", "note": "অন্য টাইম জোনের ক্লায়েন্টকে সবসময় \"your time\" বা \"my time\" বলো। \"three\" তে জিভ দাঁতের মাঝে।" },
+        { "en": "Traffic went up by fifteen percent last month.", "bn": "গত মাসে ভিজিটর পনেরো শতাংশ বেড়েছে।", "note": "fif-TEEN আর per-CENT, দুই জায়গাতেই ভর শেষে। সংখ্যাটা একটু ধীরে, বাকিটা স্বাভাবিক গতিতে।" },
+        { "en": "The total is twelve hundred dollars, that's one thousand two hundred.", "bn": "মোট বারোশো ডলার, মানে এক হাজার দুইশো।", "note": "বড় অঙ্ক দুইভাবে বলো, একবার ছোট করে, একবার পুরোটা। টাকার কথায় এভাবে মিলিয়ে নেওয়া খুব জরুরি।" },
+        { "en": "So that's Tuesday, March fifth, at nine in the morning, your time.", "bn": "তাহলে মঙ্গলবার, পাঁচই মার্চ, আপনার সময় সকাল নয়টা।", "note": "দিন, তারিখ, সময়, প্রতিটার পরে কমায় থামো। মিটিং ঠিক হওয়ার পর শেষে একবার এভাবে মিলিয়ে নাও।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্টের সাথে গত মাসের সংখ্যা, পরের ধাপের দাম আর পরের কলের সময় ঠিক করছ।",
+        "otherName": "James",
+        "otherRole": "আমেরিকার একটা বেকারির মালিক",
+        "lines": [
+          { "who": "other", "en": "How did the website do last month?", "bn": "গত মাসে ওয়েবসাইটের অবস্থা কেমন ছিল?" },
+          { "who": "you", "en": "Traffic went up by fifteen percent last month. That's fifteen, one five.", "bn": "গত মাসে ভিজিটর পনেরো শতাংশ বেড়েছে। মানে পনেরো, এক পাঁচ।" },
+          { "who": "other", "en": "Nice. And how many new orders did we get?", "bn": "ভালো। আর নতুন অর্ডার কতগুলো এসেছে?" },
+          { "who": "you", "en": "Thirteen new orders. It's thirteen, not thirty.", "bn": "তেরোটা নতুন অর্ডার। তেরো, ত্রিশ না।" },
+          { "who": "other", "en": "Okay. What's the price for the next phase?", "bn": "আচ্ছা। পরের ধাপের দাম কত?" },
+          { "who": "you", "en": "The total is twelve hundred dollars, that's one thousand two hundred.", "bn": "মোট বারোশো ডলার, মানে এক হাজার দুইশো।" },
+          { "who": "other", "en": "Fine. Let's talk again next Tuesday, at nine in the morning.", "bn": "ঠিক আছে। সামনের মঙ্গলবার সকাল নয়টায় আবার কথা বলি।" },
+          { "who": "you", "en": "So that's Tuesday, March fifth, at nine in the morning, your time.", "bn": "তাহলে মঙ্গলবার, পাঁচই মার্চ, আপনার সময় সকাল নয়টা।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দেড় মিনিট ধরে একজন ক্লায়েন্টকে মাসিক রিপোর্ট শোনাও: ভিজিটর, অর্ডার, শতাংশ, খরচ আর পরের কলের তারিখ ও সময়। প্রতিটা সংখ্যা ধীরে বলো, জরুরিগুলো আবার মিলিয়ে দাও।",
+        "frame": ["Last month, traffic went up by …", "That's …", "The total is …", "Our next call is on …"],
+        "seconds": 90,
+        "sample": "Here's your monthly report. Last month, traffic went up by fifteen percent. That's fifteen, one five. We had two thousand three hundred visitors in total. You got thirteen new orders. That's thirteen, not thirty, so we still have work to do. Most visitors came from Google, about sixty percent. The ad budget was four hundred fifty dollars. For next month, the total is twelve hundred dollars. That's one thousand two hundred, for the new blog posts and the speed work. Our next call is on Tuesday, March fifth, at nine in the morning, your time. I'll send this report by email today."
+      },
+      "mission": "আজ চোখে পড়া পাঁচটা সংখ্যা English এ জোরে বলো: বিলের টাকা, ঘড়ির সময়, আজকের তারিখ। প্রতিটা বলার পর অঙ্ক ধরে আবার বলো। শেষে \"fifteen, fifty\" আর \"thirteen, thirty\" দশবার।"
+    },
+    {
+      "id": "w03d6",
+      "title": "ইমেইল, লিংক আর বানান বলা",
+      "titleEn": "Spelling out emails, links and names",
+      "goal": "নামের বানান, ইমেইল ঠিকানা আর ওয়েবসাইটের লিংক এমনভাবে বলতে পারবে যাতে অন্যজন এক বারেই ঠিক লিখে নিতে পারে।",
+      "idea": {
+        "title": "লিংক আর ইমেইল বলো টুকরো টুকরো করে",
+        "body": [
+          "ইমেইল বা লিংক বলতে গিয়ে আমরা পুরোটা একটানা দ্রুত বলে ফেলি, কারণ আমরা তো জানি। কিন্তু যে লিখছে, সে প্রতিটা অক্ষর আলাদা করে শুনছে। ফলে ইমেইল যায় ভুল ঠিকানায়, আর দুজনেরই সময় নষ্ট।",
+          "টুকরো টুকরো করে বলো, প্রতিটা টুকরোর পরে থামো, যাতে অন্যজন লিখে নিতে পারে। চিহ্নগুলোর নাম শিখে নাও: @ হলো \"at\", . হলো \"dot\", - হলো \"dash\", _ হলো \"underscore\", / হলো \"slash\"। সব ছোট হাতের অক্ষর হলে শেষে বলো \"all lowercase\"।",
+          "যেসব অক্ষর ফোনে একরকম শোনায়, যেমন M আর N, B আর D, P আর T, সেগুলোর সাথে একটা শব্দ জুড়ে দাও: \"M for Mike\", \"N for November\", \"B for Bravo\"। আর শেষে সবসময় বলো, \"Could you read it back to me?\""
+        ]
+      },
+      "chunks": [
+        { "en": "That's M for Mike.", "bn": "মানে M, Mike এর M।", "note": "ফোনে M আর N একই রকম শোনায়। অক্ষরের পরে একটা চেনা শব্দ জুড়ে দাও, আর শব্দটা স্পষ্ট করে বলো।" },
+        { "en": "Could you read it back to me?", "bn": "একবার আমাকে পড়ে শোনাবেন?", "note": "ইমেইল বা লিংক বলার পর সবসময় এটা বলো। অন্যজন পড়ে শোনালে তুমি নিশ্চিত হবে সে ঠিক লিখেছে।" },
+        { "en": "My email is {name} at gmail dot com.", "bn": "আমার ইমেইল ...@gmail.com।", "note": "\"at\" আর \"dot\" এর আগে-পরে একটু থামো, তিনটা আলাদা টুকরো। নামের জায়গায় তোমার ইমেইলের আসল প্রথম অংশটা বলো।" },
+        { "en": "Is that B for Bravo, or D for Delta?", "bn": "ওটা কি Bravo এর B, নাকি Delta এর D?", "note": "অন্যের বানানে সন্দেহ হলে এভাবে জিজ্ঞেস করো। \"or\" এর আগে একটু থামো, প্রথম অংশে গলা ওঠে, শেষে নামে।" },
+        { "en": "Your email is sarah underscore lee at outlook dot com, right?", "bn": "আপনার ইমেইল sarah_lee@outlook.com, তাই তো?", "note": "\"underscore\" মানে নিচের দাগ, \"dash\" মানে মাঝের ছোট দাগ। দুটো গুলিয়ে ফেললে ইমেইল পৌঁছাবে না।" },
+        { "en": "The page is nimbus dash plants dot com slash pricing, all lowercase.", "bn": "পেজটা nimbus-plants.com/pricing, সব ছোট হাতের অক্ষরে।", "note": "টুকরো ধরে বলো, প্রতিটার পরে থামো: \"nimbus\", \"dash plants\", \"dot com\", \"slash pricing\"। \"all lowercase\" মানে সব ছোট হাতের।" }
+      ],
+      "dialogue": {
+        "setting": "নতুন এক ক্লায়েন্টের সাথে কলের শেষে ইমেইল আর লিংক আদান-প্রদান।",
+        "otherName": "Sarah",
+        "otherRole": "অনলাইন গাছের দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Where should I send the login details for the site?", "bn": "সাইটের লগইনের তথ্য কোথায় পাঠাব?" },
+          { "who": "you", "en": "My email is {name} at gmail dot com. Could you read it back to me?", "bn": "আমার ইমেইল ...@gmail.com। একবার আমাকে পড়ে শোনাবেন?" },
+          { "who": "other", "en": "Sure. It's your name, at gmail dot com. And mine is sarah underscore lee at outlook dot com.", "bn": "অবশ্যই। আপনার নাম, তারপর অ্যাট জিমেইল ডট কম। আর আমারটা sarah_lee@outlook.com।" },
+          { "who": "you", "en": "Your email is sarah underscore lee at outlook dot com, right?", "bn": "আপনার ইমেইল sarah_lee@outlook.com, তাই তো?" },
+          { "who": "other", "en": "That's right. Which page did you want to show me?", "bn": "ঠিক। কোন পেজটা দেখাতে চাইছিলেন?" },
+          { "who": "you", "en": "The page is nimbus dash plants dot com slash pricing, all lowercase.", "bn": "পেজটা nimbus-plants.com/pricing, সব ছোট হাতের অক্ষরে।" },
+          { "who": "other", "en": "Sorry, does it start with an N or an M?", "bn": "দুঃখিত, শুরুতে N নাকি M?" },
+          { "who": "you", "en": "It starts with N for November. The M is in the middle, that's M for Mike.", "bn": "শুরুতে N, November এর N। M টা মাঝখানে, Mike এর M।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দেড় মিনিট ধরে নতুন একজন টিম মেম্বারকে একজন ক্লায়েন্টের যোগাযোগের তথ্য দাও: নামের বানান, ইমেইল, ওয়েবসাইট আর একটা পেজের লিংক। টুকরো টুকরো করে, থেমে থেমে বলো।",
+        "frame": ["Her name is …", "Let me spell that. …", "Her email is …", "The page is …", "Could you read …"],
+        "seconds": 90,
+        "sample": "Let me give you the details for our new client. Her name is Priya Nair. Let me spell that. Priya is P, R, I, Y, A. Nair is N for November, A, I, R. Her email is priya dot nair at outlook dot com. That's all lowercase. Her website is spice box dash kitchen dot com. The page is spice box dash kitchen dot com slash menu. We need to fix that page first. The login details are in the shared folder. Could you read the email back to me, just to be sure? Great, that's right. Please send her a short hello today."
+      },
+      "mission": "নিজের নাম আর ইমেইল ঠিকানা বানান করে বলো, ফোনে রেকর্ড করে। তারপর রেকর্ডিং শুনে কাগজে লেখো, শুধু যা শুনছ সেটুকু। লেখাটা আসল ঠিকানার সাথে মিললে আজকের কাজ শেষ।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w03cp",
+    "title": "সপ্তাহ ৩ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি পরিষ্কার করে বলা শিখেছ: ধীরে বলা আর থামা, দরকারি শব্দে জোর, F, V, W, Z, SH আর TH এর ঠিক ভঙ্গি, সংখ্যা মিলিয়ে নেওয়া, আর ইমেইল ও লিংক টুকরো করে বলা। এখন তোমার কথা ক্লায়েন্টকে একবার শুনেই বুঝতে হবে, আবার জিজ্ঞেস করতে হবে না।",
+    "selfCheck": [
+      "আমি এখন তাড়াহুড়ো না করে, কমায় আর বাক্যের শেষে থেমে থেমে কথা বলতে পারি।",
+      "আমি এখন সংখ্যা, নাম আর \"not\" এ জোর দিতে পারি, আর \"develop\", \"important\" ঠিক জায়গায় ভর দিয়ে বলতে পারি।",
+      "আমি এখন F, V আর W আলাদা করে বলতে পারি, প আর ভ এর মতো না।",
+      "আমি এখন Z, S, SH আর TH বলার সময় জিভ আর ঠোঁট ঠিক জায়গায় রাখতে পারি।",
+      "আমি এখন সংখ্যা, দাম আর তারিখ মিলিয়ে বলতে পারি, আর ইমেইল ও লিংক টুকরো করে বানান করতে পারি।"
+    ],
+    "talk": {
+      "prompt": "দুই মিনিট ধরে একজন ক্লায়েন্টকে মাসের কাজের রিপোর্ট দাও: কী কাজ হলো, সংখ্যাগুলো কী বলছে, পরের কল কবে, আর রিপোর্টের লিংক কোথায়। ধীরে বলো, থামো, জরুরি শব্দে জোর দাও।",
+      "frame": ["This month, we …", "Traffic went up by …, that's …", "The main problem is …, not …", "Our next call is on …", "The report is at …"],
+      "seconds": 120
+    },
+    "roleplay": {
+      "title": "খারাপ লাইনে সংখ্যা আর তারিখ মেলানো",
+      "scenario": "জেমস নামের এক ক্লায়েন্ট গাড়ি থেকে ফোনে কথা বলছেন, সব কথা ঠিকমতো শুনতে পাচ্ছেন না। তিনি গত মাসের সংখ্যা, খরচ, তোমার ইমেইল আর রিপোর্টের লিংক জানতে চাইবেন, কখনো ভুল শুনবেন। তুমি ধীরে, পরিষ্কার করে বলবে আর মিলিয়ে নেবে।",
+      "prompt": "Let's do a speaking practice. You are James, the owner of a small bakery in Chicago. I handle your website and SEO. You're calling me from your car, so you don't hear everything perfectly. Ask me about last month's results: how many visitors, how many online orders, and how much next month will cost. Then ask for my email address and the link to the monthly report, and set a date and time for our next call. Once or twice, repeat a number back to me wrongly, for example fifty instead of fifteen, so I have to correct you clearly. Speak simple English at a calm pace, one or two sentences at a time, and ask one question at a time. Wait for my answer. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Start now by greeting me as James."
+    }
+  }
+}

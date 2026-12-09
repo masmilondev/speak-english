@@ -1,0 +1,330 @@
+{
+  "week": 5,
+  "lessons": [
+    {
+      "id": "w05d1",
+      "title": "ক্লায়েন্ট কী চায় তা বোঝা",
+      "titleEn": "Understanding what the client needs",
+      "goal": "নতুন প্রজেক্টের শুরুতে ঠিক প্রশ্নগুলো করে ক্লায়েন্টের লক্ষ্য, ব্যবহারকারী, সমস্যা, বাজেট আর সময় বুঝে নিতে পারবে।",
+      "idea": {
+        "title": "কাজ শুরুর আগে ছয়টা প্রশ্ন",
+        "body": [
+          "অনেক ডেভেলপার ক্লায়েন্টের প্রথম কথা শুনেই সমাধান বলতে শুরু করে, কারণ মনে হয় দ্রুত উত্তর দিলে দক্ষ দেখায়। পরে দেখা যায় ক্লায়েন্ট আসলে অন্য কিছু চাইছিল, আর অর্ধেক কাজ আবার করতে হয়।",
+          "প্রতিটা নতুন প্রজেক্টে একই ছয়টা প্রশ্ন করো, একই ক্রমে: লক্ষ্য কী, কারা ব্যবহার করবে, এখন সমস্যা কোথায়, কোনটা না থাকলেই নয়, কোন উদাহরণ ভালো লাগে, আর বাজেট ও সময়। প্রশ্নগুলো একবার মুখে বসে গেলে প্রতিটা প্রথম কলে তুমি গুছিয়ে কথা বলবে, আর ক্লায়েন্ট ভাববে তুমি অভিজ্ঞ মানুষ।",
+          "উত্তর শুনতে শুনতে নোট নাও। শেষে নোট দেখে দুই লাইনে আবার বলো। এতে ক্লায়েন্ট বোঝে তুমি সত্যিই শুনেছ।"
+        ]
+      },
+      "chunks": [
+        { "en": "Who are the main users?", "bn": "মূলত কারা এটা ব্যবহার করবে?" },
+        { "en": "What's the main goal of this project?", "bn": "এই প্রজেক্টের মূল লক্ষ্য কী?", "note": "সবসময় এই প্রশ্ন দিয়ে শুরু করো। লক্ষ্য জানলে বাকি সিদ্ধান্ত সহজ হয়ে যায়।" },
+        { "en": "What's not working well right now?", "bn": "এখন কোন জিনিসটা ঠিকমতো কাজ করছে না?" },
+        { "en": "What are the must-have features for the first version?", "bn": "প্রথম ভার্সনে কোন ফিচারগুলো না থাকলেই নয়?", "note": "\"must-have\" মানে যেটা ছাড়া চলবেই না। এতে বাকি ইচ্ছাগুলো পরের ধাপে সরিয়ে রাখা যায়।" },
+        { "en": "Are there any websites you like that I can look at?", "bn": "আপনার পছন্দের এমন কোনো ওয়েবসাইট আছে, যেটা আমি দেখতে পারি?", "note": "উদাহরণ দেখলে ক্লায়েন্টের রুচি দশ মিনিটে বোঝা যায়।" },
+        { "en": "Do you have a budget and a deadline in mind?", "bn": "আপনার মাথায় কোনো বাজেট আর ডেডলাইন আছে?", "note": "বাজেটের প্রশ্নে লজ্জা পেও না। এটা না জানলে ঠিক প্রস্তাব দেওয়া যায় না।" }
+      ],
+      "dialogue": {
+        "setting": "একটা ইয়োগা স্টুডিওর মালিকের সাথে প্রথম কল, সে অনলাইনে ক্লাস বুকিংয়ের ওয়েবসাইট চায়।",
+        "otherName": "Emma",
+        "otherRole": "ইয়োগা স্টুডিওর মালিক",
+        "lines": [
+          { "who": "other", "en": "So, we need a new website for our studio.", "bn": "তো, আমাদের স্টুডিওর জন্য একটা নতুন ওয়েবসাইট দরকার।" },
+          { "who": "you", "en": "Sure, happy to help. What's the main goal of this project?", "bn": "অবশ্যই, সাহায্য করতে পারলে ভালো লাগবে। এই প্রজেক্টের মূল লক্ষ্য কী?" },
+          { "who": "other", "en": "We want people to book classes online. Right now they call us or send messages.", "bn": "আমরা চাই মানুষ অনলাইনে ক্লাস বুক করুক। এখন তারা ফোন করে বা মেসেজ পাঠায়।" },
+          { "who": "you", "en": "I see. Who are the main users?", "bn": "বুঝলাম। মূলত কারা এটা ব্যবহার করবে?" },
+          { "who": "other", "en": "Mostly women between twenty-five and fifty. Many of them book from their phones.", "bn": "বেশিরভাগই পঁচিশ থেকে পঞ্চাশ বছরের নারী। অনেকেই ফোন থেকে বুক করেন।" },
+          { "who": "you", "en": "That's helpful. What are the must-have features for the first version?", "bn": "এটা কাজের তথ্য। প্রথম ভার্সনে কোন ফিচারগুলো না থাকলেই নয়?" },
+          { "who": "other", "en": "Online booking, payment, and a class schedule.", "bn": "অনলাইন বুকিং, পেমেন্ট আর ক্লাসের সময়সূচি।" },
+          { "who": "you", "en": "Got it. Do you have a budget and a deadline in mind?", "bn": "বুঝেছি। আপনার মাথায় কোনো বাজেট আর ডেডলাইন আছে?" }
+        ]
+      },
+      "speak": {
+        "prompt": "ধরো একজন নতুন ক্লায়েন্ট বলল, \"I need an AI chatbot for my online store\"। তাকে আজকের প্রশ্নগুলো করো। প্রতিটার পর একটু থেমে কল্পনায় উত্তর শোনো আর এক লাইনে সাড়া দাও। শেষে বলো এরপর তুমি কী করবে।",
+        "frame": [
+          "What's the main goal of …",
+          "Who are …",
+          "What's not working …",
+          "What are the must-have …",
+          "Do you have a budget …"
+        ],
+        "seconds": 120,
+        "sample": "Thanks for reaching out, Chen. Before I suggest anything, I'd like to understand your needs. What's the main goal of this chatbot? Okay, you want to answer customer questions faster. Who are the main users? Mostly people who shop on their phones. Good to know. What's not working well right now? I see, your team spends hours answering the same questions about delivery. What are the must-have features for the first version? So, order tracking and questions about returns. Are there any chatbots you like that I can look at? Great, please send me the links. Last question. Do you have a budget and a deadline in mind? Thanks. I'll think about this and send you a plan by Friday."
+      },
+      "mission": "চেনা কারো ব্যবসার কথা ভাবো, যেমন কোনো দোকান বা রেস্টুরেন্ট। তার জন্য ওয়েবসাইট বানাবে ধরে নিয়ে আজকের ছয়টা প্রশ্ন জোরে বলো আর ফোনে রেকর্ড করো। প্রতিটার পর মনে মনে তার সম্ভাব্য উত্তর ভাবো।"
+    },
+    {
+      "id": "w05d2",
+      "title": "প্রজেক্ট বুঝিয়ে বলা",
+      "titleEn": "Explaining a project",
+      "goal": "যেকোনো প্রজেক্ট চার ধাপে বুঝিয়ে বলতে পারবে: এটা কী, কার জন্য, মূল ফিচার কী, আর কোন টেকনোলজি, এক সহজ বাক্যে।",
+      "idea": {
+        "title": "চার ধাপে পুরো প্রজেক্ট",
+        "body": [
+          "নিজের প্রজেক্ট বোঝাতে গিয়েই আমরা সবচেয়ে বেশি আটকাই, কারণ আমরা সব জানি। মাথায় একসাথে ডেটাবেস, API, ডিজাইন সব ঘোরে, কোনটা আগে বলব বুঝতে না পেরে মুখ বন্ধ হয়ে যায়। সমস্যাটা English না, সমস্যা হলো ক্রম।",
+          "সবসময় একই চার ধাপে বলো: এটা কী, কার জন্য, মূল তিনটা ফিচার, আর টেকনোলজি এক সহজ বাক্যে। ক্লায়েন্ট টেকনোলজির নাম শুনে মুগ্ধ হয় না, সে জানতে চায় এটা তার কী কাজে লাগবে। তাই টেকনিক্যাল অংশটা সবার শেষে, সবচেয়ে ছোট করে।"
+        ]
+      },
+      "chunks": [
+        { "en": "There are three main features.", "bn": "এর মূল ফিচার তিনটা।", "note": "সংখ্যাটা আগে বলে দিলে তুমিও গুছিয়ে থাকো, ক্লায়েন্টও গুনে গুনে শোনে।" },
+        { "en": "Let me give you a quick overview.", "bn": "চলুন, সংক্ষেপে পুরোটা বলি।", "note": "প্রজেক্টের কথা শুরু করার সহজ দরজা। এরপর এক বাক্যে বলো জিনিসটা কী।" },
+        { "en": "In short, it's an online booking system for clinics.", "bn": "এক কথায়, এটা ক্লিনিকের জন্য একটা অনলাইন বুকিং সিস্টেম।" },
+        { "en": "It's mainly for patients who want to book without calling.", "bn": "এটা মূলত সেই রোগীদের জন্য, যারা ফোন না করে বুক করতে চান।" },
+        { "en": "Does that give you a clear picture of the project?", "bn": "এতে কি প্রজেক্টটা নিয়ে আপনার একটা পরিষ্কার ধারণা হলো?" },
+        { "en": "On the technical side, it's built with Laravel, a common and reliable tool.", "bn": "টেকনিক্যাল দিক থেকে, এটা Laravel দিয়ে বানানো, যেটা খুব প্রচলিত আর নির্ভরযোগ্য একটা টুল।", "note": "টেকনোলজির কথা এক বাক্যে, সবার শেষে। নামের পরে বলো জিনিসটা কেমন, যাতে ক্লায়েন্ট বোঝে।" }
+      ],
+      "dialogue": {
+        "setting": "একজন সম্ভাব্য ক্লায়েন্ট জানতে চায় তুমি আগে এমন কাজ করেছ কি না। তুমি তোমার একটা পুরোনো প্রজেক্ট বুঝিয়ে বলছ।",
+        "otherName": "Ahmed",
+        "otherRole": "দুবাইয়ের একটা ক্লিনিক চেইনের ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Have you done a project like ours before? Can you tell me about it?", "bn": "আমাদেরটার মতো কোনো প্রজেক্ট আগে করেছেন? একটু বলবেন?" },
+          { "who": "you", "en": "Sure. Let me give you a quick overview. In short, it's an online booking system for a dental clinic in London.", "bn": "অবশ্যই। চলুন, সংক্ষেপে পুরোটা বলি। এক কথায়, এটা লন্ডনের একটা ডেন্টাল ক্লিনিকের অনলাইন বুকিং সিস্টেম।" },
+          { "who": "other", "en": "Interesting. Who uses it?", "bn": "বাহ। কারা এটা ব্যবহার করে?" },
+          { "who": "you", "en": "It's mainly for patients who want to book without calling. There are three main features.", "bn": "এটা মূলত সেই রোগীদের জন্য, যারা ফোন না করে বুক করতে চান। এর মূল ফিচার তিনটা।" },
+          { "who": "other", "en": "Okay, what are they?", "bn": "আচ্ছা, কোনগুলো?" },
+          { "who": "you", "en": "Patients can choose a time, pay online, and get a reminder by text message. The staff see all bookings in one place.", "bn": "রোগীরা সময় বেছে নিতে পারেন, অনলাইনে পেমেন্ট করতে পারেন, আর মেসেজে রিমাইন্ডার পান। স্টাফরা সব বুকিং এক জায়গায় দেখেন।" },
+          { "who": "other", "en": "That's close to what we need. What did you build it with?", "bn": "আমাদের যা দরকার, তার খুব কাছাকাছি। এটা কী দিয়ে বানিয়েছেন?" },
+          { "who": "you", "en": "On the technical side, it's built with Laravel, a common and reliable tool. Does that give you a clear picture?", "bn": "টেকনিক্যাল দিক থেকে, এটা Laravel দিয়ে বানানো, খুব প্রচলিত আর নির্ভরযোগ্য একটা টুল। এতে কি একটা পরিষ্কার ধারণা পেলেন?" }
+        ]
+      },
+      "speak": {
+        "prompt": "তোমার করা একটা আসল প্রজেক্ট বেছে নাও, ওয়েবসাইট, SEO ক্যাম্পেইন বা AI টুল। চার ধাপে বুঝিয়ে বলো: এটা কী, কার জন্য, মূল তিনটা ফিচার বা কাজ, আর টেকনোলজি এক বাক্যে। পারলে শেষে একটা ফলাফল সংখ্যায় বলো।",
+        "frame": [
+          "Let me give you a quick overview …",
+          "In short, it's …",
+          "It's mainly for …",
+          "There are three main …",
+          "On the technical side, …"
+        ],
+        "seconds": 120,
+        "sample": "Let me give you a quick overview of a project I finished last year. In short, it's an AI chatbot for an online furniture store. It's mainly for customers who have questions late at night, when the support team is offline. There are three main features. First, it answers questions about delivery and returns. Second, it can check the status of an order. And third, if a question is too difficult, it passes the chat to a real person the next morning. On the technical side, it uses an AI model connected to the store's product data. After the launch, the support team got about forty percent fewer emails. Does that give you a clear picture?"
+      },
+      "mission": "তোমার সবচেয়ে প্রিয় প্রজেক্টটা নিয়ে চার লাইন লেখো: এটা কী, কার জন্য, তিনটা ফিচার, টেকনোলজি। তারপর কাগজ না দেখে তিনবার জোরে বলো। তৃতীয়বার ফোনে রেকর্ড করো।"
+    },
+    {
+      "id": "w05d3",
+      "title": "কাজের সীমা ঠিক করা",
+      "titleEn": "Defining the scope",
+      "goal": "কাজে কী থাকবে আর কী থাকবে না, শুরুতেই পরিষ্কার করে বলতে পারবে, যাতে পরে বাড়তি কাজ নিয়ে ঝামেলা না হয়।",
+      "idea": {
+        "title": "কী থাকবে না, সেটাও শুরুতেই বলো",
+        "body": [
+          "ফ্রিল্যান্সারদের সবচেয়ে বড় লোকসান হয় স্কোপ পরিষ্কার না করায়। আমরা শুধু বলি কী করব, কী করব না সেটা বলতে লজ্জা লাগে। ফলে ক্লায়েন্ট ভাবে লোগো, লেখা, হোস্টিং সবই দামের মধ্যে আছে, আর শেষে মন খারাপ হয় দুজনেরই।",
+          "কাজ শুরুর আগে দুটো তালিকা মুখে বলো, \"This includes\" আর \"This doesn't include\"। নতুন কিছু এলে রাগ না করে বলো \"That would be a separate task\"। এটা কাউকে ফিরিয়ে দেওয়া না, এটা দুজনকেই রক্ষা করা। সীমা পরিষ্কার থাকলে ক্লায়েন্ট তোমাকে বেশি বিশ্বাস করে।"
+        ]
+      },
+      "chunks": [
+        { "en": "That would be a separate task.", "bn": "ওটা আলাদা একটা কাজ হবে।", "note": "নতুন কিছু চাইলে রাগ বা লজ্জা ছাড়া, স্বাভাবিক গলায় বলো।" },
+        { "en": "Let's keep the first version simple.", "bn": "চলুন প্রথম ভার্সনটা সহজ রাখি।" },
+        { "en": "This includes the design and the development.", "bn": "এর মধ্যে ডিজাইন আর ডেভেলপমেন্ট দুটোই আছে।" },
+        { "en": "This doesn't include writing the content.", "bn": "এর মধ্যে কন্টেন্ট লেখা নেই।", "note": "কী থাকবে না, সেটা শুরুতেই বলো। পরে বললে অজুহাতের মতো শোনায়।" },
+        { "en": "We can add that in the second phase, after the launch.", "bn": "ওটা আমরা লঞ্চের পরে, দ্বিতীয় ধাপে যোগ করতে পারি।" },
+        { "en": "Just to be clear, the text and photos will come from your side.", "bn": "পরিষ্কার করে বলে রাখি, লেখা আর ছবিগুলো আপনার দিক থেকে আসবে।", "note": "ক্লায়েন্টের দিক থেকে কী আসবে, সেটাও স্কোপের অংশ। না বললে কাজ আটকে থাকে।" }
+      ],
+      "dialogue": {
+        "setting": "একটা ছোট হোটেলের ওয়েবসাইটের কাজ শুরুর আগে, কী থাকবে আর কী থাকবে না তা ঠিক করার কল।",
+        "otherName": "Maria",
+        "otherRole": "পর্তুগালের একটা ছোট হোটেলের মালিক",
+        "lines": [
+          { "who": "other", "en": "So, the website will have everything we discussed, right?", "bn": "তাহলে আমরা যা যা আলোচনা করেছি, ওয়েবসাইটে সব থাকবে, তাই তো?" },
+          { "who": "you", "en": "Yes. This includes the design and the development of eight pages, with a booking form.", "bn": "হ্যাঁ। এর মধ্যে আটটা পেজের ডিজাইন আর ডেভেলপমেন্ট আছে, সাথে একটা বুকিং ফর্ম।" },
+          { "who": "other", "en": "Great. And the text for each room? And the photos?", "bn": "দারুণ। আর প্রতিটা রুমের লেখা? আর ছবিগুলো?" },
+          { "who": "you", "en": "This doesn't include writing the content. Just to be clear, the text and photos will come from your side.", "bn": "এর মধ্যে কন্টেন্ট লেখা নেই। পরিষ্কার করে বলে রাখি, লেখা আর ছবিগুলো আপনার দিক থেকে আসবে।" },
+          { "who": "other", "en": "Oh, okay. Can we also have the site in Spanish and German?", "bn": "ও, আচ্ছা। সাইটটা কি স্প্যানিশ আর জার্মান ভাষাতেও করা যায়?" },
+          { "who": "you", "en": "That would be a separate task. Let's keep the first version simple, in English only.", "bn": "ওটা আলাদা একটা কাজ হবে। চলুন প্রথম ভার্সনটা সহজ রাখি, শুধু English-এ।" },
+          { "who": "other", "en": "Hmm. But many of our guests are from Spain.", "bn": "হুম। কিন্তু আমাদের অনেক অতিথি স্পেন থেকে আসেন।" },
+          { "who": "you", "en": "I understand. We can add Spanish in the second phase, after the launch. I'll send you a quote for it.", "bn": "বুঝতে পারছি। লঞ্চের পরে দ্বিতীয় ধাপে আমরা স্প্যানিশ যোগ করতে পারি। এর জন্য আপনাকে একটা দাম পাঠিয়ে দেব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একটা SEO প্রজেক্টের স্কোপ বলো: প্রতি মাসে কী কী থাকবে, কী থাকবে না, ক্লায়েন্টের দিক থেকে কী লাগবে, আর সে নতুন কিছু চাইলে তুমি কী বলবে।",
+        "frame": [
+          "This includes …",
+          "This doesn't include …",
+          "That would be …",
+          "Let's keep …",
+          "Just to be clear, …"
+        ],
+        "seconds": 120,
+        "sample": "Before we start, let me explain the scope of the SEO work. This includes a full check of your website, keyword research, and new titles and descriptions for your main pages. It also includes one report every month. This doesn't include writing new blog posts or running Google ads. Blog posts are a good idea for later. That would be a separate task, and I can send you a price for it. Let's keep the first three months simple and focus on your top twenty pages. Just to be clear, I'll need access to your website and your Google Search Console from your side. Does that sound good?"
+      },
+      "mission": "আজকের কোনো একটা কাজ নিয়ে নিজেকে জোরে দুটো বাক্য বলো, \"This includes…\" আর \"This doesn't include…\"। কোনো ক্লায়েন্টের কাজ চললে এই দুই লাইন আজ ইমেইলেও লিখে দাও, স্কোপ পরিষ্কার থাকবে।"
+    },
+    {
+      "id": "w05d4",
+      "title": "সময় আর ডেডলাইন",
+      "titleEn": "Timelines and deadlines",
+      "goal": "কাজে কতদিন লাগবে, কবে দেবে আর আরও সময় লাগলে কীভাবে বলবে, শান্ত আর পরিষ্কারভাবে বলতে পারবে।",
+      "idea": {
+        "title": "যা ভাবছ, তার চেয়ে একটু বেশি সময় বলো",
+        "body": [
+          "ক্লায়েন্টকে খুশি করতে আমরা প্রায়ই কম সময় বলে ফেলি। দুই দিন বলি, লাগে পাঁচ দিন। তখন কাজ ভালো হলেও ক্লায়েন্ট মনে রাখে শুধু দেরিটা। আসল বিপদ English না, আসল বিপদ হলো চাপের মুখে কম সময় বলে ফেলা।",
+          "নিয়মটা সোজা: মনে মনে যা হিসাব করো, তার সাথে আরও অর্ধেক যোগ করো, তারপর বলো \"To be safe, let's say\"। আগে দিলে ক্লায়েন্ট খুশি হয়। আর সময় বাড়াতে হলে যত আগে সম্ভব বলো, কারণ আর নতুন তারিখসহ। শেষ দিনে জানালে সেটা অজুহাত শোনায়।"
+        ]
+      },
+      "chunks": [
+        { "en": "I can deliver it by Friday.", "bn": "শুক্রবারের মধ্যে আমি এটা দিতে পারব।", "note": "\"by Friday\" মানে শুক্রবার বা তার আগে। \"on Friday\" মানে ঠিক শুক্রবারেই।" },
+        { "en": "It will take about two weeks.", "bn": "মোটামুটি দুই সপ্তাহ লাগবে।" },
+        { "en": "To be safe, let's say three weeks.", "bn": "নিরাপদ থাকতে, ধরুন তিন সপ্তাহ।", "note": "মনে মনে যা হিসাব করলে, তার সাথে অর্ধেক যোগ করে এটা বলো।" },
+        { "en": "I need three more days to test everything.", "bn": "সব ঠিকমতো টেস্ট করতে আমার আরও তিন দিন লাগবে।" },
+        { "en": "That depends on when I get the content from your team.", "bn": "সেটা নির্ভর করছে আপনার টিমের কাছ থেকে কন্টেন্ট কবে পাই তার উপর।", "note": "তোমার সময় যদি ক্লায়েন্টের কাজের উপর নির্ভর করে, সেটা শুরুতেই বলে রাখো।" },
+        { "en": "You'll get the first version on Monday and the final one next Friday.", "bn": "প্রথম ভার্সনটা পাবেন সোমবার, আর শেষটা পরের শুক্রবার।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্ট জানতে চায় একটা AI অটোমেশন কবে রেডি হবে। অটোমেশনটা ইমেইল থেকে অর্ডার পড়ে স্প্রেডশিটে তুলবে।",
+        "otherName": "James",
+        "otherRole": "একটা পাইকারি ব্যবসার অপারেশন ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "So, how long will the automation take?", "bn": "তো, অটোমেশনটা বানাতে কত দিন লাগবে?" },
+          { "who": "you", "en": "It will take about two weeks. To be safe, let's say three weeks.", "bn": "মোটামুটি দুই সপ্তাহ লাগবে। নিরাপদ থাকতে, ধরুন তিন সপ্তাহ।" },
+          { "who": "other", "en": "Three weeks? We were hoping for something faster.", "bn": "তিন সপ্তাহ? আমরা আরেকটু তাড়াতাড়ি আশা করছিলাম।" },
+          { "who": "you", "en": "I understand. You'll get a first version next Monday, so your team can start testing early.", "bn": "বুঝতে পারছি। প্রথম ভার্সনটা পাবেন আগামী সোমবার, যাতে আপনার টিম আগেভাগে টেস্ট শুরু করতে পারে।" },
+          { "who": "other", "en": "Okay, that helps. And when will it be fully done?", "bn": "আচ্ছা, এতে সুবিধা হবে। আর পুরোটা শেষ হবে কবে?" },
+          { "who": "you", "en": "That depends on when I get the sample emails from your team.", "bn": "সেটা নির্ভর করছে আপনার টিমের কাছ থেকে নমুনা ইমেইলগুলো কবে পাই তার উপর।" },
+          { "who": "other", "en": "I can send them today.", "bn": "আমি আজই পাঠাতে পারি।" },
+          { "who": "you", "en": "Perfect. Then I can deliver it by Friday the twentieth.", "bn": "চমৎকার। তাহলে বিশ তারিখ শুক্রবারের মধ্যে আমি এটা দিতে পারব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্ট জিজ্ঞেস করল, \"When can you finish the new website?\" উত্তর দাও: মোট কত সময়, প্রথম অংশ কবে দেখবে, কিসের উপর নির্ভর করে, আর মাঝপথে সময় বাড়লে কী করবে।",
+        "frame": [
+          "It will take about …",
+          "To be safe, let's say …",
+          "You'll get the first …",
+          "That depends on …",
+          "I can deliver …"
+        ],
+        "seconds": 120,
+        "sample": "Good question. It will take about four weeks in total. To be safe, let's say five weeks, because there are a lot of pages. Here's the plan. You'll get the first design in one week, so you can give me feedback early. After that, I'll build the pages, and that's the longest part. That depends on when I get the text and photos from your team. If I get them by next Friday, I can deliver the full site by the end of next month. If anything changes on my side, I'll tell you early, not on the last day. Does that timeline work for you?"
+      },
+      "mission": "আজ যেকোনো একটা কাজ শুরুর আগে মনে মনে সময় হিসাব করো, তার সাথে অর্ধেক যোগ করে জোরে বলো \"It will take about…, to be safe, let's say…\"। দিন শেষে মিলিয়ে দেখো আসলে কতক্ষণ লাগল।"
+    },
+    {
+      "id": "w05d5",
+      "title": "কাজ কতদূর এগোল",
+      "titleEn": "Giving a progress update",
+      "goal": "কী শেষ হয়েছে, এখন কী চলছে, এরপর কী, আর কোথায় আটকে আছ, এই চার ধাপে এক মিনিটে আপডেট দিতে পারবে।",
+      "idea": {
+        "title": "আপডেটের চারটা খোপ",
+        "body": [
+          "আপডেট দিতে গিয়ে আমরা হয় খুব ছোট বলি, \"It's going fine\", নয়তো সব খুঁটিনাটি বলে ফেলি। দুটোতেই ক্লায়েন্ট বুঝতে পারে না কাজ আসলে কোথায়। আর কোথাও আটকে থাকলে আমরা চেপে যাই, ভাবি নিজেই সামলে নেব।",
+          "প্রতিবার চারটা খোপ ভরো: কী শেষ হলো, এখন কী চলছে, এরপর কী, আর কোথায় আটকে আছ। শেষ খোপটাই সবচেয়ে জরুরি। \"I'm blocked on\" বলা দুর্বলতা না, এতে ক্লায়েন্ট জানে তার কাছ থেকে কী দরকার। প্রতিবার একই ক্রমে বললে আপডেট দেওয়া অভ্যাস হয়ে যায়, আর ভাবতে হয় না।"
+        ]
+      },
+      "chunks": [
+        { "en": "So far, I've finished the home page.", "bn": "এখন পর্যন্ত হোম পেজটা শেষ করেছি।" },
+        { "en": "Right now, I'm working on the contact form.", "bn": "এই মুহূর্তে কন্টাক্ট ফর্মের কাজ করছি।" },
+        { "en": "Next, I'll connect the payment system.", "bn": "এরপর পেমেন্ট সিস্টেমটা যুক্ত করব।" },
+        { "en": "Overall, everything is on schedule.", "bn": "সব মিলিয়ে, সবকিছু সময়মতো এগোচ্ছে।", "note": "আপডেটের শেষে এক লাইনে পুরো ছবিটা দাও। দেরি হলে এখানে সৎভাবে সেটাই বলো।" },
+        { "en": "I'm blocked on one thing. I need access to your payment account.", "bn": "একটা জায়গায় আটকে আছি। আপনার পেমেন্ট অ্যাকাউন্টে আমার অ্যাক্সেস লাগবে।", "note": "\"blocked\" মানে অন্যের কাছ থেকে কিছু না পেলে কাজ এগোচ্ছে না। কী দরকার আর কার কাছে, পরিষ্কার বলো।" },
+        { "en": "If I get it today, I can finish everything by Thursday.", "bn": "আজ পেলে বৃহস্পতিবারের মধ্যে সব শেষ করতে পারব।" }
+      ],
+      "dialogue": {
+        "setting": "সাপ্তাহিক কলে ক্লায়েন্ট জানতে চায় তার অনলাইন দোকানের কাজ কতদূর এগোল।",
+        "otherName": "Sarah",
+        "otherRole": "অনলাইন গয়নার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Hi! So, how's the work going?", "bn": "হাই। তো, কাজ কেমন চলছে?" },
+          { "who": "you", "en": "It's going well. So far, I've finished the home page and the product pages.", "bn": "ভালোই চলছে। এখন পর্যন্ত হোম পেজ আর প্রোডাক্ট পেজগুলো শেষ করেছি।" },
+          { "who": "other", "en": "Great. What are you working on now?", "bn": "দারুণ। এখন কী নিয়ে কাজ করছেন?" },
+          { "who": "you", "en": "Right now, I'm working on the checkout page. Next, I'll connect the payment system.", "bn": "এই মুহূর্তে চেকআউট পেজের কাজ করছি। এরপর পেমেন্ট সিস্টেমটা যুক্ত করব।" },
+          { "who": "other", "en": "Sounds good. Any problems so far?", "bn": "ভালো। এখন পর্যন্ত কোনো সমস্যা?" },
+          { "who": "you", "en": "I'm blocked on one thing. I need access to your payment account.", "bn": "একটা জায়গায় আটকে আছি। আপনার পেমেন্ট অ্যাকাউন্টে আমার অ্যাক্সেস লাগবে।" },
+          { "who": "other", "en": "Oh, sorry, I forgot about that. I'll add you today.", "bn": "ওহ, দুঃখিত, ভুলে গিয়েছিলাম। আজই আপনাকে যুক্ত করে দেব।" },
+          { "who": "you", "en": "Thanks. If I get access today, I can finish everything by Thursday. Overall, everything is on schedule.", "bn": "ধন্যবাদ। আজ অ্যাক্সেস পেলে বৃহস্পতিবারের মধ্যে সব শেষ করতে পারব। সব মিলিয়ে, সবকিছু সময়মতো এগোচ্ছে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তোমার এখনকার একটা আসল কাজ নিয়ে আপডেট দাও। আসল কাজ না থাকলে ধরো তুমি একজন ক্লায়েন্টের জন্য AI চ্যাটবট বানাচ্ছ। চার খোপে বলো: কী শেষ, কী চলছে, এরপর কী, কোথায় আটকে আছ আর কী দরকার।",
+        "frame": [
+          "So far, I've finished …",
+          "Right now, I'm working on …",
+          "Next, I'll …",
+          "I'm blocked on …",
+          "Overall, …"
+        ],
+        "seconds": 120,
+        "sample": "Here's a quick update on the chatbot. So far, I've finished the main setup. The chatbot can already answer questions about your products and your delivery times. I tested it with about fifty real questions, and most answers were correct. Right now, I'm working on the return policy part, because the answers there are still too long. Next, I'll add it to your website and test it on phones. I'm blocked on one thing, though. I need the latest price list from your team, because the old one has wrong prices. If I get it by Wednesday, we can go live next Monday. Overall, everything is on schedule."
+      },
+      "mission": "আজ রাতে নিজের দিনের কাজ নিয়ে চার লাইনে আপডেট দাও, যেন ক্লায়েন্টকে বলছ: \"So far…\", \"Right now…\", \"Next…\", \"I'm blocked on…\"। কোনো কাজে সত্যিই আটকে থাকলে কাল সকালে সেই মানুষটাকে এক লাইনে জানাও।"
+    },
+    {
+      "id": "w05d6",
+      "title": "স্ক্রিন শেয়ার করে ডেমো দেখানো",
+      "titleEn": "Walking through a demo",
+      "goal": "স্ক্রিন শেয়ার করে ক্লায়েন্টকে ধাপে ধাপে কাজ দেখাতে আর মাঝে মাঝে থেমে তার প্রশ্ন নিতে পারবে।",
+      "idea": {
+        "title": "আগে বলো, তারপর ক্লিক করো",
+        "body": [
+          "ডেমোর সময় অনেকে চুপ হয়ে যায়। মাউস ঘোরে, পেজ খোলে, কিন্তু মুখে কোনো কথা নেই। ক্লায়েন্ট তখন বুঝতে পারে না কোথায় তাকাবে। আবার কেউ কেউ নীরবতা ভাঙতে খুব দ্রুত ক্লিক করে যায়, তাতে কিছুই চোখে পড়ে না।",
+          "সহজ নিয়ম: আগে বলো, তারপর ক্লিক করো। \"Here you can see\" বলে দেখাও, \"When I click this\" বলে ক্লিক করো, তারপর এক লাইনে বলো কী হলো। প্রতি দুই-তিন মিনিটে থেমে জিজ্ঞেস করো \"Any questions so far?\" এতে তুমিও দম নেওয়ার সময় পাও।",
+          "ডেমোর আগে একবার একা একা পুরোটা জোরে বলে নাও। কোন পেজ থেকে শুরু, কোথায় শেষ, ঠিক করে রাখো।"
+        ]
+      },
+      "chunks": [
+        { "en": "Let me share my screen.", "bn": "আমার স্ক্রিনটা শেয়ার করছি।" },
+        { "en": "Can you see my screen okay?", "bn": "আমার স্ক্রিনটা ঠিকমতো দেখতে পাচ্ছেন?", "note": "শেয়ার করেই এটা জিজ্ঞেস করো। উত্তর না পেয়ে ডেমো শুরু কোরো না।" },
+        { "en": "Any questions so far?", "bn": "এখন পর্যন্ত কোনো প্রশ্ন আছে?", "note": "প্রতি দুই-তিন মিনিটে একবার থেমে এটা বলো।" },
+        { "en": "Here you can see the new dashboard.", "bn": "এখানে নতুন ড্যাশবোর্ডটা দেখতে পাচ্ছেন।" },
+        { "en": "When I click this button, the report opens in a new tab.", "bn": "এই বাটনে ক্লিক করলে রিপোর্টটা নতুন একটা ট্যাবে খুলে যায়।", "note": "আগে বলো, তারপর ক্লিক করো। ক্লায়েন্টের চোখ তখন ঠিক জায়গায় থাকে।" },
+        { "en": "Now let me show you how the same page looks on a phone.", "bn": "এবার দেখাই একই পেজটা ফোনে কেমন দেখায়।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্টের জন্য বানানো একটা SEO রিপোর্টিং ড্যাশবোর্ডের ডেমো, ভিডিও কলে।",
+        "otherName": "David",
+        "otherRole": "একটা ডিজিটাল মার্কেটিং এজেন্সির মালিক",
+        "lines": [
+          { "who": "you", "en": "Let me share my screen. Can you see my screen okay?", "bn": "আমার স্ক্রিনটা শেয়ার করছি। ঠিকমতো দেখতে পাচ্ছেন?" },
+          { "who": "other", "en": "Yes, I can see a login page.", "bn": "হ্যাঁ, একটা লগইন পেজ দেখতে পাচ্ছি।" },
+          { "who": "you", "en": "Great. I'll log in now. Here you can see the new dashboard. It shows all your clients in one place.", "bn": "দারুণ। এখন লগইন করছি। এখানে নতুন ড্যাশবোর্ডটা দেখতে পাচ্ছেন। আপনার সব ক্লায়েন্ট এক জায়গায় দেখায়।" },
+          { "who": "other", "en": "Nice. What are these blue numbers?", "bn": "সুন্দর। এই নীল সংখ্যাগুলো কী?" },
+          { "who": "you", "en": "That's the traffic for this month. When I click this button, the full report opens in a new tab.", "bn": "ওটা এই মাসের ট্রাফিক। এই বাটনে ক্লিক করলে পুরো রিপোর্টটা নতুন একটা ট্যাবে খুলে যায়।" },
+          { "who": "other", "en": "Oh, that's quick. Can my clients see this too?", "bn": "ও, বেশ দ্রুত তো। আমার ক্লায়েন্টরাও কি এটা দেখতে পারবে?" },
+          { "who": "you", "en": "Yes, each client gets their own login. Any questions so far?", "bn": "হ্যাঁ, প্রত্যেক ক্লায়েন্ট নিজের আলাদা লগইন পাবে। এখন পর্যন্ত কোনো প্রশ্ন আছে?" },
+          { "who": "other", "en": "Not yet. This looks really good.", "bn": "এখনো না। দেখতে সত্যিই ভালো লাগছে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তোমার করা একটা ওয়েবসাইট বা টুল খুলে বসো, না পারলে চোখের সামনে কল্পনা করো। স্ক্রিন শেয়ার থেকে শুরু করে দুই মিনিট ডেমো দাও। প্রতিটা ক্লিকের আগে বলো কী করছ, পরে বলো কী হলো।",
+        "frame": [
+          "Let me share …",
+          "Here you can see …",
+          "When I click this …",
+          "Now let me show you …",
+          "Any questions …"
+        ],
+        "seconds": 120,
+        "sample": "Okay. Let me share my screen. Can you see my screen okay? Great. This is the new website for your bakery. Here you can see the home page. At the top, there's a big photo of your best cake and a button that says Order Now. When I click this button, the order page opens. Customers can choose a cake, pick a date, and pay online. It takes less than a minute. Now let me show you how the same page looks on a phone. As you can see, everything fits on the small screen, and the button is easy to tap. Any questions so far?"
+      },
+      "mission": "তোমার বানানো যেকোনো একটা ওয়েবসাইট খোলো। স্ক্রিনের দিকে তাকিয়ে \"Here you can see…\" আর \"When I click this…\" দিয়ে এক মিনিট ডেমো দাও, যেন ক্লায়েন্ট পাশে বসে আছে। ফোনে রেকর্ড করে একবার শোনো।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w05cp",
+    "title": "সপ্তাহ ৫ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি একটা প্রজেক্টের পুরো জীবন নিয়ে কথা বলা শিখলে: চাহিদা বোঝা, বুঝিয়ে বলা, সীমা ঠিক করা, সময় বলা, আপডেট দেওয়া আর ডেমো দেখানো। এবার সব একসাথে।",
+    "selfCheck": [
+      "আমি এখন নতুন ক্লায়েন্টকে ঠিক প্রশ্ন করে তার লক্ষ্য, বাজেট আর সময় জেনে নিতে পারি।",
+      "আমি এখন নিজের যেকোনো প্রজেক্ট চার ধাপে সহজ করে বুঝিয়ে বলতে পারি।",
+      "আমি এখন পরিষ্কার করে বলতে পারি কাজে কী থাকবে আর কী থাকবে না।",
+      "আমি এখন বাস্তব সময় বলতে আর দরকার হলে আরও সময় চাইতে পারি।",
+      "আমি এখন চার ধাপে আপডেট দিতে আর স্ক্রিন শেয়ার করে ডেমো দেখাতে পারি।"
+    ],
+    "talk": {
+      "prompt": "তোমার একটা আসল প্রজেক্ট নিয়ে তিন মিনিট বলো, যেন নতুন ক্লায়েন্টকে বোঝাচ্ছ: প্রজেক্টটা কী, কার জন্য, মূল ফিচার, কী ছিল আর কী ছিল না, কতদিন লেগেছিল, আর শেষে কী ফল হলো।",
+      "frame": [
+        "Let me give you a quick overview …",
+        "It's mainly for …",
+        "There are three main …",
+        "This didn't include …",
+        "It took about …",
+        "In the end, …"
+      ],
+      "seconds": 180
+    },
+    "roleplay": {
+      "title": "নতুন প্রজেক্টের প্রথম আলোচনা",
+      "scenario": "একজন ক্লায়েন্ট তার অনলাইন রান্নার স্কুলের জন্য নতুন ওয়েবসাইট আর হয়তো একটা AI চ্যাটবট চায়। তুমি প্রশ্ন করে তার চাহিদা বুঝবে, কী থাকবে আর কী থাকবে না বলবে, আর কতদিন লাগবে জানাবে।",
+      "prompt": "Let's do a speaking practice. You are Priya, the owner of a small online cooking school in London. I am a web developer from Bangladesh. You want a new website where students can buy courses, and maybe an AI chatbot that answers student questions. This is our first project call. I will ask you about your goals, your students, your problems today, your budget, and your timeline. Give short, realistic answers. At some point, ask for something extra, like a mobile app, so I can practice talking about scope. Also ask me how long the work will take. Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for my answer. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Start by saying hello."
+    }
+  }
+}

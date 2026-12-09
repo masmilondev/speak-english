@@ -1,0 +1,334 @@
+{
+  "week": 7,
+  "lessons": [
+    {
+      "id": "w07d1",
+      "title": "আত্মবিশ্বাসের সাথে দাম বলা",
+      "titleEn": "Stating your price with confidence",
+      "goal": "ক্লায়েন্ট দাম জানতে চাইলে তুমি ক্ষমা না চেয়ে দাম আর তাতে কী কী থাকছে বলে চুপ থাকতে পারবে।",
+      "idea": {
+        "title": "দাম বলো, তারপর চুপ",
+        "body": [
+          "দাম বলার মুহূর্তে আমাদের গলা নেমে যায়। আমরা \"maybe\", \"around\", \"if that's okay\" জুড়ে দিই, আর ক্লায়েন্ট কিছু বলার আগেই নিজে থেকে কমানোর কথা তুলি। এর কারণ ইংরেজির দুর্বলতা না, ভয়। মনে হয় সংখ্যাটা শুনেই ক্লায়েন্ট চলে যাবে।",
+          "সহজ ছকটা মনে রাখো: দাম, তাতে কী কী আছে, তারপর থামা। \"For this project, my price is two thousand dollars. That includes design, development and testing.\" এটুকু বলে চুপ। ওই কয়েক সেকেন্ডের নীরবতা অস্বস্তি লাগবে, কিন্তু তখন ক্লায়েন্ট ভাবছে। তুমি আগে মুখ খুললে সাধারণত নিজের দাম নিজেই কমাবে।",
+          "দাম বলার আগে বা পরে ক্ষমা চাওয়ার কিছু নেই। তুমি কাজের বদলে টাকা চাইছ, দয়া চাইছ না। আয়নার সামনে নিজের দামটা এতবার বলো যে সংখ্যাটা মুখে একদম সাধারণ শোনায়।"
+        ]
+      },
+      "chunks": [
+        { "en": "My hourly rate is forty dollars.", "bn": "আমার ঘণ্টাপ্রতি রেট চল্লিশ ডলার।", "note": "আগে সংখ্যা, পরে dollars: \"forty dollars\", \"dollars forty\" না।" },
+        { "en": "For this project, my price is two thousand dollars.", "bn": "এই প্রজেক্টের জন্য আমার দাম দুই হাজার ডলার।", "note": "দাম বলে থামো। আগে-পরে \"only\", \"just\" বা \"maybe\" জুড়ো না।" },
+        { "en": "That includes design, development and testing.", "bn": "এর মধ্যে ডিজাইন, ডেভেলপমেন্ট আর টেস্টিং সব আছে।", "note": "দামের ঠিক পরে এটা বলো, যাতে ক্লায়েন্ট দেখে টাকার বদলে কী পাচ্ছে।" },
+        { "en": "It also includes one month of support after launch.", "bn": "সাইট চালু হওয়ার পর এক মাসের সাপোর্টও এর মধ্যে আছে।" },
+        { "en": "The price is fixed, so there are no surprise costs later.", "bn": "দামটা নির্দিষ্ট, তাই পরে হঠাৎ কোনো বাড়তি খরচ আসবে না।", "note": "ফিক্সড দাম ক্লায়েন্টের জন্য স্বস্তির খবর। মাথা উঁচু করে বলো।" },
+        { "en": "Before I give you a price, let me make sure I understand the scope.", "bn": "দাম বলার আগে কাজটা কতটুকু, সেটা ঠিকমতো বুঝে নিই।", "note": "তাড়াহুড়ো করে দাম না বলে আগে এটা বলো। এতে তোমাকে পেশাদার শোনায়।" }
+      ],
+      "dialogue": {
+        "setting": "ভিডিও কলে একজন বেকারি মালিক জানতে চাইছেন নতুন ওয়েবসাইটে কত খরচ পড়বে।",
+        "otherName": "Emma",
+        "otherRole": "বেকারির মালিক, সম্ভাব্য ক্লায়েন্ট",
+        "lines": [
+          { "who": "other", "en": "So, how much would a new website cost?", "bn": "তো, নতুন একটা ওয়েবসাইটে কত খরচ পড়বে?" },
+          { "who": "you", "en": "Before I give you a price, let me make sure I understand the scope. You need five pages and an online order form, right?", "bn": "দাম বলার আগে কাজটা ঠিকমতো বুঝে নিই। আপনার পাঁচটা পেজ আর একটা অনলাইন অর্ডার ফর্ম লাগবে, তাই তো?" },
+          { "who": "other", "en": "Yes, that's right. Nothing too fancy.", "bn": "হ্যাঁ, ঠিক। খুব জমকালো কিছু না।" },
+          { "who": "you", "en": "Great. For this project, my price is two thousand dollars. That includes design, development and testing.", "bn": "ঠিক আছে। এই প্রজেক্টের জন্য আমার দাম দুই হাজার ডলার। এর মধ্যে ডিজাইন, ডেভেলপমেন্ট আর টেস্টিং সব আছে।" },
+          { "who": "other", "en": "Is that the final price, or could it go up later?", "bn": "এটাই কি শেষ দাম, নাকি পরে বাড়তে পারে?" },
+          { "who": "you", "en": "The price is fixed, so there are no surprise costs later. It also includes one month of support after launch.", "bn": "দামটা নির্দিষ্ট, তাই পরে হঠাৎ কোনো বাড়তি খরচ আসবে না। সাইট চালু হওয়ার পর এক মাসের সাপোর্টও এর মধ্যে আছে।" },
+          { "who": "other", "en": "That sounds fair. Can you send me the details in writing?", "bn": "ন্যায্যই মনে হচ্ছে। বিস্তারিতটা লিখে পাঠাতে পারবেন?" },
+          { "who": "you", "en": "Of course. I'll send everything by email today.", "bn": "অবশ্যই। আজকেই সব ইমেইলে পাঠিয়ে দেব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্ট একটা ছোট ব্যবসার ওয়েবসাইটের দাম জানতে চেয়েছে। আগে কাজটা মিলিয়ে নাও, তারপর দাম, কী কী থাকছে আর ঘণ্টাপ্রতি রেট বলো। প্রতিটা সংখ্যার পরে একটু থামো।",
+        "frame": [
+          "Before I give you a price, …",
+          "For this project, my price is …",
+          "That includes …",
+          "The price is fixed, so …",
+          "My hourly rate is …"
+        ],
+        "seconds": 120,
+        "sample": "Thanks for explaining what you need. Before I give you a price, let me make sure I understand the scope. You need a website with five pages, an online menu and a contact form. For this project, my price is two thousand dollars. That includes design, development and testing. It also includes one month of support after launch, so if something breaks, I'll fix it for free. The price is fixed, so there are no surprise costs later. If you need small changes after the first month, my hourly rate is forty dollars. I'll send you all of this in writing today."
+      },
+      "mission": "আজ আয়নার সামনে দাঁড়িয়ে তোমার একটা সাধারণ প্রজেক্টের আসল দাম তিনবার বলো: \"For this project, my price is…\"। প্রতিবার সংখ্যাটা বলে তিন সেকেন্ড চুপ থাকো। হাসি, \"sorry\" বা \"maybe\" দিয়ে ফাঁকটা ভরিয়ো না।"
+    },
+    {
+      "id": "w07d2",
+      "title": "প্রস্তাব বুঝিয়ে বলা",
+      "titleEn": "Presenting a proposal",
+      "goal": "তুমি একটা প্রস্তাব ছয় ধাপে গুছিয়ে বলতে পারবে: সমস্যা, সমাধান, ক্লায়েন্ট কী পাবে, সময়, দাম আর পরের ধাপ।",
+      "idea": {
+        "title": "প্রস্তাব মানে ছয় ধাপের একটা ছোট গল্প",
+        "body": [
+          "অনেকে প্রস্তাব বলতে গিয়ে সোজা ফিচারের লিস্ট পড়া শুরু করে। পাঁচ নম্বর ফিচারে গিয়ে নিজেই খেই হারায়, আর ক্লায়েন্টও বোঝে না কোনটা কেন দরকার। সমস্যাটা ইংরেজির না, সাজানোর।",
+          "একটা নির্দিষ্ট ক্রম মাথায় রাখো: আগে ওদের সমস্যা, তারপর তোমার সমাধান, তারপর ওরা হাতে কী পাবে, কত দিন, কত টাকা, আর পরের ধাপ। আজকের ছয়টা লাইন এই ছয় ধাপের একটা করে। শুরুর লাইনগুলো মুখস্থ থাকলে মাথাকে শুধু মাঝের তথ্যটুকু খুঁজতে হয়।",
+          "সমস্যা দিয়ে শুরু করার আরেকটা লাভ আছে। ক্লায়েন্ট শোনে যে তুমি ওর কথা মন দিয়ে শুনেছ। তখন শেষে দামটা আর হঠাৎ আসা একটা সংখ্যা মনে হয় না, মনে হয় ওর সমস্যার সমাধানের দাম।"
+        ]
+      },
+      "chunks": [
+        { "en": "The total price is three thousand dollars.", "bn": "মোট দাম তিন হাজার ডলার।", "note": "দামের ধাপ। বলে একটু থামো, তারপর পরের ধাপে যাও।" },
+        { "en": "The whole project will take about four weeks.", "bn": "পুরো প্রজেক্টে মোটামুটি চার সপ্তাহ লাগবে।", "note": "সময়ের ধাপ। \"about\" দিলে একটু জায়গা থাকে, কিন্তু অনিশ্চিত শোনায় না।" },
+        { "en": "At the end, you'll get a faster site that's easy for you to update.", "bn": "শেষে আপনি পাবেন একটা দ্রুত সাইট, যেটা নিজেরাই সহজে আপডেট করতে পারবেন।", "note": "ক্লায়েন্ট হাতে কী পাবে, সেই ধাপ। ফিচার না, ফলাফল বলো।" },
+        { "en": "If you're happy with this, the next step is to sign the agreement.", "bn": "এতে আপনি রাজি থাকলে পরের ধাপ হলো চুক্তিতে সই করা।", "note": "শেষ ধাপ। পরের কাজটা পরিষ্কার না বললে আলোচনা ঝুলে থাকে।" },
+        { "en": "My solution is to rebuild the site so it loads fast on any device.", "bn": "আমার সমাধান হলো সাইটটা নতুন করে বানানো, যাতে যেকোনো ডিভাইসে দ্রুত খোলে।", "note": "সমাধানের ধাপ। কী করবে আর কেন, এক বাক্যে।" },
+        { "en": "From what you told me, the main problem is that your site is slow on phones.", "bn": "আপনার কথা থেকে যা বুঝলাম, মূল সমস্যা হলো ফোনে আপনার সাইট ধীরে খোলে।", "note": "প্রথম ধাপ। ক্লায়েন্টের নিজের কথা ফিরিয়ে বলো, এতে সে বোঝে তুমি শুনেছ।" }
+      ],
+      "dialogue": {
+        "setting": "ভিডিও কলে তুমি একজন ফার্নিচার দোকানের মালিককে তোমার পাঠানো প্রস্তাব বুঝিয়ে বলছ।",
+        "otherName": "David",
+        "otherRole": "ফার্নিচার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Thanks for sending the proposal. Can you take me through it?", "bn": "প্রস্তাবটা পাঠানোর জন্য ধন্যবাদ। একটু বুঝিয়ে বলবেন?" },
+          { "who": "you", "en": "Sure. From what you told me, the main problem is that your site is slow on phones. And most of your customers use phones.", "bn": "অবশ্যই। আপনার কথা থেকে যা বুঝলাম, মূল সমস্যা হলো ফোনে আপনার সাইট ধীরে খোলে। আর আপনার বেশিরভাগ কাস্টমার ফোনই ব্যবহার করে।" },
+          { "who": "other", "en": "Yes, we lose a lot of visitors because of that.", "bn": "হ্যাঁ, এই কারণে আমরা অনেক ভিজিটর হারাই।" },
+          { "who": "you", "en": "My solution is to rebuild the site so it loads fast on any device. At the end, you'll get a faster site that's easy for you to update.", "bn": "আমার সমাধান হলো সাইটটা নতুন করে বানানো, যাতে যেকোনো ডিভাইসে দ্রুত খোলে। শেষে আপনি পাবেন একটা দ্রুত সাইট, যেটা নিজেরাই সহজে আপডেট করতে পারবেন।" },
+          { "who": "other", "en": "Sounds good. How long will it take, and what's the cost?", "bn": "ভালো শোনাচ্ছে। কত দিন লাগবে, আর খরচ কত?" },
+          { "who": "you", "en": "The whole project will take about four weeks. The total price is three thousand dollars.", "bn": "পুরো প্রজেক্টে মোটামুটি চার সপ্তাহ লাগবে। মোট দাম তিন হাজার ডলার।" },
+          { "who": "other", "en": "Okay, that's clear. What do we do next?", "bn": "আচ্ছা, পরিষ্কার। এরপর কী করতে হবে?" },
+          { "who": "you", "en": "If you're happy with this, the next step is to sign the agreement. Then I can start on Monday.", "bn": "এতে আপনি রাজি থাকলে পরের ধাপ হলো চুক্তিতে সই করা। তাহলে সোমবার থেকেই কাজ শুরু করতে পারব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "নিজের কোনো আসল বা কাল্পনিক প্রজেক্ট বেছে নাও। ক্লায়েন্টকে পুরো প্রস্তাবটা ছয় ধাপে বলো: সমস্যা, সমাধান, কী পাবে, সময়, দাম, পরের ধাপ। এক ধাপ শেষ করে একটু থেমে পরেরটায় যাও।",
+        "frame": [
+          "From what you told me, the main problem is …",
+          "My solution is …",
+          "At the end, you'll get …",
+          "The whole project will take …",
+          "If you're happy with this, the next step is …"
+        ],
+        "seconds": 120,
+        "sample": "Let me walk you through my proposal. From what you told me, the main problem is that your site is slow on phones, and most of your customers use phones. My solution is to rebuild the site so it loads fast on any device. I'll also make the product pages simpler and clearer. At the end, you'll get a faster site that's easy for you to update. You can add new products yourself, without calling me. The whole project will take about four weeks. The total price is three thousand dollars. If you're happy with this, the next step is to sign the agreement. Then I can start on Monday."
+      },
+      "mission": "তোমার শেষ কোনো প্রজেক্টের জন্য ছয়টা বাক্য লেখো, প্রতি ধাপে একটা: সমস্যা, সমাধান, কী পাবে, সময়, দাম, পরের ধাপ। তারপর কাগজ না দেখে একবার জোরে পুরোটা বলো।"
+    },
+    {
+      "id": "w07d3",
+      "title": "দর-কষাকষি",
+      "titleEn": "Negotiating",
+      "goal": "ক্লায়েন্ট দাম কমাতে বললে তুমি শান্তভাবে দাম ঠিক রেখে কাজের পরিমাণ কমানোর প্রস্তাব দিতে পারবে।",
+      "idea": {
+        "title": "দাম না কমিয়ে কাজ কমাও",
+        "body": [
+          "ক্লায়েন্ট \"too expensive\" বললেই আমরা ঘাবড়ে গিয়ে সাথে সাথে দাম কমিয়ে দিই। এতে ক্লায়েন্ট শেখে যে তোমার প্রথম দামটা আসল ছিল না, শুধু একটা শুরু। এরপর প্রতিটা কাজে সে দর করবে, আর তুমি প্রতিবার কম পাবে।",
+          "সহজ নিয়ম: দাম একই থাকবে, কাজ বদলাবে। আগে ওর অবস্থাটা মেনে নাও: \"I understand the budget is tight.\" তারপর বলো কোন অংশ বাদ দিলে বা পরে করলে দাম কত হয়। এতে ক্লায়েন্ট তার বাজেটে কাজ পায়, আর তোমার দামের সম্মানও থাকে।",
+          "\"Too expensive\" শুনে সাথে সাথে উত্তর দিয়ো না। আগে জিজ্ঞেস করো ওর বাজেট কত। সংখ্যাটা জানলে তুমি ঠিক সেই টাকার মধ্যে একটা ছোট সংস্করণ সাজিয়ে দিতে পারবে, আন্দাজে কমাতে হবে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "I understand the budget is tight.", "bn": "বুঝতে পারছি, বাজেটটা একটু টাইট।", "note": "আগে অবস্থাটা মেনে নাও। তর্ক দিয়ে শুরু করো না।" },
+        { "en": "What budget did you have in mind?", "bn": "আপনি মনে মনে কত বাজেট ভাবছিলেন?", "note": "নিজে কোনো সংখ্যা বলার আগে ওদের সংখ্যাটা জেনে নাও।" },
+        { "en": "I can't lower the price, but I can reduce the scope.", "bn": "দাম কমাতে পারব না, তবে কাজের পরিমাণ কমাতে পারি।", "note": "can't-এর শেষের t স্পষ্ট করে বলো আর ওখানে জোর দাও, নইলে can-এর মতো শোনায়।" },
+        { "en": "If we remove the online booking, the price would be two thousand dollars.", "bn": "অনলাইন বুকিং বাদ দিলে দাম হবে দুই হাজার ডলার।", "note": "কী বাদ যাচ্ছে আর নতুন দাম কত, দুটোই পরিষ্কার করে বলো।" },
+        { "en": "We could start with the main pages and add the rest later.", "bn": "আমরা মূল পেজগুলো দিয়ে শুরু করে বাকিটা পরে যোগ করতে পারি।", "note": "বাদ দেওয়ার বদলে পরে করার প্রস্তাব। ক্লায়েন্টের মনে হয় না কিছু হারাচ্ছে।" },
+        { "en": "That way, the quality stays the same, and you stay within budget.", "bn": "এতে কাজের মান একই থাকবে, আর খরচও আপনার বাজেটের মধ্যে থাকবে।" }
+      ],
+      "dialogue": {
+        "setting": "একজন রেস্টুরেন্ট মালিক তোমার তিন হাজার ডলারের প্রস্তাব পড়ে বলছেন দামটা বেশি।",
+        "otherName": "Ahmed",
+        "otherRole": "রেস্টুরেন্ট মালিক",
+        "lines": [
+          { "who": "other", "en": "I like the proposal, but three thousand dollars is too much for us right now.", "bn": "প্রস্তাবটা ভালো লেগেছে, কিন্তু তিন হাজার ডলার এই মুহূর্তে আমাদের জন্য অনেক বেশি।" },
+          { "who": "you", "en": "I understand the budget is tight. What budget did you have in mind?", "bn": "বুঝতে পারছি, বাজেটটা একটু টাইট। আপনি মনে মনে কত বাজেট ভাবছিলেন?" },
+          { "who": "other", "en": "Around two thousand. Can you do it for that?", "bn": "দুই হাজারের মতো। ওই টাকায় করে দিতে পারবেন?" },
+          { "who": "you", "en": "I can't lower the price, but I can reduce the scope. If we remove the online booking, the price would be two thousand dollars.", "bn": "দাম কমাতে পারব না, তবে কাজের পরিমাণ কমাতে পারি। অনলাইন বুকিং বাদ দিলে দাম হবে দুই হাজার ডলার।" },
+          { "who": "other", "en": "Hmm. But we really want online booking at some point.", "bn": "হুম। কিন্তু অনলাইন বুকিং তো আমাদের কোনো একসময় লাগবেই।" },
+          { "who": "you", "en": "That's fine. We could start with the main pages and add booking later. That way, the quality stays the same, and you stay within budget.", "bn": "সমস্যা নেই। আমরা মূল পেজগুলো দিয়ে শুরু করে বুকিং পরে যোগ করতে পারি। এতে কাজের মান একই থাকবে, আর খরচও আপনার বাজেটের মধ্যে থাকবে।" },
+          { "who": "other", "en": "Okay, that could work. Let me think about it.", "bn": "আচ্ছা, এভাবে হতে পারে। একটু ভেবে দেখি।" },
+          { "who": "you", "en": "Of course. I'll send you the updated proposal today.", "bn": "অবশ্যই। আজকেই আপনাকে নতুন করে সাজানো প্রস্তাবটা পাঠিয়ে দিচ্ছি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্ট বলছে তোমার দাম বেশি। ওর অবস্থা মেনে নাও, ওর বাজেট জেনে নাও, তারপর দাম না কমিয়ে কাজ কমানোর দুটো উপায় বলো: একটা অংশ বাদ দেওয়া, আর একটা অংশ পরে করা।",
+        "frame": [
+          "I understand …",
+          "I can't lower the price, but …",
+          "If we remove …",
+          "We could start with …",
+          "That way, …"
+        ],
+        "seconds": 120,
+        "sample": "I understand the budget is tight, and thank you for being open with me. If your budget is around two thousand dollars, here's what I suggest. I can't lower the price, but I can reduce the scope. If we remove the online booking, the price would be two thousand dollars. You'll still get the full website with the menu, the photos and the contact page. Another option is to do it in two parts. We could start with the main pages now and add booking later, when you're ready. That way, the quality stays the same, and you stay within budget. I'll update the proposal and send it to you today."
+      },
+      "mission": "একটা কাগজে তোমার একটা সাধারণ প্রজেক্টের কাজগুলো লেখো, আর পাশে লেখো কোনটা বাদ দিলে দাম কত কমে। তারপর জোরে তিনবার বলো: \"If we remove…, the price would be…\"।"
+    },
+    {
+      "id": "w07d4",
+      "title": "বাড়তি কাজের অনুরোধ এলে",
+      "titleEn": "Handling extra work requests",
+      "goal": "কাজের মাঝে ক্লায়েন্ট নতুন কিছু চাইলে তুমি আইডিয়াটার প্রশংসা করে আলাদা দাম আর সময় বলতে পারবে।",
+      "idea": {
+        "title": "ছোট ছোট অনুরোধই প্রজেক্ট খেয়ে ফেলে",
+        "body": [
+          "শুরু হয় \"just one small thing\" দিয়ে, তারপর আরেকটা, তারপর আরেকটা। আমরা না বলতে পারি না, কারণ ভয় হয় ক্লায়েন্ট রাগ করবে, আর ইংরেজিতে ভদ্রভাবে কী বলব সেটাও মাথায় আসে না। শেষে দেখা যায় একই টাকায় দ্বিগুণ কাজ করেছ।",
+          "উপায়টা তিন ধাপের: আইডিয়াটার প্রশংসা করো, বলো এটা এখনকার কাজের বাইরে, তারপর দাম বলো। \"That's a good idea. It's not in the current scope, though. I can add it for two hundred dollars.\" খেয়াল করো, এখানে \"no\" শব্দটাই নেই, অথচ সীমাটা পুরো পরিষ্কার।",
+          "সত্যিই পাঁচ মিনিটের কাজ হলে ফ্রিতে করে দিতে পারো। কিন্তু মুখে বলো যে এটা বাড়তি: \"This one is small, so I'll do it at no extra cost.\" তাহলে ক্লায়েন্ট বোঝে তুমি একটা উপহার দিলে, আর পরের বার দাম বলা সহজ হয়।"
+        ]
+      },
+      "chunks": [
+        { "en": "That's a good idea.", "bn": "আইডিয়াটা ভালো।", "note": "প্রথমে প্রশংসা। এতে ক্লায়েন্ট বাকি কথা শোনার জন্য তৈরি থাকে।" },
+        { "en": "It's not in the current scope, though.", "bn": "তবে এটা এখনকার কাজের মধ্যে পড়ে না।", "note": "\"though\" বাক্যের শেষে নরম একটা \"তবে\"। TH বলতে জিভের ডগা দাঁতে ছোঁয়াও।" },
+        { "en": "I can add it for two hundred dollars.", "bn": "দুইশো ডলারে এটা যোগ করে দিতে পারি।" },
+        { "en": "Should I send you a quote for that?", "bn": "এটার জন্য কি একটা কোটেশন পাঠাব?", "note": "quote মানে লিখিত দাম। সিদ্ধান্তটা ক্লায়েন্টের হাতে থাকে, চাপ লাগে না।" },
+        { "en": "It will add about three days to the timeline.", "bn": "এতে সময় আরও তিন দিনের মতো বাড়বে।", "note": "শুধু দাম না, বাড়তি সময়ও আগেই বলে দাও।" },
+        { "en": "This one is small, so I'll do it at no extra cost.", "bn": "এটা ছোট কাজ, তাই এর জন্য আলাদা টাকা লাগবে না।", "note": "ফ্রিতে করলেও বলে দাও যে এটা বাড়তি ছিল।" }
+      ],
+      "dialogue": {
+        "setting": "ওয়েবসাইটের কাজ অর্ধেক হয়ে গেছে, এমন সময় ক্লায়েন্ট দুটো নতুন জিনিস চাইছেন।",
+        "otherName": "Maria",
+        "otherRole": "অনলাইন কাপড়ের দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "The site looks great. Can you also add a newsletter signup at the bottom?", "bn": "সাইটটা দারুণ লাগছে। নিচে একটা নিউজলেটার সাইনআপও দিয়ে দিতে পারবেন?" },
+          { "who": "you", "en": "Sure. This one is small, so I'll do it at no extra cost.", "bn": "অবশ্যই। এটা ছোট কাজ, তাই এর জন্য আলাদা টাকা লাগবে না।" },
+          { "who": "other", "en": "Thanks. And could you add customer reviews to every product page?", "bn": "ধন্যবাদ। আর প্রতিটা প্রোডাক্ট পেজে কাস্টমার রিভিউ যোগ করা যাবে?" },
+          { "who": "you", "en": "That's a good idea. It's not in the current scope, though. I can add it for two hundred dollars.", "bn": "আইডিয়াটা ভালো। তবে এটা এখনকার কাজের মধ্যে পড়ে না। দুইশো ডলারে এটা যোগ করে দিতে পারি।" },
+          { "who": "other", "en": "Oh, I thought it was included. Will it delay the launch?", "bn": "ও, আমি ভেবেছিলাম এটা ধরা আছে। এতে কি লঞ্চ পিছিয়ে যাবে?" },
+          { "who": "you", "en": "It will add about three days to the timeline. Should I send you a quote for that?", "bn": "এতে সময় আরও তিন দিনের মতো বাড়বে। এটার জন্য কি একটা কোটেশন পাঠাব?" },
+          { "who": "other", "en": "Yes, please. I'll look at it and get back to you.", "bn": "হ্যাঁ, পাঠান। দেখে আপনাকে জানাচ্ছি।" },
+          { "who": "you", "en": "Great. I'll send it this afternoon, and I'll keep working on the main pages.", "bn": "ঠিক আছে। আজ বিকেলে পাঠিয়ে দেব, আর মূল পেজগুলোর কাজ চালিয়ে যাব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "কাজের মাঝে ক্লায়েন্ট একটা নতুন ফিচার চেয়েছে। আইডিয়াটার প্রশংসা করো, বলো এটা এখনকার কাজের বাইরে, দাম আর বাড়তি সময় বলো, তারপর কোটেশন পাঠানোর প্রস্তাব দাও।",
+        "frame": [
+          "That's a good idea, and …",
+          "It's not in the current scope, though, so …",
+          "I can add it for …",
+          "It will add about …",
+          "Should I …"
+        ],
+        "seconds": 120,
+        "sample": "Thanks for the suggestion. That's a good idea, and reviews can really help you sell more. It's not in the current scope, though, so I want to be clear about the cost. When we agreed on the project, we planned the product pages without reviews. I can add it for two hundred dollars. It will add about three days to the timeline, so the launch would move from the tenth to the thirteenth. Another option is to launch on time and add reviews right after. Should I send you a quote for that? Then you can decide what works best for you. Either way, I'll keep working on the main pages."
+      },
+      "mission": "মনে করো কোনো ক্লায়েন্ট একবার বিনা পয়সায় তোমাকে দিয়ে কী বাড়তি কাজ করিয়ে নিয়েছিল। আজ আয়নার সামনে সেই অনুরোধের উত্তর দাও তিন ধাপে: প্রশংসা, \"It's not in the current scope, though\", তারপর দাম।"
+    },
+    {
+      "id": "w07d5",
+      "title": "পেমেন্ট আর ইনভয়েস",
+      "titleEn": "Payments and invoices",
+      "goal": "তুমি অগ্রিম টাকা চাইতে, ইনভয়েস পাঠানোর খবর দিতে আর বকেয়া টাকার কথা ভদ্রভাবে মনে করিয়ে দিতে পারবে।",
+      "idea": {
+        "title": "টাকা চাওয়া লোভ না, নিয়ম",
+        "body": [
+          "অনেক ফ্রিল্যান্সার টাকার কথা তুলতে এত লজ্জা পায় যে কাজ শেষ করে সপ্তাহের পর সপ্তাহ চুপচাপ অপেক্ষা করে। ভাবে, মনে করিয়ে দিলে ক্লায়েন্ট বিরক্ত হবে। আসলে বেশিরভাগ ক্লায়েন্ট ইচ্ছা করে দেরি করে না, ব্যস্ততায় ভুলে যায়।",
+          "তাই টাকার কথাটা শুরুতেই নিয়ম হিসেবে বলো, অনুরোধ হিসেবে না: \"I usually take fifty percent upfront.\" আর মনে করানোর সময় একটা ছোট, বন্ধুত্বপূর্ণ লাইন বলো, যাতে তথ্য থাকে: কোন ইনভয়েস, কত টাকা, কবে পাঠানো।",
+          "দেরি হলে দোষ দিয়ো না, শুধু পরের ধাপটা সহজ করে দাও: \"Would it help if I sent it again?\" এতে ক্লায়েন্টের মুখ রক্ষা হয়, আর তুমিও টাকাটা পাও।"
+        ]
+      },
+      "chunks": [
+        { "en": "I've sent the invoice.", "bn": "আমি ইনভয়েস পাঠিয়ে দিয়েছি।", "note": "কাজটা হয়ে গেলে \"I've sent\", এখনো না হলে \"I'll send\"।" },
+        { "en": "I usually take fifty percent upfront.", "bn": "আমি সাধারণত পঞ্চাশ শতাংশ অগ্রিম নিই।", "note": "upfront মানে কাজ শুরুর আগে। স্বাভাবিক গলায় বলো, যেন এটা সাধারণ নিয়ম।" },
+        { "en": "The other fifty percent is due at launch.", "bn": "বাকি পঞ্চাশ শতাংশ সাইট চালুর সময় দিতে হবে।", "note": "due মানে যখন দিতে হবে। শব্দটা বলো \"ডিউ\"।" },
+        { "en": "Just a quick reminder about the invoice from last week.", "bn": "গত সপ্তাহের ইনভয়েসটার কথা একটু মনে করিয়ে দিচ্ছি।", "note": "কোনো দোষারোপ নেই, তাই দরকার হলে দ্বিতীয়বারও বলা যায়।" },
+        { "en": "Would it help if I sent it again?", "bn": "আবার পাঠিয়ে দিলে কি সুবিধা হবে?", "note": "ক্লায়েন্ট ভুলে গেলে এই প্রশ্ন ওর মুখ রক্ষা করে।" },
+        { "en": "Could you let me know when I can expect the payment?", "bn": "পেমেন্টটা কবে নাগাদ পেতে পারি, একটু জানাবেন?", "note": "দ্বিতীয় রিমাইন্ডারে এটা বলো। ভদ্র, কিন্তু একটা তারিখ চাইছে।" }
+      ],
+      "dialogue": {
+        "setting": "প্রজেক্ট শেষ, দশ দিন আগে ইনভয়েস পাঠিয়েছ, টাকা এখনো আসেনি। সাপ্তাহিক কলের শেষে তুমি কথাটা তুলছ।",
+        "otherName": "James",
+        "otherRole": "মার্কেটিং এজেন্সির ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Great call. Anything else before we finish?", "bn": "ভালো আলোচনা হলো। শেষ করার আগে আর কিছু?" },
+          { "who": "you", "en": "Yes, just a quick reminder about the invoice from last week. It's for fifteen hundred dollars.", "bn": "হ্যাঁ, গত সপ্তাহের ইনভয়েসটার কথা একটু মনে করিয়ে দিচ্ছি। ওটা পনেরোশো ডলারের।" },
+          { "who": "other", "en": "Oh, sorry about that. I think it got lost in my inbox.", "bn": "ওহ, দুঃখিত। মনে হয় ইনবক্সে চাপা পড়ে গেছে।" },
+          { "who": "you", "en": "No problem. Would it help if I sent it again?", "bn": "কোনো সমস্যা নেই। আবার পাঠিয়ে দিলে কি সুবিধা হবে?" },
+          { "who": "other", "en": "Yes, please. I'll pass it to our finance team today.", "bn": "হ্যাঁ, পাঠান। আজকেই আমাদের ফাইন্যান্স টিমকে দিয়ে দেব।" },
+          { "who": "you", "en": "Thank you. I've sent the invoice again just now. Could you let me know when I can expect the payment?", "bn": "ধন্যবাদ। এইমাত্র আবার ইনভয়েস পাঠিয়ে দিয়েছি। পেমেন্টটা কবে নাগাদ পেতে পারি, একটু জানাবেন?" },
+          { "who": "other", "en": "Probably by Friday. Also, we'd like to start the second website next month.", "bn": "সম্ভবত শুক্রবারের মধ্যে। আর হ্যাঁ, আমরা আগামী মাসে দ্বিতীয় ওয়েবসাইটটা শুরু করতে চাই।" },
+          { "who": "you", "en": "Great. For new projects, I usually take fifty percent upfront. The other fifty percent is due at launch.", "bn": "দারুণ। নতুন প্রজেক্টে আমি সাধারণত পঞ্চাশ শতাংশ অগ্রিম নিই। বাকি পঞ্চাশ শতাংশ সাইট চালুর সময় দিতে হবে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন নতুন ক্লায়েন্ট কাজ শুরু করতে চায়। কাজ শুরুর আগেই পেমেন্টের নিয়ম বুঝিয়ে বলো: কত অগ্রিম, বাকিটা কবে, ইনভয়েস কখন পাঠাবে, কীভাবে টাকা দেবে, আর সময়মতো মনে করিয়ে দেওয়ার কথা।",
+        "frame": [
+          "Before we start, let me explain …",
+          "I usually take …",
+          "The other fifty percent is due …",
+          "I'll send the invoice …",
+          "The invoice has …"
+        ],
+        "seconds": 120,
+        "sample": "Before we start, let me explain how payment works. I usually take fifty percent upfront. For this project, that's fifteen hundred dollars. Once I receive it, I'll start the work. The other fifty percent is due at launch, after you've checked everything and you're happy with it. I'll send the invoice by email today. The invoice has all the payment details, and you can pay by bank transfer. If anything is unclear, just let me know. A few days before the second payment, I'll send you a short reminder, so nothing gets missed. Does that work for you?"
+      },
+      "mission": "বকেয়া টাকার জন্য একটা ছোট ইমেইলের খসড়া লেখো, শুরু করো \"Just a quick reminder about the invoice from last week\" দিয়ে। পাঠাতে হবে না। তারপর খসড়াটা জোরে পড়ো, যেন ফোনে বলছ।"
+    },
+    {
+      "id": "w07d6",
+      "title": "কাজ চূড়ান্ত করা",
+      "titleEn": "Closing the deal",
+      "goal": "আলোচনার শেষে তুমি সরাসরি হ্যাঁ চাইতে আর চুক্তি, ডিপোজিট আর কাজ শুরুর দিন পরিষ্কার করে বলতে পারবে।",
+      "idea": {
+        "title": "শেষ প্রশ্নটা তোমাকেই করতে হবে",
+        "body": [
+          "অনেক ভালো কল শেষ হয় \"Okay, let me know\" দিয়ে, আর তারপর ক্লায়েন্ট হারিয়ে যায়। আমরা সরাসরি হ্যাঁ চাইতে ভয় পাই, মনে হয় চাপ দিচ্ছি। কিন্তু ক্লায়েন্টও চায় কেউ পরের ধাপটা পরিষ্কার করে দিক।",
+          "কল শেষের আগে একটা সোজা প্রশ্ন করো: \"So, are we good to go ahead?\" তারপর চুপ থাকো। হ্যাঁ বললে সাথে সাথে তিনটা জিনিস বলো: কবে চুক্তি পাঠাবে, কবে ডিপোজিট লাগবে, কবে কাজ শুরু হবে।",
+          "ক্লায়েন্ট যদি বলে ভেবে দেখতে হবে, সেটাও ঠিক আছে। শুধু খোলা রেখে দিয়ো না, একটা দিন ঠিক করে নাও: \"When would be a good time to follow up?\" খোলা শেষের চেয়ে একটা তারিখ অনেক ভালো।"
+        ]
+      },
+      "chunks": [
+        { "en": "I'll send the agreement today.", "bn": "আজকেই চুক্তিটা পাঠিয়ে দেব।" },
+        { "en": "So, are we good to go ahead?", "bn": "তাহলে, আমরা কি কাজটা শুরু করতে পারি?", "note": "প্রশ্নটা করে চুপ থাকো। ক্লায়েন্টের আগে নিজে কথা বলো না।" },
+        { "en": "You'll see the first design by next Friday.", "bn": "আগামী শুক্রবারের মধ্যে প্রথম ডিজাইনটা দেখতে পাবেন।", "note": "একটা নির্দিষ্ট দিন বললে ক্লায়েন্টের আস্থা বাড়ে।" },
+        { "en": "Once I receive the deposit, I'll start right away.", "bn": "ডিপোজিট হাতে পেলেই সাথে সাথে কাজ শুরু করব।", "note": "receive-এর শেষে V: ঠোঁট দাঁতে ছুঁইয়ে বলো, ভ না।" },
+        { "en": "Is there anything else you need from me before you decide?", "bn": "সিদ্ধান্ত নেওয়ার আগে আমার কাছ থেকে আর কিছু লাগবে?", "note": "ক্লায়েন্ট দ্বিধায় থাকলে জিজ্ঞেস করো। আসল আপত্তিটা তখন বেরিয়ে আসে।" },
+        { "en": "No problem. When would be a good time to follow up?", "bn": "সমস্যা নেই। কবে আবার যোগাযোগ করলে সুবিধা হবে?", "note": "ক্লায়েন্ট সময় চাইলে খোলা না রেখে একটা দিন ঠিক করে নাও।" }
+      ],
+      "dialogue": {
+        "setting": "আলোচনা প্রায় শেষ। একটা ডেন্টাল ক্লিনিকের ম্যানেজার দাম আর সময় দুটোতেই রাজি মনে হচ্ছে।",
+        "otherName": "Priya",
+        "otherRole": "ডেন্টাল ক্লিনিকের ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "I think that covers everything. The price and the timeline look fine to me.", "bn": "মনে হয় সব কথা হয়ে গেছে। দাম আর সময় দুটোই আমার কাছে ঠিক আছে।" },
+          { "who": "you", "en": "Great. So, are we good to go ahead?", "bn": "দারুণ। তাহলে, আমরা কি কাজটা শুরু করতে পারি?" },
+          { "who": "other", "en": "Yes, I think so. What happens next?", "bn": "হ্যাঁ, মনে হয় পারি। এরপর কী হবে?" },
+          { "who": "you", "en": "I'll send the agreement today. Once I receive the deposit, I'll start right away.", "bn": "আজকেই চুক্তিটা পাঠিয়ে দেব। ডিপোজিট হাতে পেলেই সাথে সাথে কাজ শুরু করব।" },
+          { "who": "other", "en": "Perfect. When can I see something?", "bn": "চমৎকার। কবে নাগাদ কিছু দেখতে পাব?" },
+          { "who": "you", "en": "You'll see the first design by next Friday. Is there anything else you need from me?", "bn": "আগামী শুক্রবারের মধ্যে প্রথম ডিজাইনটা দেখতে পাবেন। আমার কাছ থেকে আর কিছু লাগবে?" },
+          { "who": "other", "en": "No, that's all. Thanks, this was really helpful.", "bn": "না, এটুকুই। ধন্যবাদ, আলোচনাটা খুব কাজে লাগল।" },
+          { "who": "you", "en": "Thank you, Priya. I'm looking forward to working with you.", "bn": "ধন্যবাদ, প্রিয়া। আপনার সাথে কাজ করার অপেক্ষায় থাকলাম।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্টের সাথে কাজ, দাম আর সময় ঠিক হয়ে গেছে। কলটা শেষ করো: এক বাক্যে যা ঠিক হলো বলো, সরাসরি হ্যাঁ চাও, তারপর চুক্তি, ডিপোজিট, কাজ শুরু আর প্রথম ডেলিভারির কথা বলো।",
+        "frame": [
+          "We've agreed on …",
+          "So, are we good …",
+          "I'll send …",
+          "Once I receive …",
+          "You'll see …"
+        ],
+        "seconds": 120,
+        "sample": "We've agreed on the scope, the price and the timeline. So, are we good to go ahead? Great, thank you. Here's what happens next. I'll send the agreement today. Please read it, and sign it when you're ready. After that, I'll send the invoice for the deposit. Once I receive the deposit, I'll start right away. You'll see the first design by next Friday, and we can have a short call to go through it together. If you have any questions before then, just send me a message. I'm looking forward to working with you."
+      },
+      "mission": "পরের ক্লায়েন্ট কল বা মেসেজের শেষে খোলা রেখে না দিয়ে একটা পরিষ্কার প্রশ্ন করো, যেমন \"So, are we good to go ahead?\"। আজ কোনো কল না থাকলে আয়নার সামনে পুরো ক্লোজিংটা একবার বলো।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w07cp",
+    "title": "সপ্তাহ ৭ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি টাকার কথা বলতে শিখলে: দাম বলা, প্রস্তাব সাজানো, দর-কষাকষি, বাড়তি কাজের দাম, পেমেন্ট আর কাজ চূড়ান্ত করা। দুটো কথা মনে রাখো: দাম বলে চুপ থাকো, আর দাম না কমিয়ে কাজ কমাও।",
+    "selfCheck": [
+      "আমি এখন ক্ষমা না চেয়ে দাম বলে চুপ থাকতে পারি।",
+      "আমি এখন একটা প্রস্তাব সমস্যা থেকে পরের ধাপ পর্যন্ত গুছিয়ে বলতে পারি।",
+      "আমি এখন দাম কমানোর চাপে দাম ঠিক রেখে কাজ কমানোর প্রস্তাব দিতে পারি।",
+      "আমি এখন বাড়তি কাজের অনুরোধে প্রশংসা করে আলাদা দাম আর সময় বলতে পারি।",
+      "আমি এখন অগ্রিম টাকা চাইতে, বকেয়া টাকার কথা মনে করাতে আর সরাসরি হ্যাঁ চাইতে পারি।"
+    ],
+    "talk": {
+      "prompt": "তিন মিনিট ধরে একজন নতুন ক্লায়েন্টকে একটা প্রস্তাব দাও: সমস্যা, সমাধান, দাম আর তাতে কী কী থাকছে, পেমেন্টের নিয়ম, তারপর শেষে সরাসরি হ্যাঁ চাও।",
+      "frame": [
+        "From what you told me, …",
+        "My solution is …",
+        "For this project, my price is …",
+        "That includes …",
+        "I usually take …",
+        "So, are we good …"
+      ],
+      "seconds": 180
+    },
+    "roleplay": {
+      "title": "দাম নিয়ে চাপ দেওয়া ক্লায়েন্ট",
+      "scenario": "তুমি একজন ক্যাফে মালিককে আড়াই হাজার ডলারের একটা ওয়েবসাইটের প্রস্তাব দিয়েছ। সে দাম কমাতে চাপ দেবে, পরে একটা বাড়তি কাজও চাইবে। তোমার কাজ দাম ঠিক রাখা, দরকার হলে কাজ কমানো, আর শেষে সরাসরি হ্যাঁ চাওয়া।",
+      "prompt": "You are David, the owner of a small cafe in Toronto. You want a new website with a menu, photos and online table booking. The learner is a web developer from Bangladesh. He sent you a proposal for two thousand five hundred dollars, and now you are on a video call to discuss it. Start by saying you like the proposal, but the price is high for you. Push for a lower price once or twice. Later, ask for one extra feature, like a page for selling gift cards. If he offers a smaller scope or a separate quote, react like a real business owner would. Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for his answer. Do not correct his mistakes during the conversation. After about eight exchanges, or when he says \"feedback please\", stop the role play and give feedback in simple English: two things he did well, and three sentences he said, each with a more natural way to say it."
+    }
+  }
+}

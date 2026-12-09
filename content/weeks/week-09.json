@@ -1,0 +1,329 @@
+{
+  "week": 9,
+  "lessons": [
+    {
+      "id": "w09d1",
+      "title": "গুছিয়ে উত্তর দেওয়া",
+      "titleEn": "Giving a structured answer",
+      "goal": "যেকোনো প্রশ্নের উত্তর তুমি চার ধাপে গুছিয়ে দিতে পারবে: মত, কারণ, উদাহরণ, তারপর আবার মত।",
+      "idea": {
+        "title": "চার ধাপের উত্তর: মত, কারণ, উদাহরণ, মত",
+        "body": [
+          "প্রশ্ন শুনলেই আমরা মাথায় যা আসে তাই বলতে শুরু করি। কথা ঘুরতে থাকে, কোথায় শেষ করব জানি না, তারপর হঠাৎ থেমে যাই। ক্লায়েন্ট মনে রাখতে পারে না তুমি আসলে কী বললে। এটা ইংরেজির সমস্যা না, বাংলাতেও এমন হয়।",
+          "একটা ছক অভ্যাস করো, নাম Point, Reason, Example, Point। প্রতিটা অংশের একটা শুরু-বাক্য আছে: \"I think…\", \"The main reason is…\", \"For example…\", \"So that's why…\"। শুরুগুলো মুখস্থ থাকলে মাথাকে পুরো উত্তর খুঁজতে হয় না, শুধু মাঝের কথাটুকু।",
+          "শেষে মতটা আবার বলা অনেকে বাদ দেয়, ভাবে একই কথা দুবার বলা বোকামি। আসলে এটাই উত্তরটা গুছিয়ে বন্ধ করে, আর শ্রোতা বোঝে তুমি শেষ করেছ। তখন তোমাকে আত্মবিশ্বাসী শোনায়, হঠাৎ থেমে যাওয়া মানুষ না।"
+        ]
+      },
+      "chunks": [
+        { "en": "Let me explain why.", "bn": "কেন বলছি, বুঝিয়ে বলি।", "note": "মত বলার পরে এটা দিয়ে কারণের দিকে যাও।" },
+        { "en": "I think you should add a blog to your site.", "bn": "আমার মনে হয় আপনার সাইটে একটা ব্লগ রাখা উচিত।", "note": "Point: প্রথমেই সোজা উত্তরটা দাও, ভূমিকা ছাড়া।" },
+        { "en": "Another reason is that the posts keep working for years.", "bn": "আরেকটা কারণ হলো, লেখাগুলো বছরের পর বছর কাজে দেয়।", "note": "সময় থাকলে দ্বিতীয় কারণ এভাবে যোগ করো।" },
+        { "en": "The main reason is that it brings in visitors from Google.", "bn": "মূল কারণ হলো, এটা গুগল থেকে ভিজিটর নিয়ে আসে।", "note": "Reason: একটাই প্রধান কারণ, সবচেয়ে জোরালোটা।" },
+        { "en": "So that's why I think a blog is worth the effort.", "bn": "এই কারণেই আমার মনে হয় ব্লগের পেছনে সময় দেওয়াটা লাভের।", "note": "Point again: প্রথম মতটা আবার বলো। এতে বোঝা যায় উত্তর শেষ।" },
+        { "en": "For example, one of my clients started a blog, and her traffic doubled in a year.", "bn": "যেমন, আমার এক ক্লায়েন্ট ব্লগ শুরু করার পর এক বছরে তাঁর ট্রাফিক দ্বিগুণ হয়েছে।", "note": "Example: নিজের কাজ থেকে একটা সত্যি ঘটনা বলো। সংখ্যা থাকলে আরও ভালো।" }
+      ],
+      "dialogue": {
+        "setting": "একজন হার্ডওয়্যার দোকানের মালিক জানতে চাইছেন ওয়েবসাইটে ব্লগ রাখা সত্যিই দরকার কি না।",
+        "otherName": "Ahmed",
+        "otherRole": "হার্ডওয়্যার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Do I really need a blog? It sounds like a lot of work.", "bn": "সত্যিই কি ব্লগ লাগবে? শুনে তো অনেক ঝামেলার মনে হচ্ছে।" },
+          { "who": "you", "en": "Good question. I think you should add a blog to your site. Let me explain why.", "bn": "ভালো প্রশ্ন। আমার মনে হয় আপনার সাইটে একটা ব্লগ রাখা উচিত। কেন বলছি, বুঝিয়ে বলি।" },
+          { "who": "other", "en": "Okay, go ahead.", "bn": "আচ্ছা, বলুন।" },
+          { "who": "you", "en": "The main reason is that it brings in visitors from Google. People search for things like how to fix a leaky faucet.", "bn": "মূল কারণ হলো, এটা গুগল থেকে ভিজিটর নিয়ে আসে। মানুষ খোঁজে, যেমন চুইয়ে পড়া কল কীভাবে ঠিক করবে।" },
+          { "who": "other", "en": "And then they buy from me?", "bn": "তারপর ওরা আমার কাছ থেকে কিনবে?" },
+          { "who": "you", "en": "Some of them, yes. For example, one of my clients started a blog, and her traffic doubled in a year.", "bn": "কেউ কেউ, হ্যাঁ। যেমন, আমার এক ক্লায়েন্ট ব্লগ শুরু করার পর এক বছরে তাঁর ট্রাফিক দ্বিগুণ হয়েছে।" },
+          { "who": "other", "en": "Interesting. So you think it's worth it?", "bn": "ইন্টারেস্টিং। তাহলে আপনার মতে করা উচিত?" },
+          { "who": "you", "en": "Yes. Another reason is that the posts keep working for years. So that's why I think a blog is worth the effort.", "bn": "হ্যাঁ। আরেকটা কারণ হলো, লেখাগুলো বছরের পর বছর কাজে দেয়। এই কারণেই আমার মনে হয় ব্লগের পেছনে সময় দেওয়াটা লাভের।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন দোকান মালিক জিজ্ঞেস করছে ওয়েবসাইটে ব্লগ রাখা উচিত কি না। Point, Reason, Example, Point ছকে উত্তর দাও। তারপর একই ছকে আরেকটা প্রশ্নের উত্তর দাও: কাস্টমারের ইমেইলের উত্তর AI দিয়ে দেওয়া উচিত কি না।",
+        "frame": [
+          "I think …",
+          "The main reason is …",
+          "For example, …",
+          "So that's why …"
+        ],
+        "seconds": 180,
+        "sample": "I think you should add a blog to your site. Let me explain why. The main reason is that it brings in visitors from Google. When people have a problem, they search for answers, like how to fix a leaky faucet. If your shop has a helpful post about that, they find you, and some of them buy from you. For example, one of my clients started a blog, and her traffic doubled in a year. She wrote just two short posts a month. Another reason is that the posts keep working for years, unlike ads, which stop when you stop paying. It takes a few months to see results, so you need some patience. So that's why I think a blog is worth the effort."
+      },
+      "mission": "নিজেকে একটা সহজ প্রশ্ন করো, যেমন \"Is tea better than coffee?\"। ফোনে এক মিনিটের টাইমার চালিয়ে চার ধাপে উত্তর দাও: \"I think…\", \"The main reason is…\", \"For example…\", \"So that's why…\"।"
+    },
+    {
+      "id": "w09d2",
+      "title": "মতামত আর তার পক্ষে যুক্তি",
+      "titleEn": "Giving and supporting opinions",
+      "goal": "তুমি কতটা নিশ্চিত সেই অনুযায়ী জোর দিয়ে বা সাবধানে মত দিতে পারবে, আর প্রতিটা মতের পাশে একটা কারণ রাখতে পারবে।",
+      "idea": {
+        "title": "মতের ভলিউম তুমিই ঠিক করো",
+        "body": [
+          "অনেকে হয় কোনো মতই দেয় না, নয়তো সব কথা একই জোরে বলে। নিশ্চিত না হয়েও \"definitely\" বললে একটা ভুলেই বিশ্বাস হারাও। আবার প্রতিটা কথায় \"maybe\" বললে মনে হয় তুমি কিছুই ঠিকমতো জানো না।",
+          "মতকে রেডিওর ভলিউমের মতো ভাবো। খুব নিশ্চিত হলে \"I strongly believe…\", সাধারণ মতের জন্য \"In my opinion…\", আর কম নিশ্চিত হলে \"I'm not completely sure, but I think…\"। শুরুর শব্দগুলোই শ্রোতাকে জানিয়ে দেয় তুমি কতটা নিশ্চিত, আলাদা করে বলতে হয় না।",
+          "যে ভলিউমেই বলো, পাশে একটা কারণ দাও, গতকালের ছকের মতো। কম নিশ্চিত হয়ে মত দেওয়া দুর্বলতা না, সততা। ক্লায়েন্ট ঠিকই খেয়াল করে কে সব কথায় নিশ্চিত সাজে, আর কে সত্যিটা বলে।"
+        ]
+      },
+      "chunks": [
+        { "en": "I see it a bit differently.", "bn": "আমি বিষয়টা একটু অন্যভাবে দেখি।", "note": "দ্বিমত করার নরম শুরু। এরপর তোমার কারণ বলো।" },
+        { "en": "In my opinion, the homepage is too crowded.", "bn": "আমার মতে, হোমপেজে জিনিস বেশি ঠাসা।", "note": "সাধারণ মত। opinion-এ জোর মাঝখানে: o-PIN-ion।" },
+        { "en": "Based on the data, I'm fairly confident this will help.", "bn": "ডেটা দেখে আমি মোটামুটি নিশ্চিত যে এতে কাজ হবে।", "note": "সংখ্যা দেখে বলছ, তাই বেশ জোর দিয়ে বলা যায়।" },
+        { "en": "My guess is that most of your buyers shop on their phones.", "bn": "আমার ধারণা, আপনার বেশিরভাগ ক্রেতা ফোন থেকে কেনে।", "note": "নিশ্চিত না, কিন্তু একটা ধারণা আছে। পরে ডেটা দেখে মিলিয়ে নিয়ো।" },
+        { "en": "I strongly believe the checkout should be as short as possible.", "bn": "আমার দৃঢ় বিশ্বাস, চেকআউট যত ছোট করা যায় তত ভালো।", "note": "সবচেয়ে জোরালো মত। শুধু যখন সত্যিই নিশ্চিত, তখনই বলো।" },
+        { "en": "I'm not completely sure, but I think a video will work better than photos.", "bn": "পুরোপুরি নিশ্চিত না, তবে আমার মনে হয় ছবির চেয়ে একটা ভিডিও বেশি কাজে দেবে।", "note": "কম নিশ্চিত হলে এটা বলো। সৎ শোনায়, দুর্বল না।" }
+      ],
+      "dialogue": {
+        "setting": "একজন অনলাইন স্কিনকেয়ার দোকানের মালিক নতুন হোমপেজ নিয়ে তোমার সৎ মত জানতে চাইছেন।",
+        "otherName": "Sarah",
+        "otherRole": "অনলাইন স্কিনকেয়ার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "What do you honestly think of the new homepage?", "bn": "নতুন হোমপেজটা নিয়ে আপনার সৎ মত কী?" },
+          { "who": "you", "en": "In my opinion, the homepage is too crowded. There are six banners, and the main offer gets lost.", "bn": "আমার মতে, হোমপেজে জিনিস বেশি ঠাসা। ছয়টা ব্যানার আছে, তাতে মূল অফারটাই হারিয়ে যায়।" },
+          { "who": "other", "en": "Really? I like giving people lots of options.", "bn": "তাই? আমার তো মানুষকে অনেক অপশন দিতে ভালো লাগে।" },
+          { "who": "you", "en": "I see it a bit differently. Based on the data, most visitors don't scroll past the second banner.", "bn": "আমি বিষয়টা একটু অন্যভাবে দেখি। ডেটা বলছে, বেশিরভাগ ভিজিটর দ্বিতীয় ব্যানারের পরে আর নিচে নামে না।" },
+          { "who": "other", "en": "Okay. What about the checkout? Should we change that too?", "bn": "আচ্ছা। চেকআউটের কী হবে? ওটাও কি বদলাব?" },
+          { "who": "you", "en": "Yes. I strongly believe the checkout should be as short as possible. Right now it has four steps.", "bn": "হ্যাঁ। আমার দৃঢ় বিশ্বাস, চেকআউট যত ছোট করা যায় তত ভালো। এখন ওখানে চারটা ধাপ।" },
+          { "who": "other", "en": "And should we add a product video to the homepage?", "bn": "আর হোমপেজে কি একটা প্রোডাক্ট ভিডিও দেব?" },
+          { "who": "you", "en": "I'm not completely sure, but I think a video will work better than photos. We could test it for two weeks.", "bn": "পুরোপুরি নিশ্চিত না, তবে আমার মনে হয় ছবির চেয়ে একটা ভিডিও বেশি কাজে দেবে। আমরা দুই সপ্তাহ পরীক্ষা করে দেখতে পারি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্টের ওয়েবসাইট নিয়ে তিনটা মত দাও, তিন রকম জোরে: একটায় তুমি খুব নিশ্চিত, একটা সাধারণ মত, আর একটায় পুরো নিশ্চিত না। প্রতিটার পরে একটা কারণ বলো।",
+        "frame": [
+          "I strongly believe …",
+          "In my opinion, …",
+          "I'm not completely sure, but I think …",
+          "The reason is …"
+        ],
+        "seconds": 180,
+        "sample": "I had a look at your website, and I have three thoughts. First, I strongly believe the checkout should be as short as possible. Right now it has four steps, and every extra step loses some buyers. Second, in my opinion, the homepage is too crowded. The reason is that there are six banners, and the main offer gets lost. Based on the data, most visitors don't scroll past the second banner. Third, I'm not completely sure, but I think a video will work better than photos. My guess is that your customers want to see the cream on real skin. We could test it for two weeks and see. So, the checkout is my top priority, and we can try the rest step by step."
+      },
+      "mission": "তিনটা সাধারণ জিনিস নিয়ে মত দাও, যেমন তোমার ফোন, তোমার শহরের যানজট আর তোমার প্রিয় অ্যাপ। প্রতিটায় আলাদা জোর: \"I strongly believe…\", \"In my opinion…\", \"I'm not completely sure, but I think…\"। রেকর্ড করে শোনো।"
+    },
+    {
+      "id": "w09d3",
+      "title": "\"যদি\" দিয়ে কথা বলা",
+      "titleEn": "Talking about \"what if\"",
+      "goal": "তুমি \"যদি এটা হয়, তাহলে ওটা\" ধরনের কথা দিয়ে বিকল্পের ফলাফল দেখাতে আর নতুন আইডিয়া প্রস্তাব করতে পারবে।",
+      "idea": {
+        "title": "\"What if\" একটা নরম প্রস্তাব",
+        "body": [
+          "ক্লায়েন্টের পরিকল্পনায় সমস্যা দেখলে আমরা হয় চুপ থাকি, নয়তো সরাসরি \"That won't work\" বলে ফেলি। চুপ থাকলে পরে ঝামেলা হয়, আর সরাসরি বললে ক্লায়েন্ট নিজের পক্ষে লড়তে শুরু করে।",
+          "\"যদি\" দিয়ে কথা বললে দুটো সমস্যাই কাটে। \"If we launch next week, we can…\" দিয়ে ফলাফল দেখাও। \"If we had more time, I would…\" দিয়ে বলো আদর্শ অবস্থায় কী করতে, কোনো অভিযোগ ছাড়া। আর \"What if we…?\" দিয়ে নতুন আইডিয়াটা প্রশ্নের মতো করে রাখো, ক্লায়েন্ট নিজেই ভেবে দেখে।",
+          "দুটো রূপ মনে রাখো, নিয়মের নাম লাগবে না। যা সত্যিই ঘটতে পারে: \"If we launch…, we can…\"। যা এখন ঘটছে না, শুধু কল্পনা: \"If we had…, I would…\"। এখানে had থাকলেও কথাটা এখনকার।"
+        ]
+      },
+      "chunks": [
+        { "en": "What if we launch with fewer pages?", "bn": "কম পেজ নিয়ে লঞ্চ করলে কেমন হয়?", "note": "নতুন আইডিয়া প্রশ্ন হিসেবে রাখো। শেষে গলা একটু উপরে তোলো।" },
+        { "en": "What if we start with a small test first?", "bn": "আগে ছোট একটা পরীক্ষা দিয়ে শুরু করলে কেমন হয়?" },
+        { "en": "If we wait a month, we'll miss the busy season.", "bn": "এক মাস অপেক্ষা করলে আমরা ব্যস্ত মৌসুমটা হারাব।", "note": "সম্ভাব্য খারাপ ফলাফল শান্তভাবে দেখানোর উপায়।" },
+        { "en": "If we launch next week, we can be ready for the holiday sales.", "bn": "আগামী সপ্তাহে লঞ্চ করলে আমরা ছুটির মৌসুমের বিক্রির জন্য তৈরি থাকতে পারব।", "note": "যা সত্যিই ঘটতে পারে, তার জন্য এই রূপ।" },
+        { "en": "If we had more time, I would test it on more devices.", "bn": "আরও সময় থাকলে আমি এটা আরও বেশি ডিভাইসে পরীক্ষা করতাম।", "note": "যা এখন সম্ভব না, শুধু কল্পনা। had আর would একসাথে আসে।" },
+        { "en": "If the test goes well, we can add it to the whole site.", "bn": "পরীক্ষাটা ভালো গেলে আমরা এটা পুরো সাইটে যোগ করতে পারি।" }
+      ],
+      "dialogue": {
+        "setting": "একজন অনলাইন খেলনার দোকানের মালিক ছুটির মৌসুমের আগে নতুন সাইট চালু করবেন, নাকি জানুয়ারি পর্যন্ত অপেক্ষা করবেন, ঠিক করতে পারছেন না।",
+        "otherName": "Chen",
+        "otherRole": "অনলাইন খেলনার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "The new site isn't fully finished. Should we wait until January to launch?", "bn": "নতুন সাইটটা পুরো শেষ হয়নি। লঞ্চের জন্য কি জানুয়ারি পর্যন্ত অপেক্ষা করব?" },
+          { "who": "you", "en": "If we wait a month, we'll miss the busy season. What if we launch with fewer pages?", "bn": "এক মাস অপেক্ষা করলে আমরা ব্যস্ত মৌসুমটা হারাব। কম পেজ নিয়ে লঞ্চ করলে কেমন হয়?" },
+          { "who": "other", "en": "Which pages would we leave out?", "bn": "কোন পেজগুলো বাদ দেব?" },
+          { "who": "you", "en": "The blog and the gift guide. If we launch next week, we can be ready for the holiday sales.", "bn": "ব্লগ আর গিফট গাইড। আগামী সপ্তাহে লঞ্চ করলে আমরা ছুটির মৌসুমের বিক্রির জন্য তৈরি থাকতে পারব।" },
+          { "who": "other", "en": "But will everything be tested properly?", "bn": "কিন্তু সবকিছু কি ঠিকমতো পরীক্ষা করা হবে?" },
+          { "who": "you", "en": "The main pages, yes. If we had more time, I would test it on more devices. But the checkout is already fully tested.", "bn": "মূল পেজগুলো, হ্যাঁ। আরও সময় থাকলে আমি এটা আরও বেশি ডিভাইসে পরীক্ষা করতাম। তবে চেকআউট পুরোপুরি পরীক্ষা করা হয়ে গেছে।" },
+          { "who": "other", "en": "Okay. And what about the new AI gift finder?", "bn": "আচ্ছা। আর নতুন AI গিফট ফাইন্ডারটার কী হবে?" },
+          { "who": "you", "en": "What if we start with a small test first? If the test goes well, we can add it to the whole site.", "bn": "আগে ছোট একটা পরীক্ষা দিয়ে শুরু করলে কেমন হয়? পরীক্ষাটা ভালো গেলে আমরা এটা পুরো সাইটে যোগ করতে পারি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্ট তার সাইটের লঞ্চ পেছাতে চাইছে। \"যদি\" দিয়ে কথা বলো: এখন চালু করলে কী হবে, অপেক্ষা করলে কী হবে, আরও সময় থাকলে তুমি কী করতে, আর একটা নতুন আইডিয়া প্রশ্ন হিসেবে দাও।",
+        "frame": [
+          "If we launch …, we can …",
+          "If we wait …, we'll …",
+          "If we had more time, I would …",
+          "What if we …"
+        ],
+        "seconds": 180,
+        "sample": "Let me share how I see the launch date. If we launch next week, we can be ready for the holiday sales. That's when most of your customers buy gifts. If we wait a month, we'll miss the busy season, and we'll launch when sales are slow. Of course, the site isn't perfect yet. If we had more time, I would test it on more devices and finish the gift guide. But the main pages are ready, and the checkout is fully tested. So what if we launch with fewer pages? We can add the blog and the gift guide in January. And for the AI gift finder, what if we start with a small test first? If the test goes well, we can add it to the whole site."
+      },
+      "mission": "নিজের জীবনের একটা ছোট সিদ্ধান্ত নিয়ে তিনটা \"যদি\" বাক্য জোরে বলো, যেমন সকালে এক ঘণ্টা আগে ওঠা নিয়ে: \"If I…, I can…\", \"If I had more time, I would…\", \"What if I…?\""
+    },
+    {
+      "id": "w09d4",
+      "title": "আপত্তি সামলানো",
+      "titleEn": "Handling objections",
+      "goal": "ক্লায়েন্টের আপত্তি শুনে তুমি আগে ওর দুশ্চিন্তাটা মেনে নিয়ে তারপর শান্তভাবে উত্তর দিতে পারবে।",
+      "idea": {
+        "title": "আগে মেনে নাও, তারপর উত্তর দাও",
+        "body": [
+          "আপত্তি শুনলে মনে হয় আক্রমণ, তাই আমরা সাথে সাথে \"No, no, that's not true\" বলে ফেলি। তখন ক্লায়েন্ট নিজের কথা প্রমাণ করতে আরও জোর দেয়, আর আলোচনা তর্ক হয়ে যায়।",
+          "উপায় দুই ধাপের। আগে দুশ্চিন্তাটা মেনে নাও: \"That's a fair concern.\" এতে তুমি হার মানছ না, শুধু বলছ চিন্তাটা যুক্তিসঙ্গত। তারপর উত্তর দাও: \"Let me explain how we handle that.\" সম্ভব হলে একটা উদাহরণ বা প্রমাণ দাও, তারপর জিজ্ঞেস করো উত্তরটা কাজে লাগল কি না।",
+          "আপত্তি মানে প্রায়ই ক্লায়েন্ট আগ্রহী, শুধু নিশ্চিত হতে চায়। যে কিছুই জিজ্ঞেস করে না, সে সাধারণত কেনেও না। তাই আপত্তিকে বাধা না ভেবে একটা প্রশ্ন হিসেবে নাও।"
+        ]
+      },
+      "chunks": [
+        { "en": "That's a fair concern.", "bn": "আপনার চিন্তাটা যুক্তিসঙ্গত।", "note": "fair-এ জোর দাও। এতে তুমি দুশ্চিন্তাটা মানছ, হার না।" },
+        { "en": "Does that answer your concern?", "bn": "এতে কি আপনার চিন্তার উত্তর পেলেন?", "note": "উত্তর শেষে জিজ্ঞেস করো, যাতে আরও কিছু থাকলে বেরিয়ে আসে।" },
+        { "en": "I understand why you're worried about that.", "bn": "এটা নিয়ে আপনি কেন চিন্তিত, বুঝতে পারছি।" },
+        { "en": "Let me explain how we handle that.", "bn": "আমরা এটা কীভাবে সামলাই, বুঝিয়ে বলি।", "note": "মেনে নেওয়ার ঠিক পরে এটা বলো, তারপর উত্তর।" },
+        { "en": "You'll approve every change before it goes live.", "bn": "সাইটে যাওয়ার আগে প্রতিটা পরিবর্তন আপনি নিজে অনুমোদন করবেন।" },
+        { "en": "If you don't like the first design, I'll change it at no extra cost.", "bn": "প্রথম ডিজাইন পছন্দ না হলে বাড়তি টাকা ছাড়াই বদলে দেব।", "note": "ঝুঁকিটা তুমি নিলে ক্লায়েন্টের ভয় কমে।" }
+      ],
+      "dialogue": {
+        "setting": "একজন নতুন ক্লায়েন্ট অন্য দেশের ফ্রিল্যান্সারের সাথে কাজ করা নিয়ে দুশ্চিন্তায় আছেন: সময়ের পার্থক্য, জরুরি সমস্যা আর ডিজাইনের মান।",
+        "otherName": "David",
+        "otherRole": "ছোট অ্যাকাউন্টিং ফার্মের মালিক",
+        "lines": [
+          { "who": "other", "en": "Honestly, I'm worried about working with someone in a different time zone.", "bn": "সত্যি বলতে, অন্য টাইম জোনের কারও সাথে কাজ করা নিয়ে আমি একটু চিন্তিত।" },
+          { "who": "you", "en": "That's a fair concern. Let me explain how we handle that.", "bn": "আপনার চিন্তাটা যুক্তিসঙ্গত। আমরা এটা কীভাবে সামলাই, বুঝিয়ে বলি।" },
+          { "who": "other", "en": "Okay, go ahead.", "bn": "আচ্ছা, বলুন।" },
+          { "who": "you", "en": "We'll have a call every Monday at nine in the morning, your time. And I reply to messages within a few hours.", "bn": "প্রতি সোমবার আপনার সময় সকাল নয়টায় আমাদের একটা কল হবে। আর মেসেজের উত্তর আমি কয়েক ঘণ্টার মধ্যেই দিই।" },
+          { "who": "other", "en": "But what if something breaks on the site at night?", "bn": "কিন্তু রাতে সাইটে কোনো সমস্যা হলে কী হবে?" },
+          { "who": "you", "en": "I understand why you're worried about that. Your night is my morning, so I can fix it before your team starts work.", "bn": "এটা নিয়ে আপনি কেন চিন্তিত, বুঝতে পারছি। আপনার রাত মানে আমার সকাল, তাই আপনার টিম কাজ শুরুর আগেই আমি ঠিক করে দিতে পারব।" },
+          { "who": "other", "en": "That's actually a good point. And if I don't like the design?", "bn": "এটা আসলে ভালো কথা। আর ডিজাইন যদি পছন্দ না হয়?" },
+          { "who": "you", "en": "If you don't like the first design, I'll change it at no extra cost. Does that answer your concern?", "bn": "প্রথম ডিজাইন পছন্দ না হলে বাড়তি টাকা ছাড়াই বদলে দেব। এতে কি আপনার চিন্তার উত্তর পেলেন?" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্ট তিনটা আপত্তি তুলেছে: তুমি অন্য দেশে থাকো, তোমার দাম বেশি, আর ওর ধরনের ব্যবসার জন্য তুমি আগে কাজ করোনি। প্রতিটার উত্তর দাও দুই ধাপে: আগে দুশ্চিন্তাটা মেনে নাও, তারপর ব্যাখ্যা করো।",
+        "frame": [
+          "That's a fair concern, and …",
+          "I understand why you're worried about …",
+          "Let me explain …",
+          "Does that answer …"
+        ],
+        "seconds": 180,
+        "sample": "Those are fair concerns, so let me take them one by one. First, the time zone. I understand why you're worried about that. But your night is my morning, so I can fix problems before your team starts work. We'll also have a call every Monday. Second, the price. That's a fair concern, and I know there are cheaper options. Let me explain what you get for that price. The price is fixed, and you'll approve every change before it goes live, so there are no surprises. Third, I haven't built a site for an accounting firm before. That's true. But I've built sites for law firms and clinics, and their needs are very similar. If you don't like the first design, I'll change it at no extra cost. Does that answer your concerns?"
+      },
+      "mission": "ক্লায়েন্টের কাছ থেকে সবচেয়ে বেশি শোনা একটা আপত্তি লেখো, যেমন \"Your price is high\"। তারপর আয়নার সামনে দুই ধাপে উত্তর দাও, শুরু করো \"That's a fair concern\" দিয়ে। তিনবার বলো, প্রতিবার একটু ছোট করে।"
+    },
+    {
+      "id": "w09d5",
+      "title": "রাজি করানো",
+      "titleEn": "Persuading",
+      "goal": "তুমি ফিচারের বদলে ক্লায়েন্টের লাভের ভাষায়, হিসাবসহ সংখ্যা দিয়ে, একটা প্রস্তাবের পক্ষে কথা বলতে পারবে।",
+      "idea": {
+        "title": "ফিচার না, লাভ বলো",
+        "body": [
+          "আমরা ডেভেলপাররা ফিচারের ভাষায় ভাবি: \"automated reminders\", \"API integration\"। ক্লায়েন্ট শোনে আর মনে মনে ভাবে, তো আমার কী? সে প্রযুক্তি কিনছে না, কিনছে সময়, টাকা আর কম ঝামেলা।",
+          "প্রতিটা ফিচারের পরে নিজেকে প্রশ্ন করো, \"So what?\" উত্তরটাই ক্লায়েন্টকে বলো। \"The system sends reminders\" হলো ফিচার। \"When fewer people miss appointments, you earn more\" হলো লাভ। আর সংখ্যা দিলে লাভটা চোখে দেখা যায়: \"This will save you about ten hours a week.\"",
+          "শুধু এমন সংখ্যা বলো যার হিসাব তুমি দেখাতে পারবে। ক্লায়েন্ট দিনে কত সময় ফোনে বুকিং নেয়, সেটা জিজ্ঞেস করে নিয়ে তার থেকে হিসাব করো। বানানো সংখ্যা একবার ধরা পড়লে তোমার বাকি সব কথাও বিশ্বাস হারায়।"
+        ]
+      },
+      "chunks": [
+        { "en": "The biggest benefit is time.", "bn": "সবচেয়ে বড় লাভ হলো সময়।", "note": "লাভ দিয়ে শুরু করো, ফিচার পরে।" },
+        { "en": "This will save you about ten hours a week.", "bn": "এতে আপনার সপ্তাহে প্রায় দশ ঘণ্টা বাঁচবে।", "note": "সংখ্যাটা যেন বাস্তব হিসাব থেকে আসে।" },
+        { "en": "When fewer people miss appointments, you earn more every month.", "bn": "কম মানুষ অ্যাপয়েন্টমেন্ট মিস করলে প্রতি মাসে আপনার আয় বাড়ে।", "note": "ফিচারের ফলটা টাকার ভাষায় বলো।" },
+        { "en": "This means your customers can book online at any hour.", "bn": "এর মানে, আপনার কাস্টমাররা যেকোনো সময় অনলাইনে বুকিং দিতে পারবে।", "note": "\"This means…\" দিয়ে যেকোনো ফিচারকে লাভে বদলানো যায়।" },
+        { "en": "You won't need to answer the same questions again and again.", "bn": "একই প্রশ্নের উত্তর আপনাকে আর বারবার দিতে হবে না।" },
+        { "en": "Based on what you told me, you spend about three hours a day on this.", "bn": "আপনার কথা অনুযায়ী, এই কাজে আপনার দিনে প্রায় তিন ঘণ্টা যায়।", "note": "সংখ্যাটা কোথা থেকে এল দেখালে তোমার কথা বিশ্বাসযোগ্য হয়।" }
+      ],
+      "dialogue": {
+        "setting": "একজন হেয়ার সেলুনের মালিক ভাবছেন অনলাইন বুকিং আর অটোমেটিক রিমাইন্ডারের পেছনে টাকা খরচ করবেন কি না।",
+        "otherName": "Emma",
+        "otherRole": "হেয়ার সেলুনের মালিক",
+        "lines": [
+          { "who": "other", "en": "Your booking system sounds nice, but is it really worth eight hundred dollars?", "bn": "আপনার বুকিং সিস্টেমটা শুনতে ভালো, কিন্তু সত্যিই কি আটশো ডলার দেওয়ার মতো?" },
+          { "who": "you", "en": "Let's look at the numbers. Based on what you told me, you spend about three hours a day on booking calls.", "bn": "চলুন হিসাবটা দেখি। আপনার কথা অনুযায়ী, বুকিংয়ের ফোনে আপনার দিনে প্রায় তিন ঘণ্টা যায়।" },
+          { "who": "other", "en": "Yes, the phone rings all day.", "bn": "হ্যাঁ, সারাদিন ফোন বাজতেই থাকে।" },
+          { "who": "you", "en": "This will save you about ten hours a week. This means your customers can book online at any hour, even at midnight.", "bn": "এতে আপনার সপ্তাহে প্রায় দশ ঘণ্টা বাঁচবে। এর মানে, আপনার কাস্টমাররা যেকোনো সময়, এমনকি মাঝরাতেও অনলাইনে বুকিং দিতে পারবে।" },
+          { "who": "other", "en": "And the reminders? Are they really useful?", "bn": "আর রিমাইন্ডারগুলো? ওগুলো কি সত্যিই কাজের?" },
+          { "who": "you", "en": "Yes. They remind clients the day before. When fewer people miss appointments, you earn more every month.", "bn": "হ্যাঁ। আগের দিন কাস্টমারকে মনে করিয়ে দেয়। কম মানুষ অ্যাপয়েন্টমেন্ট মিস করলে প্রতি মাসে আপনার আয় বাড়ে।" },
+          { "who": "other", "en": "Hmm. If you had to name one reason, what would it be?", "bn": "হুম। একটাই কারণ বলতে হলে কোনটা বলবেন?" },
+          { "who": "you", "en": "The biggest benefit is time. You won't need to answer the same questions again and again.", "bn": "সবচেয়ে বড় লাভ হলো সময়। একই প্রশ্নের উত্তর আপনাকে আর বারবার দিতে হবে না।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তুমি একজন ক্লায়েন্টকে অনলাইন বুকিং সিস্টেম নিতে রাজি করাচ্ছ। প্রতিটা ফিচারের পরে বলো ওর কী লাভ, অন্তত একটা লাভ সংখ্যা দিয়ে বলো, আর দেখাও সংখ্যাটা কোথা থেকে এল।",
+        "frame": [
+          "Based on what you told me, …",
+          "This will save you …",
+          "This means your customers can …",
+          "The biggest benefit is …"
+        ],
+        "seconds": 180,
+        "sample": "Based on what you told me, you spend about three hours a day on booking calls and messages. With six working days, that's about eighteen hours a week. The online booking system can take a large part of that work away. This will save you about ten hours a week, so you can spend that time with your clients instead of on the phone. This means your customers can book online at any hour, even late at night when the salon is closed. The system also sends a reminder the day before each appointment. When fewer people miss appointments, you earn more every month. And you won't need to answer the same questions again and again. The biggest benefit is time. For eight hundred dollars, I think that's a very good deal."
+      },
+      "mission": "তোমার নিজের একটা সার্ভিস বেছে নাও। কাগজের বাঁ দিকে তিনটা ফিচার লেখো, ডান দিকে প্রতিটার লাভ। তারপর জোরে বলো, প্রতিটা লাভ \"This means…\" বা \"This will save you…\" দিয়ে শুরু করে।"
+    },
+    {
+      "id": "w09d6",
+      "title": "হঠাৎ প্রশ্নের উত্তর",
+      "titleEn": "Answering unexpected questions",
+      "goal": "হঠাৎ কঠিন প্রশ্ন এলে তুমি একটু সময় নিয়ে ছোট আর সৎ উত্তর দিতে আর বিস্তারিত কবে জানাবে তা বলতে পারবে।",
+      "idea": {
+        "title": "সময় নাও, ছোট উত্তর দাও, বাকিটা পরে",
+        "body": [
+          "হঠাৎ প্রশ্নে আমরা দুটো ভুল করি। হয় চুপ হয়ে যাই, নয়তো তাড়াহুড়ো করে এমন কিছু বলে ফেলি যা পরে ফিরিয়ে নিতে হয়। দুটোরই কারণ এক: মনে হয় এখনই একটা পুরো উত্তর দিতে হবে।",
+          "পুরো উত্তর এখনই লাগবে না। প্রথমে দুই সেকেন্ড সময় নাও, সপ্তাহ দুইয়ের লাইন দিয়ে: \"That's a good question. Let me think for a second.\" তারপর যা নিশ্চিত জানো, সেটুকু ছোট করে বলো, সম্ভব হলে Point আর Reason দিয়ে। শেষে বলো বাকিটা কবে জানাবে।",
+          "\"I'm not sure yet\" বলা দুর্বলতা না, যদি সাথে একটা নির্দিষ্ট সময় দাও। ক্লায়েন্ট পরে মনে রাখে তুমি কথা রেখেছ কি না, প্রথম উত্তরটা নিখুঁত ছিল কি না সেটা না।"
+        ]
+      },
+      "chunks": [
+        { "en": "That's a good question. Let me think for a second.", "bn": "ভালো প্রশ্ন। এক সেকেন্ড ভেবে নিই।", "note": "সপ্তাহ দুইয়ের পুরনো বন্ধু। এটা বলতে বলতেই মাথা কাজ শুরু করে দেয়।" },
+        { "en": "Here's what I know for sure right now.", "bn": "এই মুহূর্তে যেটুকু নিশ্চিত জানি, সেটা বলি।", "note": "যতটুকু নিশ্চিত, শুধু ততটুকুই বলো।" },
+        { "en": "Honestly, I haven't done that exact thing before.", "bn": "সত্যি বলতে, ঠিক এই কাজটা আমি আগে করিনি।", "note": "অভিজ্ঞতা না থাকলে লুকিয়ো না। তারপর কাছাকাছি কোন কাজ করেছ, সেটা বলো।" },
+        { "en": "The short answer is yes, but there's a limit.", "bn": "ছোট করে বললে, হ্যাঁ, তবে একটা সীমা আছে।", "note": "আগে ছোট উত্তর, তারপর ব্যাখ্যা। লম্বা ভূমিকা দিয়ো না।" },
+        { "en": "I don't want to guess, so let me check first.", "bn": "আন্দাজে বলতে চাই না, তাই আগে দেখে নিই।", "note": "আন্দাজে দাম বা তারিখ বলার চেয়ে এটা অনেক নিরাপদ।" },
+        { "en": "I'll check and send you the details by tomorrow.", "bn": "আমি দেখে কালকের মধ্যে আপনাকে বিস্তারিত পাঠিয়ে দেব।", "note": "নির্দিষ্ট সময় দাও, তারপর সেই কথা রাখো।" }
+      ],
+      "dialogue": {
+        "setting": "সাপ্তাহিক কলে একজন ক্লায়েন্ট হঠাৎ জিজ্ঞেস করলেন, AI দিয়ে পুরো প্রোডাক্ট ক্যাটালগ ফরাসি ভাষায় অনুবাদ করা যায় কি না।",
+        "otherName": "Maria",
+        "otherRole": "অনলাইন মশলার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Quick question. Can AI translate our whole product catalog into French?", "bn": "ছোট একটা প্রশ্ন। AI দিয়ে কি আমাদের পুরো প্রোডাক্ট ক্যাটালগ ফরাসি ভাষায় অনুবাদ করা যাবে?" },
+          { "who": "you", "en": "That's a good question. Let me think for a second.", "bn": "ভালো প্রশ্ন। এক সেকেন্ড ভেবে নিই।" },
+          { "who": "other", "en": "Sure, take your time.", "bn": "অবশ্যই, সময় নিন।" },
+          { "who": "you", "en": "The short answer is yes, but there's a limit. AI translates quickly, but it can get product details and tone wrong.", "bn": "ছোট করে বললে, হ্যাঁ, তবে একটা সীমা আছে। AI দ্রুত অনুবাদ করে, কিন্তু প্রোডাক্টের খুঁটিনাটি আর লেখার সুর ভুল করতে পারে।" },
+          { "who": "other", "en": "Have you done this for other clients?", "bn": "অন্য ক্লায়েন্টদের জন্য কি এটা করেছেন?" },
+          { "who": "you", "en": "Honestly, I haven't done that exact thing before. I've used AI for English product descriptions, and they always needed a human check.", "bn": "সত্যি বলতে, ঠিক এই কাজটা আমি আগে করিনি। ইংরেজি প্রোডাক্ট বর্ণনার জন্য AI ব্যবহার করেছি, আর প্রতিবারই একজন মানুষকে দেখে নিতে হয়েছে।" },
+          { "who": "other", "en": "Okay. So how much would it cost?", "bn": "আচ্ছা। তাহলে খরচ কত পড়বে?" },
+          { "who": "you", "en": "I don't want to guess, so let me check first. I'll send you the details by tomorrow.", "bn": "আন্দাজে বলতে চাই না, তাই আগে দেখে নিই। কালকের মধ্যে আপনাকে বিস্তারিত পাঠিয়ে দেব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ধরে নাও ক্লায়েন্ট হঠাৎ জিজ্ঞেস করল: \"Can you also build us a mobile app?\" আর তুমি আগে কখনো মোবাইল অ্যাপ বানাওনি। সময় নাও, ছোট আর সৎ উত্তর দাও, যা নিশ্চিত জানো সেটা বলো, তারপর বলো বিস্তারিত কবে জানাবে।",
+        "frame": [
+          "That's a good question. Let me …",
+          "The short answer is …",
+          "Here's what I know for sure …",
+          "I don't want to guess, so …",
+          "I'll check and send you …"
+        ],
+        "seconds": 180,
+        "sample": "That's a good question. Let me think for a second. The short answer is yes, but there's a limit. Honestly, I haven't built a mobile app on my own before. Here's what I know for sure right now. Your website is already mobile-friendly, so most of your customers can already order from their phones. An app makes sense if people order from you every week. If they only order a few times a year, the website may be enough. For a real app, I'd work with a mobile developer I trust, and I'd manage the project for you. I don't want to guess the cost, so let me check first. I'll check and send you the details by tomorrow. Then we can decide together."
+      },
+      "mission": "এমন একটা প্রশ্ন বেছে নাও যেটা ক্লায়েন্ট করলে তুমি ভয় পাবে। ফোনে রেকর্ড চালিয়ে তিন ধাপে উত্তর দাও: সময় নাও, ছোট সৎ উত্তর, বিস্তারিত কবে জানাবে। তারপর শুনে দেখো কোথায় আটকালে।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w09cp",
+    "title": "সপ্তাহ ৯ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি গুছিয়ে মত দেওয়া শিখলে: Point, Reason, Example, Point ছক, মতের জোর ঠিক করা, \"যদি\" দিয়ে বিকল্প দেখানো, আপত্তি সামলানো, লাভের ভাষায় রাজি করানো আর হঠাৎ প্রশ্ন সামলানো। এখন তোমার উত্তরের একটা শুরু, মাঝখান আর শেষ আছে।",
+    "selfCheck": [
+      "আমি এখন যেকোনো প্রশ্নের উত্তর মত, কারণ, উদাহরণ আর আবার মত দিয়ে সাজাতে পারি।",
+      "আমি এখন কতটা নিশ্চিত সেই অনুযায়ী জোর দিয়ে বা সাবধানে মত দিতে পারি।",
+      "আমি এখন \"যদি\" দিয়ে বিকল্পের ফলাফল দেখাতে আর নতুন আইডিয়া প্রস্তাব করতে পারি।",
+      "আমি এখন আপত্তি শুনে আগে দুশ্চিন্তাটা মেনে নিয়ে তারপর শান্তভাবে উত্তর দিতে পারি।",
+      "আমি এখন ফিচারের বদলে লাভের কথা বলতে আর হঠাৎ প্রশ্নে সময় নিয়ে সৎ উত্তর দিতে পারি।"
+    ],
+    "talk": {
+      "prompt": "পাঁচ মিনিট ধরে একজন ক্লায়েন্টকে বোঝাও তার ব্যবসায় একটা AI চ্যাটবট নেওয়া উচিত, নাকি উচিত না। Point, Reason, Example, Point ছক ব্যবহার করো, অন্তত একটা লাভ সংখ্যা দিয়ে বলো, একটা আপত্তি নিজেই তুলে তার উত্তর দাও, আর শেষে মতটা আবার বলো।",
+      "frame": [
+        "I think …",
+        "The main reason is …",
+        "For example, …",
+        "This will save you …",
+        "You might be worried about …",
+        "So that's why …"
+      ],
+      "seconds": 300
+    },
+    "roleplay": {
+      "title": "সন্দেহপ্রবণ ক্লায়েন্টকে রাজি করানো",
+      "scenario": "একজন ছোট হোটেলের মালিক ভাবছেন অতিথিদের প্রশ্নের উত্তর দিতে একটা AI চ্যাটবট নেবেন কি না। তিনি আগ্রহী, কিন্তু সন্দেহপ্রবণ। আপত্তি তুলবেন, হঠাৎ প্রশ্নও করবেন। তুমি গুছিয়ে মত দেবে, লাভের কথা বলবে আর সৎ থাকবে।",
+      "prompt": "You are James, the owner of a small hotel with twenty rooms in Lisbon. Your staff spend hours every day answering the same guest questions by email and chat. The learner is a developer from Bangladesh who builds AI chatbots, and he is on a video call to convince you to try one. You are interested but doubtful. Ask for his opinion and his reasons. Raise at least two objections, such as the chatbot giving guests wrong information, or the price being too high. Once, ask a surprise question he may not expect, like whether the chatbot can handle complaints in Portuguese. If he talks only about features, ask what that means for your hotel. Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for his answer. Do not correct his mistakes during the conversation. After about eight exchanges, or when he says \"feedback please\", stop the role play and give feedback in simple English: two things he did well, and three sentences he said, each with a more natural way to say it."
+    }
+  }
+}

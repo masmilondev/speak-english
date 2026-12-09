@@ -1,0 +1,164 @@
+{
+  "groups": [
+    {
+      "id": "buy-time",
+      "title": "ভাবার সময় নেওয়া",
+      "when": "প্রশ্ন শুনে মাথা ফাঁকা লাগলে চুপ করে না থেকে এর একটা বলো, এই ফাঁকে উত্তরটা গুছিয়ে নাও।",
+      "phrases": [
+        { "en": "Let me think.", "bn": "একটু ভেবে নিই।" },
+        { "en": "That's a good question.", "bn": "ভালো প্রশ্ন।" },
+        { "en": "Let me put it this way.", "bn": "বিষয়টা এভাবে বলি।" },
+        { "en": "Let me think about that for a second.", "bn": "এটা নিয়ে এক সেকেন্ড ভেবে নিই।" },
+        { "en": "That's a fair question. Give me a moment.", "bn": "যৌক্তিক প্রশ্ন। একটু সময় নিই।" },
+        { "en": "That's interesting. I hadn't thought about it that way.", "bn": "ভাবার মতো কথা। এভাবে আগে ভেবে দেখিনি।" }
+      ]
+    },
+    {
+      "id": "repeat",
+      "title": "আবার বলতে বলা",
+      "when": "কথাটা ধরতে না পারলে আন্দাজে উত্তর দিও না, আরেকবার শুনে নাও, এতে লজ্জার কিছু নেই।",
+      "phrases": [
+        { "en": "Sorry, what was that?", "bn": "দুঃখিত, কী বললেন?" },
+        { "en": "Sorry, I didn't catch that.", "bn": "দুঃখিত, কথাটা ধরতে পারিনি।" },
+        { "en": "Sorry, could you repeat that?", "bn": "দুঃখিত, আরেকবার বলা যাবে?" },
+        { "en": "Sorry, I missed the last part.", "bn": "দুঃখিত, শেষের অংশটা শুনতে পাইনি।" },
+        { "en": "Could you repeat the last part, please?", "bn": "শেষের অংশটা আরেকবার বলা যাবে?" },
+        { "en": "Sorry, I didn't quite get that. Could you say it again?", "bn": "দুঃখিত, পুরোপুরি বুঝিনি। আরেকবার বলবেন?" }
+      ]
+    },
+    {
+      "id": "slow-down",
+      "title": "ধীরে বা সহজ করে বলতে বলা",
+      "when": "কেউ খুব দ্রুত বা কঠিন শব্দে কথা বললে ভদ্রভাবে একটু ধীরে বা অন্যভাবে বলতে বলো।",
+      "phrases": [
+        { "en": "A little slower, please.", "bn": "একটু ধীরে, প্লিজ।" },
+        { "en": "What does that word mean here?", "bn": "এখানে এই শব্দটার মানে কী?" },
+        { "en": "Could you explain that in simpler words?", "bn": "একটু সহজ ভাষায় বুঝিয়ে বলা যাবে?" },
+        { "en": "Could you say that in a different way?", "bn": "কথাটা অন্যভাবে বলা যাবে?" },
+        { "en": "Could you type that in the chat, please?", "bn": "কথাটা চ্যাটে লিখে দেওয়া যাবে?" },
+        { "en": "English is my second language, so could you speak a bit slower?", "bn": "English আমার দ্বিতীয় ভাষা, তাই একটু ধীরে বলা যাবে?" }
+      ]
+    },
+    {
+      "id": "check-understanding",
+      "title": "ঠিক বুঝেছ কি না মিলিয়ে নেওয়া",
+      "when": "ভুল বুঝে কাজ শুরু করার চেয়ে শোনা কথাটা নিজের মুখে আবার বলে মিলিয়ে নেওয়া অনেক ভালো।",
+      "phrases": [
+        { "en": "Did I get that right?", "bn": "ঠিক বুঝেছি তো?" },
+        { "en": "Let me make sure I understood.", "bn": "ঠিক বুঝেছি কি না একটু মিলিয়ে নিই।" },
+        { "en": "So the main problem is speed, right?", "bn": "তাহলে মূল সমস্যা হলো স্পিড, তাই তো?" },
+        { "en": "Just to confirm, you need this by Friday?", "bn": "নিশ্চিত হয়ে নিই, এটা শুক্রবারের মধ্যে লাগবে?" },
+        { "en": "Sorry, do you mean the website or the mobile app?", "bn": "দুঃখিত, ওয়েবসাইটের কথা বলছেন, নাকি মোবাইল অ্যাপের?" },
+        { "en": "Let me summarize what I heard, and please tell me if I missed anything.", "bn": "যা শুনলাম গুছিয়ে বলি, কিছু বাদ পড়লে জানাবেন।" }
+      ]
+    },
+    {
+      "id": "missing-word",
+      "title": "শব্দ মনে না পড়লে",
+      "when": "ঠিক শব্দটা না এলে থেমে যেও না, জিনিসটা কী বা কী কাজ করে সেটা বর্ণনা করো, অন্যজন শব্দটা ধরিয়ে দেবে।",
+      "phrases": [
+        { "en": "What's the word for it?", "bn": "এটাকে কী যেন বলে?" },
+        { "en": "Let me explain it another way.", "bn": "অন্যভাবে বুঝিয়ে বলি।" },
+        { "en": "I can't think of the word right now.", "bn": "শব্দটা এই মুহূর্তে মনে আসছে না।" },
+        { "en": "It's the thing you use to log in.", "bn": "যেটা দিয়ে লগইন করা হয়, সেই জিনিসটা।" },
+        { "en": "It's like a password, but it changes every time.", "bn": "পাসওয়ার্ডের মতো, কিন্তু প্রতিবার বদলে যায়।" },
+        { "en": "I don't know the exact word, but it works like a filter.", "bn": "ঠিক শব্দটা জানি না, তবে এটা অনেকটা ফিল্টারের মতো কাজ করে।" }
+      ]
+    },
+    {
+      "id": "dont-know",
+      "title": "উত্তর জানা না থাকলে",
+      "when": "আন্দাজে ভুল কিছু বলার চেয়ে সোজাসুজি বলো যে দেখে জানাবে, ক্লায়েন্টের কাছে এটাই প্রফেশনাল উত্তর।",
+      "phrases": [
+        { "en": "I'm not sure about that.", "bn": "এ ব্যাপারে আমি নিশ্চিত না।" },
+        { "en": "Good question. I'll find out.", "bn": "ভালো প্রশ্ন। আমি জেনে নেব।" },
+        { "en": "I don't have that number with me right now.", "bn": "সংখ্যাটা এই মুহূর্তে আমার কাছে নেই।" },
+        { "en": "I don't want to guess. I'll confirm by email today.", "bn": "আন্দাজে বলতে চাই না। আজই ইমেইলে নিশ্চিত করে জানাব।" },
+        { "en": "I'm not sure. Let me check and get back to you.", "bn": "নিশ্চিত না। দেখে নিয়ে জানাচ্ছি।" },
+        { "en": "That's outside my area, but I can find someone who knows.", "bn": "এটা আমার কাজের বাইরে, তবে যে জানে তাকে খুঁজে দিতে পারি।" }
+      ]
+    },
+    {
+      "id": "fix-mistake",
+      "title": "নিজের ভুল ঠিক করা",
+      "when": "ভুল বলে ফেললে ছোট করে ঠিক করে নাও আর কথা চালিয়ে যাও, বারবার দুঃখিত বলার দরকার নেই।",
+      "phrases": [
+        { "en": "Sorry, I mean Tuesday.", "bn": "দুঃখিত, মানে মঙ্গলবার।" },
+        { "en": "Let me say that again.", "bn": "কথাটা আবার বলি।" },
+        { "en": "Actually, let me correct that.", "bn": "আসলে, ওটা একটু ঠিক করে নিই।" },
+        { "en": "What I'm trying to say is this.", "bn": "আমি আসলে এটা বলতে চাইছি।" },
+        { "en": "Sorry, I said fifteen, but I meant fifty.", "bn": "দুঃখিত, পনেরো বলেছি, কিন্তু বোঝাতে চেয়েছি পঞ্চাশ।" },
+        { "en": "Let me rephrase that. I don't think it came out right.", "bn": "অন্যভাবে বলি, মনে হয় কথাটা ঠিকমতো বলতে পারিনি।" }
+      ]
+    },
+    {
+      "id": "check-something",
+      "title": "কিছু দেখে নিতে সময় চাওয়া",
+      "when": "ফাইল, তথ্য বা স্ক্রিন খুঁজতে সময় লাগলে কী করছ সেটা মুখে বলে নাও, তাহলে চুপচাপ সময়টা অস্বস্তিকর লাগবে না।",
+      "phrases": [
+        { "en": "One moment, please.", "bn": "এক মুহূর্ত, প্লিজ।" },
+        { "en": "Let me check that.", "bn": "একটু দেখে নিই।" },
+        { "en": "Let me open the file.", "bn": "ফাইলটা খুলে নিই।" },
+        { "en": "Give me a minute to check.", "bn": "দেখে নিতে এক মিনিট সময় দিন।" },
+        { "en": "Thanks for waiting. I have it now.", "bn": "অপেক্ষার জন্য ধন্যবাদ। পেয়ে গেছি।" },
+        { "en": "Let me look at my notes for a second.", "bn": "এক সেকেন্ড আমার নোটটা দেখে নিই।" },
+        { "en": "I'm just checking the numbers. This will take a minute.", "bn": "সংখ্যাগুলো মিলিয়ে দেখছি। এক মিনিট লাগবে।" }
+      ]
+    },
+    {
+      "id": "disagree-politely",
+      "title": "ভদ্রভাবে দ্বিমত করা",
+      "when": "কোনো প্রস্তাব কাজ করবে না মনে হলে চুপ করে মেনে নিও না, আগে ওদের কথাটা স্বীকার করো, তারপর নিজের কারণ বলো।",
+      "phrases": [
+        { "en": "I see what you mean.", "bn": "কী বলতে চাইছেন, বুঝতে পারছি।" },
+        { "en": "I'm not sure that will work.", "bn": "এটা কাজ করবে কি না, আমি নিশ্চিত না।" },
+        { "en": "Can I suggest a different approach?", "bn": "অন্য একটা উপায়ের কথা বলতে পারি?" },
+        { "en": "I see your point, but there's a risk.", "bn": "আপনার কথা বুঝেছি, তবে এতে একটা ঝুঁকি আছে।" },
+        { "en": "I understand, but I see it a little differently.", "bn": "বুঝেছি, তবে আমি বিষয়টা একটু অন্যভাবে দেখি।" },
+        { "en": "I'd be careful with that, because it could slow down the website.", "bn": "এটায় একটু সাবধান থাকা ভালো, কারণ এতে ওয়েবসাইট ধীর হয়ে যেতে পারে।" }
+      ]
+    },
+    {
+      "id": "interrupt",
+      "title": "কথার মাঝে ঢোকা আর নিজের কথা শেষ করা",
+      "when": "জরুরি কিছু বলার থাকলে ভদ্রভাবে ঢুকে পড়ো, আর কেউ মাঝপথে থামালে শান্তভাবে নিজের কথাটা শেষ করো।",
+      "phrases": [
+        { "en": "Sorry, please go ahead.", "bn": "দুঃখিত, আপনি বলুন।" },
+        { "en": "Can I add something here?", "bn": "এখানে একটা কথা যোগ করতে পারি?" },
+        { "en": "One second, I'm almost done.", "bn": "এক সেকেন্ড, প্রায় শেষ করে এনেছি।" },
+        { "en": "Let me just finish this point.", "bn": "এই কথাটা শুধু শেষ করে নিই।" },
+        { "en": "Sorry to interrupt, but this is important.", "bn": "মাঝখানে বলার জন্য দুঃখিত, কিন্তু এটা জরুরি।" },
+        { "en": "Just one more thing before we move on.", "bn": "পরের বিষয়ে যাওয়ার আগে আর একটা কথা।" },
+        { "en": "Can I come back to what you said about the deadline?", "bn": "ডেডলাইন নিয়ে যেটা বললেন, সেখানে একটু ফিরে যেতে পারি?" }
+      ]
+    },
+    {
+      "id": "audio-trouble",
+      "title": "শব্দ বা কানেকশনের সমস্যা",
+      "when": "কথা কেটে কেটে এলে বা ঠিকমতো শোনা না গেলে আন্দাজে চালিয়ে যেও না, সাথে সাথে সমস্যাটা বলো।",
+      "phrases": [
+        { "en": "Can you hear me okay?", "bn": "আমার কথা ঠিকমতো শুনতে পাচ্ছেন?" },
+        { "en": "You're breaking up a little.", "bn": "আপনার কথা একটু কেটে কেটে আসছে।" },
+        { "en": "Sorry, my internet is slow today.", "bn": "দুঃখিত, আজ আমার ইন্টারনেট ধীর।" },
+        { "en": "Let me rejoin the call. One minute.", "bn": "কলে আবার ঢুকছি। এক মিনিট।" },
+        { "en": "I think we lost you for a moment.", "bn": "মনে হয় কিছুক্ষণের জন্য আপনার লাইন কেটে গিয়েছিল।" },
+        { "en": "Let me turn off my video to make the connection better.", "bn": "কানেকশন ভালো করতে আমার ভিডিওটা বন্ধ করে দিই।" },
+        { "en": "Your voice is a bit quiet. Could you speak a little louder?", "bn": "আপনার গলা একটু আস্তে আসছে। একটু জোরে বলা যাবে?" }
+      ]
+    },
+    {
+      "id": "close-call",
+      "title": "কল শেষ করা",
+      "when": "কথা শেষ হলে হঠাৎ কল কেটো না, পরের ধাপ আর ধন্যবাদ বলে গুছিয়ে শেষ করো।",
+      "phrases": [
+        { "en": "Thanks for your time.", "bn": "সময় দেওয়ার জন্য ধন্যবাদ।" },
+        { "en": "Talk to you soon.", "bn": "শিগগিরই আবার কথা হবে।" },
+        { "en": "I think that covers everything.", "bn": "মনে হয় সব বিষয়েই কথা হয়ে গেছে।" },
+        { "en": "Is there anything else before we finish?", "bn": "শেষ করার আগে আর কিছু আছে?" },
+        { "en": "I'll send you a summary by email.", "bn": "আমি ইমেইলে একটা সারাংশ পাঠিয়ে দেব।" },
+        { "en": "So the next step is for me to send the design.", "bn": "তাহলে পরের ধাপ হলো, আমি ডিজাইনটা পাঠাব।" },
+        { "en": "It was great talking to you. Have a good rest of your day.", "bn": "কথা বলে খুব ভালো লাগল। দিনের বাকিটা ভালো কাটুক।" }
+      ]
+    }
+  ]
+}

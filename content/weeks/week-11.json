@@ -1,0 +1,333 @@
+{
+  "week": 11,
+  "lessons": [
+    {
+      "id": "w11d1",
+      "title": "রাগী ক্লায়েন্ট",
+      "titleEn": "Dealing with an upset client",
+      "goal": "রাগী ক্লায়েন্টের সামনে ধীর গলায়, ছোট বাক্যে, তর্ক না করে পরিস্থিতি শান্ত করতে আর সময়সহ পরিষ্কার পরিকল্পনা দিতে পারবে।",
+      "idea": {
+        "title": "আগে মানুষটাকে শান্ত করো, তারপর সমস্যা",
+        "body": [
+          "ক্লায়েন্ট রেগে কথা বললে প্রথম ইচ্ছা হয় নিজেকে বাঁচানো: \"But I told you…\", \"It's not my fault…\"। এটাই আগুনে ঘি ঢালা। রাগী মানুষ প্রথমে সমাধান চায় না, চায় কেউ তার কথা শুনুক। যতক্ষণ সে মনে করবে তুমি শুনছ না, ততক্ষণ কোনো যুক্তিই কাজ করবে না।",
+          "তাই তিনটা ধাপ। এক, শেষ পর্যন্ত চুপ করে শোনো, মাঝে কথা কেটো না। দুই, তার অনুভূতিটা মেনে নাও: \"I hear you.\", \"You're right to be frustrated.\" তিন, ছোট আর পরিষ্কার পরিকল্পনা দাও, সময়সহ: \"Here's what I'll do.\" কার দোষ, সেই আলোচনা পরে, যখন দুজনই শান্ত।",
+          "নিজের গলা খেয়াল করো। ক্লায়েন্ট যত জোরে বলবে, তুমি তত আস্তে আর ধীরে বলবে, দেখবে সেও আস্তে আস্তে নেমে আসবে। ভয়ে মাথা ফাঁকা হয়ে গেলে শুধু এটুকু বলো: \"I hear you. Give me one minute to check.\" এই এক মিনিটে নিঃশ্বাস নাও, স্ক্রিনটা দেখো, তারপর পরিকল্পনা বলো।"
+        ]
+      },
+      "chunks": [
+        { "en": "I hear you.", "bn": "আপনার কথা বুঝতে পারছি।", "note": "ধীরে, নিচু গলায় বলো। এর মানে \"আমি শুনছি, আপনার কথার দাম আছে\"।" },
+        { "en": "You're right to be frustrated.", "bn": "আপনার বিরক্ত হওয়াটা একদম স্বাভাবিক।", "note": "এটা বললে দোষ স্বীকার করছ না, শুধু অনুভূতিটা মেনে নিচ্ছ। রাগ এতেই অনেকটা কমে।" },
+        { "en": "Here's what I'll do right now.", "bn": "আমি এখনই কী করব, সেটা বলি।" },
+        { "en": "Let me make sure I have the full picture.", "bn": "পুরো ব্যাপারটা ঠিকঠাক বুঝে নিই।" },
+        { "en": "I'll send you an update within one hour, even if it's not fixed yet.", "bn": "এক ঘণ্টার মধ্যে আপনাকে আপডেট দেব, তখনো ঠিক না হলেও।", "note": "সময় বলা জরুরি। ঠিক না হলেও আপডেট পেলে ক্লায়েন্ট অন্ধকারে থাকে না।" },
+        { "en": "Once it's fixed, I'll explain what happened and how we'll prevent it.", "bn": "ঠিক হয়ে গেলে বুঝিয়ে বলব কী হয়েছিল, আর আবার যেন না হয় সেজন্য কী করব।" }
+      ],
+      "dialogue": {
+        "setting": "সকাল থেকে ক্লায়েন্টের অনলাইন দোকানে পেমেন্ট হচ্ছে না, সে রেগে কল দিয়েছে।",
+        "otherName": "James",
+        "otherRole": "অনলাইন দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "This is the second time this month. Customers can't pay, and I'm losing money every minute.", "bn": "এই মাসে এটা দ্বিতীয়বার। ক্রেতারা পেমেন্ট করতে পারছে না, আর প্রতি মিনিটে আমার টাকা নষ্ট হচ্ছে।" },
+          { "who": "you", "en": "I hear you. You're right to be frustrated. Can you tell me when it started?", "bn": "আপনার কথা বুঝতে পারছি। আপনার বিরক্ত হওয়াটা একদম স্বাভাবিক। কখন থেকে শুরু হয়েছে, বলবেন?" },
+          { "who": "other", "en": "About an hour ago. I've already had three emails from angry customers.", "bn": "এক ঘণ্টা আগে থেকে। এর মধ্যেই রেগে থাকা ক্রেতাদের তিনটা ইমেইল পেয়েছি।" },
+          { "who": "you", "en": "Okay. Let me make sure I have the full picture. The checkout page opens, but the payment fails. Is that right?", "bn": "আচ্ছা। পুরো ব্যাপারটা ঠিকঠাক বুঝে নিই। চেকআউট পেজ খুলছে, কিন্তু পেমেন্ট হচ্ছে না। তাই তো?" },
+          { "who": "other", "en": "Yes, exactly. I need this fixed now.", "bn": "হ্যাঁ, ঠিক তাই। এটা এখনই ঠিক করা দরকার।" },
+          { "who": "you", "en": "Here's what I'll do right now. I'll check the payment settings and the server logs. I'll send you an update within thirty minutes, even if it's not fixed yet.", "bn": "আমি এখনই কী করব, সেটা বলি। পেমেন্ট সেটিংস আর সার্ভারের লগ চেক করব। তিরিশ মিনিটের মধ্যে আপনাকে আপডেট দেব, তখনো ঠিক না হলেও।" },
+          { "who": "other", "en": "And what about next time? I can't keep going through this.", "bn": "আর পরেরবার? বারবার এই ঝামেলা আমি নিতে পারব না।" },
+          { "who": "you", "en": "That's fair. Once it's fixed, I'll explain what happened and how we'll prevent it.", "bn": "ঠিক বলেছেন। ঠিক হয়ে গেলে বুঝিয়ে বলব কী হয়েছিল, আর আবার যেন না হয় সেজন্য কী করব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "কল্পনা করো, একজন ক্লায়েন্টের ওয়েবসাইট আজ সকাল থেকে বন্ধ, আর সে রেগে আছে। চার মিনিট তোমার দিকটা বলো: তাকে শান্ত করো, ব্যাপারটা মিলিয়ে নাও, পরিকল্পনা দাও, পরের আপডেটের সময় বলো। পুরোটা ধীরে।",
+        "frame": [
+          "I hear you, and …",
+          "Let me make sure I have the full picture. …",
+          "Here's what I'll do right now. First, …",
+          "I'll send you an update …",
+          "Once it's fixed, …"
+        ],
+        "seconds": 240,
+        "sample": "I hear you, and you're right to be frustrated. Your website is your shop, and today it's closed. I'm sorry this happened. Let me make sure I have the full picture. The site stopped working this morning, around eight. Customers see an error page, and nobody can place an order. Is that right? Okay. Here's what I'll do right now. First, I'll check the server and the latest changes. If a recent update caused this, I'll undo it. That usually takes about twenty minutes. I'll send you an update within one hour, even if it's not fixed yet. Once it's fixed, I'll explain what happened and how we'll prevent it. I'll also check the site every hour today, just to be safe."
+      },
+      "mission": "তোমার মনে থাকা সবচেয়ে কঠিন কোনো ক্লায়েন্টের কথা ভাবো। আয়নার সামনে ধীর, নিচু গলায় তিনবার বলো: \"I hear you. You're right to be frustrated. Here's what I'll do.\" প্রতিবার আগেরবারের চেয়ে একটু ধীরে।"
+    },
+    {
+      "id": "w11d2",
+      "title": "কেউ কারও কথা বুঝতে না পারলে",
+      "titleEn": "When you can't understand each other",
+      "goal": "অডিও খারাপ হলে, অচেনা উচ্চারণে বা ভুল বোঝাবুঝিতে লজ্জা না পেয়ে কলটা আবার ঠিক পথে আনতে পারবে।",
+      "idea": {
+        "title": "না বোঝাটা দোষ না, চুপ থাকাটা সমস্যা",
+        "body": [
+          "কলে কিছু না বুঝলে আমরা মাথা নেড়ে \"Yes, yes\" বলি, কারণ ভয় হয় আবার জিজ্ঞেস করলে ক্লায়েন্ট বুঝে যাবে আমার English দুর্বল। অথচ ভুল বুঝে কাজ করলে সেটাই আসল ক্ষতি। মনে রেখো, যাদের মাতৃভাষা English, তারাও কলে প্রায়ই বলে \"Sorry, I lost you for a second.\"",
+          "দোষটা কারও ঘাড়ে চাপিও না, যন্ত্রের ঘাড়ে চাপাও। \"I'm having trouble with the audio.\" সবচেয়ে নিরাপদ বাক্য, কারণ অডিও সত্যিই প্রায়ই খারাপ থাকে। নাম, সংখ্যা, তারিখ বা লিংক না বুঝলে বলো \"Could you type that in the chat?\" লেখা জিনিসে ভুল হয় না।",
+          "আর ক্লায়েন্ট যদি তোমার কথা না বোঝে, একই বাক্য আরও জোরে আবার বলো না। ছোট করে, অন্য শব্দে বলো: \"Let me say it in a different way.\" তারপর একটা উদাহরণ দাও, দরকার হলে স্ক্রিন শেয়ার করো। কথার মাঝে নিজেই শব্দ হারিয়ে ফেললেও এই বাক্যটা বলো, তারপর সহজ শব্দে আবার শুরু করো।"
+        ]
+      },
+      "chunks": [
+        { "en": "Sorry, I lost you for a second.", "bn": "দুঃখিত, এক মুহূর্তের জন্য আপনার কথা কেটে গেল।", "note": "লাইন কেটে গেলে বা মন অন্যদিকে চলে গেলে, দুই ক্ষেত্রেই চলে।" },
+        { "en": "I'm having trouble with the audio.", "bn": "অডিওতে একটু সমস্যা হচ্ছে।", "note": "দোষ কারও না, যন্ত্রের। তাই বলতে কোনো লজ্জা নেই।" },
+        { "en": "Could you type that in the chat?", "bn": "এটা কি একটু চ্যাটে লিখে দেবেন?", "note": "নাম, সংখ্যা, তারিখ আর লিংকের জন্য সবচেয়ে নিরাপদ।" },
+        { "en": "Let me say it in a different way.", "bn": "অন্যভাবে বলি।" },
+        { "en": "I'm not sure I followed that. Could you give me an example?", "bn": "পুরোটা ধরতে পারিনি মনে হয়। একটা উদাহরণ দেবেন?" },
+        { "en": "Let me share my screen, so you can see what I mean.", "bn": "স্ক্রিন শেয়ার করি, তাহলে কী বোঝাতে চাইছি দেখতে পাবেন।" }
+      ],
+      "dialogue": {
+        "setting": "একজন ক্লায়েন্টের সাথে কল, তার উচ্চারণ তোমার কাছে নতুন, আর আজ তার ইন্টারনেটও দুর্বল।",
+        "otherName": "David",
+        "otherRole": "মার্কেটিং এজেন্সির মালিক",
+        "lines": [
+          { "who": "other", "en": "We need the new pages for the spring campaign by the fourteenth, and the tracking has to be ready too.", "bn": "বসন্তের ক্যাম্পেইনের নতুন পেজগুলো চৌদ্দ তারিখের মধ্যে লাগবে, আর ট্র্যাকিংও তৈরি থাকতে হবে।" },
+          { "who": "you", "en": "Sorry, I lost you for a second. I'm having trouble with the audio. Could you type the date in the chat?", "bn": "দুঃখিত, এক মুহূর্তের জন্য আপনার কথা কেটে গেল। অডিওতে একটু সমস্যা হচ্ছে। তারিখটা কি চ্যাটে লিখে দেবেন?" },
+          { "who": "other", "en": "Sure. I've typed it. March fourteenth.", "bn": "অবশ্যই। লিখে দিয়েছি। চৌদ্দই মার্চ।" },
+          { "who": "you", "en": "Thanks. You also said something about tracking. I'm not sure I followed that. Could you give me an example?", "bn": "ধন্যবাদ। আপনি ট্র্যাকিং নিয়েও কিছু বললেন। পুরোটা ধরতে পারিনি মনে হয়। একটা উদাহরণ দেবেন?" },
+          { "who": "other", "en": "I mean, we want to know which ad brings each sign-up.", "bn": "মানে, প্রতিটা সাইন-আপ কোন বিজ্ঞাপন থেকে আসছে, সেটা জানতে চাই।" },
+          { "who": "you", "en": "Got it. I'll add tracking tags to each page and connect them to your analytics account.", "bn": "বুঝেছি। প্রতিটা পেজে ট্র্যাকিং ট্যাগ বসাব, আর সেগুলো আপনার অ্যানালিটিক্স অ্যাকাউন্টের সাথে যুক্ত করব।" },
+          { "who": "other", "en": "Sorry, I'm not very technical. What does that mean for me?", "bn": "দুঃখিত, আমি টেকনিক্যাল ব্যাপার অত বুঝি না। আমার জন্য এর মানে কী?" },
+          { "who": "you", "en": "No problem, let me say it in a different way. For every sign-up, you'll see which ad it came from.", "bn": "কোনো সমস্যা নেই, অন্যভাবে বলি। প্রতিটা সাইন-আপ কোন বিজ্ঞাপন থেকে এলো, সেটা আপনি দেখতে পাবেন।" }
+        ]
+      },
+      "speak": {
+        "prompt": "চার মিনিট বলো: তোমার কাজের এমন একটা জিনিস, যা ক্লায়েন্টরা প্রায়ই ভুল বোঝে, যেমন SEO কেন সময় নেয়। প্রথমে একভাবে বোঝাও, তারপর \"Let me say it in a different way\" বলে অন্যভাবে, শেষে একটা উদাহরণ।",
+        "frame": [
+          "Many clients ask me …",
+          "The simple answer is …",
+          "Let me say it in a different way. …",
+          "For example, …",
+          "So what this means for you is …"
+        ],
+        "seconds": 240,
+        "sample": "Many clients ask me why SEO takes so long. The simple answer is that Google needs time to trust a new page. It has to find the page, read it, and compare it with thousands of other pages. Let me say it in a different way. Think of a new shop in your area. On the first day, nobody knows it. After a few months, people start to talk about it, and more customers come in. Google works in a similar way. For example, one of my clients started a blog in January. By March, the traffic was still small. By July, it was five times bigger. So what this means for you is that the first three months are for building, and the results come after that."
+      },
+      "mission": "তোমার কাজের একটা টেকনিক্যাল শব্দ বেছে নাও, যেমন \"API\" বা \"hosting\"। জোরে দুইভাবে বোঝাও: একবার সাধারণভাবে, তারপর \"Let me say it in a different way\" বলে একটা সহজ উদাহরণ দিয়ে।"
+    },
+    {
+      "id": "w11d3",
+      "title": "চাপের মুখে শান্ত থাকা",
+      "titleEn": "Staying calm under pressure",
+      "goal": "কঠিন বা চাপের প্রশ্নে শান্ত থেকে সৎ আর ছোট উত্তর দিতে, আর যা জানো না সেটা পরে পাঠানোর কথা দিতে পারবে।",
+      "idea": {
+        "title": "চাপের প্রশ্নে ধীর হও, দ্রুত না",
+        "body": [
+          "কেউ কঠিন প্রশ্ন করলে, বিশেষ করে সবাই যখন তোমার দিকে তাকিয়ে, শরীর দ্রুত হয়ে যায়: দ্রুত কথা, লম্বা ব্যাখ্যা, অনেক অজুহাত। এতে ভুল বাড়ে, আর মনে হয় তুমি কিছু লুকাচ্ছ। চাপের মুহূর্তে উল্টোটা করো: ধীরে বলো, কম বলো।",
+          "উত্তর তিন ধাপে। প্রশ্নটা মেনে নাও: \"That's a fair question.\" যা নিশ্চিত জানো, সেটা এক-দুই বাক্যে সৎভাবে বলো। যা জানো না, আন্দাজে বলো না: \"I don't have that number with me. I'll send it today.\" ভুল সংখ্যা এখন বলার চেয়ে সঠিক সংখ্যা এক ঘণ্টা পরে পাঠানো অনেক ভালো।",
+          "মাথা পুরো ফাঁকা হয়ে গেলে একটা লম্বা নিঃশ্বাস নাও, আর প্রশ্নটা নিজের ভাষায় ফিরিয়ে বলো: \"So you're asking why…\"। এতে দুই-তিন সেকেন্ড সময় পাও, প্রশ্নটাও পরিষ্কার হয়। খারাপ খবর থাকলে \"Let me be honest with you\" দিয়ে শুরু করো। মানুষ সৎ কথাকে সম্মান করে, অজুহাতকে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "That's a fair question.", "bn": "প্রশ্নটা যুক্তিসঙ্গত।", "note": "কঠিন প্রশ্নের প্রথম উত্তর। এটা বলতে বলতেই তুমি দুই সেকেন্ড ভাবার সময় পাও।" },
+        { "en": "Let me be honest with you.", "bn": "আপনাকে সৎভাবে বলি।" },
+        { "en": "Here's what I know for sure.", "bn": "আমি নিশ্চিতভাবে যা জানি, সেটা বলি।" },
+        { "en": "I don't have that number with me. I'll send it today.", "bn": "ওই সংখ্যাটা এখন আমার কাছে নেই। আজই পাঠিয়ে দেব।", "note": "আন্দাজে সংখ্যা বলার চেয়ে এটা অনেক বেশি পেশাদার। তবে কথা দিলে আজই পাঠাতে হবে।" },
+        { "en": "We made a mistake there, and we've already fixed it.", "bn": "ওখানে আমাদের ভুল হয়েছিল, আর সেটা ঠিক করে ফেলেছি।" },
+        { "en": "I'd rather give you the right answer tomorrow than a wrong one today.", "bn": "আজ ভুল উত্তর দেওয়ার চেয়ে কাল সঠিক উত্তর দেওয়াই ভালো।", "note": "\"I'd rather… than…\" মানে \"এটার চেয়ে ওটাই ভালো\"। চাপ দিয়ে উত্তর চাইলে কাজে লাগে।" }
+      ],
+      "dialogue": {
+        "setting": "মাসিক রিপোর্ট মিটিংয়ে ক্লায়েন্ট কোম্পানির ডিরেক্টর হঠাৎ কঠিন প্রশ্ন করছেন, সবাই তোমার দিকে তাকিয়ে।",
+        "otherName": "Priya",
+        "otherRole": "ক্লায়েন্ট কোম্পানির ডিরেক্টর",
+        "lines": [
+          { "who": "other", "en": "We've paid for SEO for five months. Why did traffic drop last month?", "bn": "পাঁচ মাস ধরে SEO এর জন্য টাকা দিচ্ছি। গত মাসে ট্রাফিক কমল কেন?" },
+          { "who": "you", "en": "That's a fair question. Let me be honest with you. Traffic dropped by about twelve percent in October.", "bn": "প্রশ্নটা যুক্তিসঙ্গত। আপনাকে সৎভাবে বলি। অক্টোবরে ট্রাফিক প্রায় বারো শতাংশ কমেছে।" },
+          { "who": "other", "en": "Twelve percent is a lot. What happened?", "bn": "বারো শতাংশ তো অনেক। কী হয়েছিল?" },
+          { "who": "you", "en": "Here's what I know for sure. Google changed how it ranks pages, and many sites in your industry dropped too.", "bn": "আমি নিশ্চিতভাবে যা জানি, সেটা বলি। গুগল পেজ র‍্যাংক করার নিয়ম বদলেছে, আর আপনাদের লাইনের অনেক সাইটের ট্রাফিকও কমেছে।" },
+          { "who": "other", "en": "How many of our competitors dropped?", "bn": "আমাদের কয়টা প্রতিযোগীর কমেছে?" },
+          { "who": "you", "en": "I don't have that number with me. I'll send it today, before six.", "bn": "ওই সংখ্যাটা এখন আমার কাছে নেই। আজই পাঠিয়ে দেব, ছয়টার আগে।" },
+          { "who": "other", "en": "Fine. And was any of this your fault?", "bn": "ঠিক আছে। আর এর মধ্যে আপনার কোনো দোষ ছিল?" },
+          { "who": "you", "en": "One part was. Two pages had the wrong titles after the redesign. We made a mistake there, and we've already fixed it.", "bn": "একটা অংশে ছিল। নতুন ডিজাইনের পর দুটো পেজের টাইটেল ভুল ছিল। ওখানে আমাদের ভুল হয়েছিল, আর সেটা ঠিক করে ফেলেছি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "চার মিনিট বলো: কল্পনা করো ক্লায়েন্ট জিজ্ঞেস করেছে \"Why is the project two weeks late?\" শান্তভাবে সৎ উত্তর দাও: কী নিশ্চিত জানো, কোথায় তোমার ভুল ছিল, কী এখনো জানো না, আর এখন কী করছ।",
+        "frame": [
+          "That's a fair question. Let me be honest with you. …",
+          "Here's what I know for sure. …",
+          "The part I don't know yet is …",
+          "What I'm doing now is …",
+          "You'll hear from me …"
+        ],
+        "seconds": 240,
+        "sample": "That's a fair question. Let me be honest with you. The project is two weeks late, and part of that is my fault. Here's what I know for sure. The payment system took longer than I planned, because the bank changed its system in the middle of our work. I should have told you about that risk earlier. We made a mistake there, and I've changed how I report problems. The part I don't know yet is how long the bank's approval will take. They said five working days, but I can't promise that for them. What I'm doing now is finishing everything else, so we can launch on the same day the approval comes. You'll hear from me every Monday and Thursday until we launch."
+      },
+      "mission": "যে প্রশ্নটা শুনলে তোমার সবচেয়ে ভয় লাগে, সেটা লেখো, যেমন \"Why is this so expensive?\"। তারপর আয়নার সামনে ধীরে উত্তর দাও, শুরু করো \"That's a fair question.\" দিয়ে। দুইবার বলো, দ্বিতীয়বার আরও ধীরে।"
+    },
+    {
+      "id": "w11d4",
+      "title": "নতুন ক্লায়েন্টের সাথে প্রথম কল",
+      "titleEn": "First call with a new client",
+      "goal": "প্রথম কলে ক্লায়েন্টের ব্যবসা নিয়ে প্রশ্ন করে, মন দিয়ে শুনেছ সেটা দেখিয়ে, আর পরিষ্কার পরের ধাপ ঠিক করে দ্রুত বিশ্বাস তৈরি করতে পারবে।",
+      "idea": {
+        "title": "প্রথম কলে বিক্রি না, শোনা",
+        "body": [
+          "প্রথম কলে অনেকে ভাবে নিজের সব দক্ষতা দেখাতে হবে, তাই দশ মিনিট ধরে নিজের কথাই বলে। ক্লায়েন্টের মনে তখন একটাই প্রশ্ন: এ কি আমার সমস্যাটা আদৌ বুঝেছে? যে বেশি প্রশ্ন করে আর মন দিয়ে শোনে, ক্লায়েন্ট তাকেই বেশি বিশ্বাস করে।",
+          "কলটা চার ভাগে চালাও। ছোট পরিচয়, তিরিশ সেকেন্ডে। তারপর তার ব্যবসা নিয়ে প্রশ্ন: কী বিক্রি করে, কারা কেনে, এখন সবচেয়ে বড় সমস্যা কী। তারপর যা শুনলে সেটা ছোট করে ফিরিয়ে বলো: \"So if I understand correctly…\"। শেষে একটা পরিষ্কার পরের ধাপ, তারিখসহ।",
+          "এই কলে তোমার কাজের অর্ধেকই শোনা, তাই চাপ আসলে কম। কোথাও আটকে গেলে আরেকটা প্রশ্ন করো: \"Can you tell me a bit more about that?\" প্রশ্ন করলে তুমি ভাবার সময় পাও, আর ক্লায়েন্ট বোঝে তুমি আগ্রহী। দুটোই সত্যি।"
+        ]
+      },
+      "chunks": [
+        { "en": "Thanks for taking the time today.", "bn": "আজ সময় দেওয়ার জন্য ধন্যবাদ।" },
+        { "en": "Who are your main customers?", "bn": "আপনার মূল ক্রেতা কারা?" },
+        { "en": "What's the biggest problem you're facing right now?", "bn": "এই মুহূর্তে আপনার সবচেয়ে বড় সমস্যা কী?", "note": "প্রথম কলের সবচেয়ে কাজের প্রশ্ন। উত্তরটা মন দিয়ে শোনো, পরে এটাই ফিরিয়ে বলবে।" },
+        { "en": "Before I talk about my work, I'd love to hear about your business.", "bn": "আমার কাজের কথা বলার আগে, আপনার ব্যবসার কথা শুনতে চাই।", "note": "কলের শুরুতেই এটা বললে ক্লায়েন্ট বোঝে, তুমি শুধু বিক্রি করতে আসোনি।" },
+        { "en": "So if I understand correctly, you want more people to book online.", "bn": "তাহলে আমি ঠিক বুঝে থাকলে, আপনি চান আরও বেশি মানুষ অনলাইনে বুক করুক।" },
+        { "en": "As a next step, I'll send you a short plan by Thursday. Does that work?", "bn": "পরের ধাপ হিসেবে, বৃহস্পতিবারের মধ্যে আপনাকে একটা ছোট পরিকল্পনা পাঠাব। চলবে?" }
+      ],
+      "dialogue": {
+        "setting": "LinkedIn থেকে আসা নতুন ক্লায়েন্টের সাথে প্রথম ভিডিও কল, সে কানাডায় একটা ইয়োগা স্টুডিও চালায়।",
+        "otherName": "Sarah",
+        "otherRole": "ইয়োগা স্টুডিওর মালিক",
+        "lines": [
+          { "who": "you", "en": "Hi Sarah, this is {name}. Thanks for taking the time today.", "bn": "হাই সারা, আমি ... বলছি। আজ সময় দেওয়ার জন্য ধন্যবাদ।" },
+          { "who": "other", "en": "Hi! Nice to meet you. I'm a bit new to all this website stuff.", "bn": "হাই, পরিচিত হয়ে ভালো লাগল। ওয়েবসাইটের এসব ব্যাপারে আমি একটু নতুন।" },
+          { "who": "you", "en": "No problem at all. Before I talk about my work, I'd love to hear about your business.", "bn": "কোনো সমস্যা নেই। আমার কাজের কথা বলার আগে, আপনার ব্যবসার কথা শুনতে চাই।" },
+          { "who": "other", "en": "Sure. I run a small yoga studio in Toronto. People book classes by phone, and it's a mess.", "bn": "অবশ্যই। টরন্টোতে আমার একটা ছোট ইয়োগা স্টুডিও আছে। মানুষ ফোনে ক্লাস বুক করে, আর সব এলোমেলো হয়ে যায়।" },
+          { "who": "you", "en": "I see. What's the biggest problem you're facing right now?", "bn": "বুঝলাম। এই মুহূর্তে আপনার সবচেয়ে বড় সমস্যা কী?" },
+          { "who": "other", "en": "We miss calls, so we lose bookings. And my staff spends hours on the phone.", "bn": "কল ধরতে না পারলে বুকিং হারাই। আর আমার স্টাফদের ঘণ্টার পর ঘণ্টা ফোনেই কেটে যায়।" },
+          { "who": "you", "en": "So if I understand correctly, you want more people to book online. As a next step, I'll send you a short plan by Thursday. Does that work?", "bn": "তাহলে আমি ঠিক বুঝে থাকলে, আপনি চান আরও বেশি মানুষ অনলাইনে বুক করুক। পরের ধাপ হিসেবে, বৃহস্পতিবারের মধ্যে আপনাকে একটা ছোট পরিকল্পনা পাঠাব। চলবে?" },
+          { "who": "other", "en": "Yes, that sounds great. Thank you.", "bn": "হ্যাঁ, দারুণ হয়। ধন্যবাদ।" }
+        ]
+      },
+      "speak": {
+        "prompt": "চার মিনিট ধরে একটা প্রথম কলের তোমার অংশটা বলো: পরিচয়, ক্লায়েন্টকে তিন-চারটা প্রশ্ন, তার কথা ছোট করে ফিরিয়ে বলা, আর পরের ধাপ। তার উত্তরগুলো মনে মনে কল্পনা করে নাও।",
+        "frame": [
+          "Thanks for taking the time today. …",
+          "Before I talk about my work, …",
+          "Who are your main customers? …",
+          "So if I understand correctly, …",
+          "As a next step, …"
+        ],
+        "seconds": 240,
+        "sample": "Hi Sarah, this is {name}. Thanks for taking the time today. Before I talk about my work, I'd love to hear about your business. How did the studio start? That's a lovely story. Who are your main customers? Okay, mostly people who work in offices nearby. And how do they book a class today? I see, by phone and by message. What's the biggest problem you're facing right now? Right, you miss calls, and you lose bookings. So if I understand correctly, you want people to book online, at any time, without calling. And you want your staff to spend less time on the phone. That's very clear. As a next step, I'll send you a short plan by Thursday, with two options and prices. Does that work for you?"
+      },
+      "mission": "তোমার কোনো পুরনো বা বর্তমান ক্লায়েন্টের জন্য তিনটা প্রশ্ন লেখো, যা তুমি কখনো জিজ্ঞেস করোনি, যেমন \"Who are your main customers?\"। তারপর জোরে পড়ো, যেন সে সামনে বসে আছে।"
+    },
+    {
+      "id": "w11d5",
+      "title": "ইন্টারভিউ আর নিজেকে তুলে ধরা",
+      "titleEn": "Interviews and presenting yourself",
+      "goal": "ইন্টারভিউ বা পিচে নিজের শক্তি প্রমাণসহ বলতে, একটা দুর্বলতা সৎভাবে বলতে আর \"Why should we work with you?\" এর উত্তর দিতে পারবে।",
+      "idea": {
+        "title": "শুধু দাবি না, সাথে প্রমাণ",
+        "body": [
+          "নিজের প্রশংসা করতে আমাদের অস্বস্তি লাগে, তাই হয় খুব কম বলি, নয়তো ফাঁকা কথা বলি: \"I'm hardworking.\" এটা সবাই বলে, তাই কেউ মনে রাখে না। পার্থক্য তৈরি করে প্রমাণ: একটা সংখ্যা, একজন ক্লায়েন্ট, একটা ছোট ঘটনা।",
+          "প্রতিটা শক্তির সাথে একটা প্রমাণ জুড়ে দাও: \"I finish what I start. For example…\"। দুর্বলতার প্রশ্নে লুকিও না, আবার নিজেকে ছোটও করো না। একটা সত্যি দুর্বলতা বলো, তারপর বলো সেটা নিয়ে কী করছ। এই কোর্সটাই তোমার উত্তর: \"English is my second language, so I practice speaking every day.\"",
+          "\"Why should we work with you?\" প্রশ্নে তিনটা কথা বলো, তারপর থামো: তুমি কী পারো, তার প্রমাণ, আর তাদের কী লাভ। মাঝখানে আটকে গেলে গত সপ্তাহের প্রজেক্টের গল্পে চলে যাও: \"Let me tell you about a recent project.\" ওটা তুমি আগেই অনুশীলন করেছ।"
+        ]
+      },
+      "chunks": [
+        { "en": "My main strength is that I finish what I start.", "bn": "আমার মূল শক্তি হলো, যা শুরু করি তা শেষ করি।" },
+        { "en": "For example, I've worked with one client for four years.", "bn": "যেমন, একজন ক্লায়েন্টের সাথে আমি চার বছর ধরে কাজ করছি।", "note": "শক্তির কথার ঠিক পরেই প্রমাণ। সংখ্যাটা তোমার নিজের সত্যি সংখ্যা দিয়ে বদলে নাও।" },
+        { "en": "I'm working on it, and it's getting better every month.", "bn": "এটা নিয়ে কাজ করছি, আর প্রতি মাসে উন্নতি হচ্ছে।" },
+        { "en": "English is my second language, so I practice speaking every day.", "bn": "English আমার দ্বিতীয় ভাষা, তাই প্রতিদিন বলার অনুশীলন করি।", "note": "দুর্বলতার সৎ উত্তর, সাথে তুমি কী করছ। লজ্জার কিছু নেই, এটা বরং শক্তির লক্ষণ।" },
+        { "en": "I don't just write code, I care about your results.", "bn": "আমি শুধু কোড লিখি না, আপনার ফলাফল নিয়েও ভাবি।" },
+        { "en": "With me, you get someone who understands code, SEO, and AI.", "bn": "আমার সাথে কাজ করলে এমন একজনকে পাবেন, যে কোড, SEO আর AI তিনটাই বোঝে।" }
+      ],
+      "dialogue": {
+        "setting": "যুক্তরাজ্যের একটা ডিজিটাল এজেন্সি রিমোট ডেভেলপার খুঁজছে, তাদের সাথে তোমার ভিডিও ইন্টারভিউ।",
+        "otherName": "Emma",
+        "otherRole": "এজেন্সির হায়ারিং ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Thanks for joining. Can you start by telling me a little about yourself?", "bn": "যোগ দেওয়ার জন্য ধন্যবাদ। শুরুতে নিজের সম্পর্কে একটু বলবেন?" },
+          { "who": "you", "en": "Sure. I'm {name}, a web developer from Bangladesh. I also do SEO and build AI tools for small businesses.", "bn": "অবশ্যই। আমি ..., বাংলাদেশের একজন ওয়েব ডেভেলপার। ছোট ব্যবসার জন্য SEO করি আর AI টুলও বানাই।" },
+          { "who": "other", "en": "What would you say is your main strength?", "bn": "আপনার মূল শক্তি কী, বলবেন?" },
+          { "who": "you", "en": "My main strength is that I finish what I start. For example, I've worked with one client for four years.", "bn": "আমার মূল শক্তি হলো, যা শুরু করি তা শেষ করি। যেমন, একজন ক্লায়েন্টের সাথে আমি চার বছর ধরে কাজ করছি।" },
+          { "who": "other", "en": "Good. And what's one weakness?", "bn": "ভালো। আর একটা দুর্বলতা?" },
+          { "who": "you", "en": "English is my second language, so I practice speaking every day. I'm working on it, and it's getting better every month.", "bn": "English আমার দ্বিতীয় ভাষা, তাই প্রতিদিন বলার অনুশীলন করি। এটা নিয়ে কাজ করছি, আর প্রতি মাসে উন্নতি হচ্ছে।" },
+          { "who": "other", "en": "I appreciate your honesty. So, why should we work with you?", "bn": "আপনার সততা ভালো লাগল। তো, আমরা আপনার সাথে কেন কাজ করব?" },
+          { "who": "you", "en": "Because with me, you get someone who understands code, SEO, and AI. And I don't just write code, I care about your results.", "bn": "কারণ আমার সাথে কাজ করলে এমন একজনকে পাবেন, যে কোড, SEO আর AI তিনটাই বোঝে। আর আমি শুধু কোড লিখি না, আপনাদের ফলাফল নিয়েও ভাবি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ইন্টারভিউয়ের চারটা প্রশ্নের উত্তর টানা চার মিনিটে দাও: নিজের পরিচয়, প্রমাণসহ তোমার শক্তি, একটা দুর্বলতা আর সেটা নিয়ে তুমি কী করছ, শেষে \"Why should we work with you?\"",
+        "frame": [
+          "I'm {name}, and I …",
+          "My main strength is that …",
+          "For example, …",
+          "One thing I'm working on is …",
+          "You should work with me because …"
+        ],
+        "seconds": 240,
+        "sample": "I'm {name}, and I'm a web developer from Bangladesh. I build websites and web apps, and I also do SEO and AI work for small businesses. My main strength is that I finish what I start. For example, I've worked with one client in Canada for four years, and I've never missed a launch date. One thing I'm working on is my spoken English. English is my second language, so I practice speaking every day, and it's getting better every month. You should work with me because you get someone who understands code, SEO, and AI. I don't just write code, I care about your results. If your site brings you more customers, that's my success too."
+      },
+      "mission": "নিজের তিনটা শক্তি লেখো, প্রতিটার পাশে একটা প্রমাণ: একটা সংখ্যা, একজন ক্লায়েন্ট বা একটা ঘটনা। তারপর \"Why should we work with you?\" এর উত্তর তিরিশ সেকেন্ডে রেকর্ড করো।"
+    },
+    {
+      "id": "w11d6",
+      "title": "টিমের সাথে কথা",
+      "titleEn": "Talking with your team",
+      "goal": "টিমের কাছে সাহায্য চাইতে, নরমভাবে ফিডব্যাক দিতে, আর কাজ ভাগ করে দিয়ে সময় ঠিক করে নিতে পারবে।",
+      "idea": {
+        "title": "পরিষ্কার কথাই দয়ালু কথা",
+        "body": [
+          "টিমের সাথে আমরা দুই রকম ভুল করি। হয় এত ভদ্র থাকি যে আসল কথাটা বলাই হয় না, নয়তো এত সরাসরি বলি যে মানুষটা কষ্ট পায়। English এ দ্বিতীয়টা বেশি ঘটে, কারণ কথা নরম করার ছোট শব্দগুলো তখনো মুখে আসে না: \"Could you…\", \"a bit\", \"One small thing\"।",
+          "কাজ দিলে তিনটা জিনিস পরিষ্কার করো: কী কাজ, কবে লাগবে, আর শেষ হলে কেমন দেখাবে। \"Could you take care of…?\" দিয়ে চাও, তারপর জিজ্ঞেস করো \"By when can you finish it?\" সে নিজে সময় বললে সেটা রাখার সম্ভাবনা অনেক বেশি। মিটিংয়ের মাঝে খেই হারালে এই তিন প্রশ্নেই ফিরে যাও: কী কাজ, কে করবে, কবের মধ্যে।",
+          "ফিডব্যাকের সময় আগে একটা সত্যিকারের ভালো দিক বলো, তারপর একটা নির্দিষ্ট পরিবর্তন: \"The layout looks great. One small thing, though.\" আর নিজে সাহায্য চাইতে লজ্জা পেও না। \"Could you help me with something?\" বলাটা দুর্বলতা না, ভালো টিমমেটের লক্ষণ।"
+        ]
+      },
+      "chunks": [
+        { "en": "Could you help me with something?", "bn": "একটা ব্যাপারে একটু সাহায্য করতে পারবে?" },
+        { "en": "By when can you finish it?", "bn": "কবের মধ্যে শেষ করতে পারবে?", "note": "সময়টা ওকেই বলতে দাও। নিজের বলা সময় মানুষ বেশি রাখে।" },
+        { "en": "Could you take care of the contact page?", "bn": "কনট্যাক্ট পেজটার দায়িত্ব কি তুমি নেবে?", "note": "\"take care of\" মানে কাজটার পুরো দায়িত্ব নেওয়া।" },
+        { "en": "The layout looks great. One small thing, though.", "bn": "লেআউটটা দারুণ হয়েছে। তবে ছোট্ট একটা ব্যাপার।", "note": "আগে সত্যি প্রশংসা, তারপর পরিবর্তন। শেষে \"though\" বললে কথাটা নরম শোনায়।" },
+        { "en": "Could you make the buttons a bit bigger on mobile?", "bn": "মোবাইলে বাটনগুলো একটু বড় করে দিতে পারবে?" },
+        { "en": "If you get stuck, just message me, and we'll solve it together.", "bn": "কোথাও আটকে গেলে আমাকে মেসেজ দিও, দুজনে মিলে সমাধান করব।" }
+      ],
+      "dialogue": {
+        "setting": "রিমোট টিমের জুনিয়র ডেভেলপারের কাজ দেখে তুমি ফিডব্যাক দিচ্ছ আর পরের কাজ ভাগ করে দিচ্ছ।",
+        "otherName": "Ahmed",
+        "otherRole": "টিমের জুনিয়র ডেভেলপার",
+        "lines": [
+          { "who": "other", "en": "Hi! I finished the home page. Did you get a chance to look at it?", "bn": "হাই। হোম পেজটা শেষ করেছি। দেখার সুযোগ পেয়েছেন?" },
+          { "who": "you", "en": "Yes, I did. The layout looks great. One small thing, though.", "bn": "হ্যাঁ, দেখেছি। লেআউটটা দারুণ হয়েছে। তবে ছোট্ট একটা ব্যাপার।" },
+          { "who": "other", "en": "Sure, what is it?", "bn": "জি, কী সেটা?" },
+          { "who": "you", "en": "Could you make the buttons a bit bigger on mobile? Right now, they're hard to tap.", "bn": "মোবাইলে বাটনগুলো একটু বড় করে দিতে পারবে? এখন চাপতে একটু কষ্ট হয়।" },
+          { "who": "other", "en": "Oh, good point. I'll fix that today.", "bn": "ও, ঠিক বলেছেন। আজই ঠিক করে দিচ্ছি।" },
+          { "who": "you", "en": "Thanks. Also, could you take care of the contact page next? By when can you finish it?", "bn": "ধন্যবাদ। আর এরপর কনট্যাক্ট পেজটার দায়িত্ব কি তুমি নেবে? কবের মধ্যে শেষ করতে পারবে?" },
+          { "who": "other", "en": "Maybe Thursday evening? The form needs some testing.", "bn": "বৃহস্পতিবার সন্ধ্যা হলে চলবে? ফর্মটা একটু টেস্ট করতে হবে।" },
+          { "who": "you", "en": "Thursday works. If you get stuck, just message me, and we'll solve it together.", "bn": "বৃহস্পতিবার ঠিক আছে। কোথাও আটকে গেলে আমাকে মেসেজ দিও, দুজনে মিলে সমাধান করব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "চার মিনিট বলো: তুমি একটা ছোট টিমের সাপ্তাহিক মিটিং চালাচ্ছ। একজনের কাজের প্রশংসা করে একটা ফিডব্যাক দাও, দুজনকে কাজ ভাগ করে সময় ঠিক করো, আর নিজের জন্য একটা সাহায্য চাও।",
+        "frame": [
+          "Thanks, everyone. First, …",
+          "The home page looks great. One small thing, though. …",
+          "Could you take care of …",
+          "By when can you …",
+          "I also need some help with …"
+        ],
+        "seconds": 240,
+        "sample": "Thanks, everyone. First, a quick look at last week. Ahmed, the home page looks great. One small thing, though. Could you make the buttons a bit bigger on mobile? Some users said they're hard to tap. Now, this week. Priya, could you take care of the blog setup? By when can you finish it? Wednesday? Perfect. Ahmed, could you take care of the contact form after the buttons? Let's say Friday. I also need some help with the AI chatbot. Its answers are too long, and I'm not sure why. Could anyone look at it with me tomorrow for thirty minutes? Great, thank you. And remember, if you get stuck, just message me, and we'll solve it together."
+      },
+      "mission": "আজ কারও কাছে একটা ছোট সাহায্য চাও, বাংলায় হলেও, ঠিক এভাবে: কী কাজ, আর কবের মধ্যে। তারপর একই অনুরোধ English এ জোরে বলো: \"Could you take care of…? By when can you finish it?\""
+    }
+  ],
+  "checkpoint": {
+    "id": "w11cp",
+    "title": "সপ্তাহ ১১ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি কঠিন মুহূর্তগুলো সামলাতে শিখেছ: রাগী ক্লায়েন্ট, খারাপ অডিও, চাপের প্রশ্ন, প্রথম কল, ইন্টারভিউ আর টিমের সাথে কথা। সবখানে নিয়ম একটাই: ধীরে বলো, ছোট বাক্যে বলো, সৎ থাকো।",
+    "selfCheck": [
+      "আমি এখন রাগী ক্লায়েন্টকে তর্ক না করে শান্ত করে সময়সহ একটা পরিষ্কার পরিকল্পনা দিতে পারি।",
+      "আমি এখন কলে কিছু না বুঝলে লজ্জা না পেয়ে আবার বলতে বা চ্যাটে লিখে দিতে বলতে পারি।",
+      "আমি এখন চাপের প্রশ্নে আন্দাজে না বলে সৎভাবে বলতে পারি, \"I'll send it today\"।",
+      "আমি এখন প্রথম কলে প্রশ্ন করে, মন দিয়ে শুনে আর পরের ধাপ ঠিক করে বিশ্বাস তৈরি করতে পারি।",
+      "আমি এখন নিজের শক্তি প্রমাণসহ বলতে আর টিমকে নরমভাবে ফিডব্যাক দিতে পারি।"
+    ],
+    "talk": {
+      "prompt": "পাঁচ মিনিট বলো: তোমার কাজের জীবনের সবচেয়ে কঠিন একটা মুহূর্ত। কী হয়েছিল, তখন তুমি কী বলেছিলে, আজ হলে কী বলতে, আর কী শিখলে।",
+      "frame": [
+        "The hardest moment I remember was when …",
+        "At that time, I said …",
+        "If it happened today, I would say …",
+        "What I learned was …",
+        "Now, when something like this happens, I …"
+      ],
+      "seconds": 300
+    },
+    "roleplay": {
+      "title": "রাগী ক্লায়েন্টের জরুরি কল",
+      "scenario": "মারিয়া অস্ট্রেলিয়ার একটা ডেন্টাল ক্লিনিকের মার্কেটিং ম্যানেজার। তুমি দুই সপ্তাহ আগে তাদের নতুন ওয়েবসাইট লাইভ করেছ, আর তারপর থেকে অনলাইন বুকিং অর্ধেক হয়ে গেছে। সে রেগে আছে। শান্ত থাকো, শোনো, প্রশ্ন করো আর সময়সহ পরিকল্পনা দাও।",
+      "prompt": "Let's do a speaking practice. You are Maria, the marketing manager of a dental clinic in Australia. I am the freelance developer who launched your new website two weeks ago. Since the new design went live, online bookings have dropped by half, and you are upset. Start the call frustrated, and ask hard questions like \"Why didn't you test this?\" and \"Can you promise this won't happen again?\" If I stay calm, listen, and give you a clear plan with times, slowly become calmer. If I argue or make excuses, stay upset. Speak simple English at a calm pace, even when you are upset. Say one or two sentences at a time, and ask only one question at a time. Then wait for my answer. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Start now with your first frustrated sentence."
+    }
+  }
+}

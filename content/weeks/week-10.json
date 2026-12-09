@@ -1,0 +1,334 @@
+{
+  "week": 10,
+  "lessons": [
+    {
+      "id": "w10d1",
+      "title": "কথা জোড়া লাগানো",
+      "titleEn": "Linking your ideas",
+      "goal": "\"so\", \"because\", \"but\", \"on top of that\" এর মতো ছোট শব্দ দিয়ে বাক্য জুড়ে টানা কয়েক মিনিট কথা বলতে পারবে।",
+      "idea": {
+        "title": "ছোট বাক্য, শক্ত জোড়া",
+        "body": [
+          "লম্বা কথা বলতে গিয়ে আমরা আটকে যাই, কারণ ভাবি লম্বা কথা মানে লম্বা, জটিল বাক্য। আসলে উল্টো। যারা সহজে অনেকক্ষণ কথা বলে, তারা ছোট ছোট বাক্যই বলে, শুধু মাঝখানে একটা জোড়ার শব্দ বসায়: \"so\", \"because\", \"but\", \"also\"। এই শব্দগুলো পরের বাক্যের দরজা খুলে দেয়।",
+          "একটা বাক্য শেষ হলে চুপ করে যেও না, একটা জোড়ার শব্দ বলে ফেলো। \"because\" বললে মাথা নিজেই কারণ খুঁজবে, \"so\" বললে ফল, \"but\" বললে সমস্যা, \"after that\" বললে পরের ঘটনা। মানে শব্দটা আগে আসে, চিন্তা পেছনে পেছনে আসে। কথা চালিয়ে যাওয়ার সবচেয়ে সহজ কৌশল এটাই।",
+          "মাথা ফাঁকা হয়ে গেলে \"On top of that…\" বা \"That's why…\" বলে এক সেকেন্ড থামো। শুনে মনে হবে তুমি গুছিয়ে বলছ, অথচ ওই এক সেকেন্ডে তুমি পরের কথাটা খুঁজে নিচ্ছ। আজকের আটটা জোড়ার শব্দই যথেষ্ট, এর বেশি লাগবে না।"
+        ]
+      },
+      "chunks": [
+        { "en": "I fixed the bug, so the form works now.", "bn": "বাগটা ঠিক করেছি, তাই ফর্মটা এখন কাজ করছে।", "note": "\"so\" মানে \"তাই\"। আগে কাজটা বলো, তারপর \"so\" দিয়ে তার ফল।" },
+        { "en": "We changed the layout because people couldn't find the button.", "bn": "লেআউটটা বদলেছি, কারণ মানুষ বাটনটা খুঁজে পাচ্ছিল না।", "note": "\"because\" এর শেষে z এর মতো আওয়াজ: বিকজ। কারণ মনে না এলেও শব্দটা বলে ফেলো, মাথা খুঁজে নেবে।" },
+        { "en": "The idea was good, but the timeline was too short.", "bn": "আইডিয়াটা ভালো ছিল, কিন্তু সময় খুব কম ছিল।" },
+        { "en": "After that, I also tested it on a few phones.", "bn": "এরপর কয়েকটা ফোনেও টেস্ট করেছি।", "note": "\"also\" বসে কাজের শব্দের ঠিক আগে: \"I also tested\"।" },
+        { "en": "On top of that, the page now loads in under two seconds.", "bn": "তার ওপর, পেজটা এখন দুই সেকেন্ডের কম সময়ে লোড হয়।", "note": "একটা ভালো খবরের পরে আরেকটা ভালো খবর যোগ করতে।" },
+        { "en": "In the end, we launched on time, and that's why they hired me again.", "bn": "শেষ পর্যন্ত আমরা সময়মতো লঞ্চ করেছি, আর সেজন্যই তারা আমাকে আবার কাজ দিয়েছে।", "note": "\"In the end\" দিয়ে গল্প শেষ করো, \"that's why\" দিয়ে ফলটার কারণ জুড়ে দাও।" }
+      ],
+      "dialogue": {
+        "setting": "সাপ্তাহিক কলে ক্লায়েন্ট জানতে চায় এই সপ্তাহে তার অনলাইন দোকানের ওয়েবসাইটে কী কী কাজ হলো।",
+        "otherName": "Sarah",
+        "otherRole": "অনলাইন দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Hi! So, how did the week go with the website?", "bn": "হাই। তো, এই সপ্তাহে ওয়েবসাইটের কাজ কেমন চলল?" },
+          { "who": "you", "en": "It went well. I fixed the bug, so the form works now.", "bn": "ভালোই চলেছে। বাগটা ঠিক করেছি, তাই ফর্মটা এখন কাজ করছে।" },
+          { "who": "other", "en": "Great. And the speed? It was really slow last week.", "bn": "দারুণ। আর স্পিড? গত সপ্তাহে তো খুব ধীর ছিল।" },
+          { "who": "you", "en": "Yes, mostly because the images were too big. I made them smaller. After that, I also tested it on a few phones.", "bn": "হ্যাঁ, মূলত ছবিগুলো অনেক বড় ছিল বলে। ছবিগুলো ছোট করেছি। এরপর কয়েকটা ফোনেও টেস্ট করেছি।" },
+          { "who": "other", "en": "Nice. Anything else?", "bn": "বাহ। আর কিছু?" },
+          { "who": "you", "en": "Yes. On top of that, the page now loads in under two seconds.", "bn": "হ্যাঁ। তার ওপর, পেজটা এখন দুই সেকেন্ডের কম সময়ে লোড হয়।" },
+          { "who": "other", "en": "Wow, that's a big change. Do you think customers will notice?", "bn": "বাহ, এটা তো বড় পরিবর্তন। ক্রেতারা কি টের পাবে বলে মনে হয়?" },
+          { "who": "you", "en": "I think so. Fewer people will leave the checkout, and in the end, that means more sales for you.", "bn": "আমার তো তাই মনে হয়। কম মানুষ চেকআউট থেকে চলে যাবে, আর শেষ পর্যন্ত তার মানে আপনার বিক্রি বাড়বে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "গত সপ্তাহে তুমি যে কাজটা করেছ সেটা চার মিনিট ধরে বলো। প্রতিটা ছোট বাক্যের পরে একটা জোড়ার শব্দ দিয়ে পরের বাক্যে যাও।",
+        "frame": [
+          "Last week I worked on …",
+          "It was hard because …",
+          "So I …",
+          "On top of that, …",
+          "In the end, …"
+        ],
+        "seconds": 240,
+        "sample": "Last week I worked on a website for a small bakery in Canada. It was hard because the owner wanted it in five days. So I started with the most important page, the menu. The design was simple, but the photos were very big. That's why the page was slow at first. I made the photos smaller, and after that, I also tested the site on a few phones. On top of that, I added a simple order form, so customers can order a cake online now. In the end, we launched on Friday, one day early. The owner was really happy, and she already asked me about SEO for next month."
+      },
+      "mission": "আজ রাতে খাওয়ার পর এক মিনিট নিজের সাথে English এ বলো, আজ সারাদিন কী কী করলে। প্রতিটা বাক্যের পরে \"so\", \"but\" বা \"after that\" বসাও। ফোনে রেকর্ড করে একবার শুনে নাও।"
+    },
+    {
+      "id": "w10d2",
+      "title": "আগের প্রজেক্টের গল্প",
+      "titleEn": "Telling a project story",
+      "goal": "আগের একটা প্রজেক্টের গল্প চার ধাপে বলতে পারবে: অবস্থা, সমস্যা, তুমি কী করলে, আর সংখ্যাসহ ফলাফল।",
+      "idea": {
+        "title": "গল্পের চারটা খুঁটি",
+        "body": [
+          "ক্লায়েন্ট যখন বলে \"Tell me about a project you did\", বেশিরভাগ ডেভেলপার টেকনোলজির নাম বলতে থাকে: React, Laravel, API। শুনে ক্লায়েন্ট কিছুই মনে রাখে না। মানুষ মনে রাখে গল্প: কার জন্য কাজ, কী সমস্যা ছিল, তুমি কী করলে, আর শেষে কী বদলাল।",
+          "তাই গল্পটা চারটা খুঁটির ওপর দাঁড় করাও। এক, ক্লায়েন্ট কে আর অবস্থা কেমন ছিল। দুই, সমস্যাটা কী। তিন, তুমি কী করলে। চার, ফলাফল, আর সেটা একটা সংখ্যায়: \"forty percent more visitors\", \"two seconds faster\"। সংখ্যা শুনলে মানুষ বিশ্বাস করে, \"very good\" শুনলে করে না।",
+          "মাঝপথে খেই হারালে নিজেকে শুধু জিজ্ঞেস করো, আমি কোন খুঁটিতে আছি? তারপর পরের খুঁটির প্রথম কথাটা বলো: \"The problem was…\", \"So I…\", \"In the end…\"। গল্প আবার চলতে শুরু করবে। আর আজই পুরনো দুই-তিনটা প্রজেক্টের ফলাফলের সংখ্যা খুঁজে লিখে রাখো।"
+        ]
+      },
+      "chunks": [
+        { "en": "Let me tell you about a recent project.", "bn": "সাম্প্রতিক একটা প্রজেক্টের কথা বলি।", "note": "গল্প শুরুর সবচেয়ে সহজ দরজা। বলেই এক সেকেন্ড থামো।" },
+        { "en": "The client runs a small travel agency in Dubai.", "bn": "ক্লায়েন্ট দুবাইতে একটা ছোট ট্রাভেল এজেন্সি চালায়।" },
+        { "en": "The problem was that nobody could find them on Google.", "bn": "সমস্যা ছিল, গুগলে কেউ তাদের খুঁজে পাচ্ছিল না।" },
+        { "en": "So I rebuilt the site and fixed the technical SEO.", "bn": "তাই আমি সাইটটা নতুন করে বানালাম আর টেকনিক্যাল SEO ঠিক করলাম।", "note": "\"rebuilt\" মানে নতুন করে বানানো। \"So I…\" দিয়ে তোমার কাজের অংশ শুরু হয়।" },
+        { "en": "Within three months, their traffic went up by forty percent.", "bn": "তিন মাসের মধ্যে তাদের ট্রাফিক চল্লিশ শতাংশ বেড়ে গেল।", "note": "\"forty\" আর \"fourteen\" আলাদা: forty তে জোর শুরুতে, fourteen এ শেষে।" },
+        { "en": "What I'm proud of is that they're still my client today.", "bn": "আমার গর্বের জায়গা হলো, তারা আজও আমার ক্লায়েন্ট।" }
+      ],
+      "dialogue": {
+        "setting": "নতুন একজন ক্লায়েন্টের সাথে প্রথম ভিডিও কল, সে জানতে চায় তুমি আগে এমন কাজ করেছ কি না।",
+        "otherName": "James",
+        "otherRole": "ছোট হোটেলের মালিক",
+        "lines": [
+          { "who": "other", "en": "Before we start, can you tell me about a project like ours?", "bn": "শুরুর আগে, আমাদের মতো কোনো প্রজেক্টের কথা বলতে পারবেন?" },
+          { "who": "you", "en": "Sure. Let me tell you about a recent project. The client runs a small travel agency in Dubai.", "bn": "অবশ্যই। সাম্প্রতিক একটা প্রজেক্টের কথা বলি। ক্লায়েন্ট দুবাইতে একটা ছোট ট্রাভেল এজেন্সি চালায়।" },
+          { "who": "other", "en": "Okay. What was the issue?", "bn": "আচ্ছা। সমস্যাটা কী ছিল?" },
+          { "who": "you", "en": "The problem was that nobody could find them on Google. Almost all their bookings came from paid ads.", "bn": "সমস্যা ছিল, গুগলে কেউ তাদের খুঁজে পাচ্ছিল না। প্রায় সব বুকিং আসত টাকা দিয়ে দেওয়া বিজ্ঞাপন থেকে।" },
+          { "who": "other", "en": "That sounds a lot like us. What did you do?", "bn": "এটা তো অনেকটা আমাদের মতোই। আপনি কী করলেন?" },
+          { "who": "you", "en": "So I rebuilt the site and fixed the technical SEO. I also wrote new pages for their ten most popular tours.", "bn": "তাই আমি সাইটটা নতুন করে বানালাম আর টেকনিক্যাল SEO ঠিক করলাম। ওদের সবচেয়ে জনপ্রিয় দশটা ট্যুরের জন্য নতুন পেজও লিখলাম।" },
+          { "who": "other", "en": "And did it work?", "bn": "আর কাজ হয়েছিল?" },
+          { "who": "you", "en": "Yes. Within three months, their traffic went up by forty percent. And they're still my client today.", "bn": "হ্যাঁ। তিন মাসের মধ্যে তাদের ট্রাফিক চল্লিশ শতাংশ বেড়ে গেল। আর তারা আজও আমার ক্লায়েন্ট।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তোমার সবচেয়ে ভালো একটা প্রজেক্টের গল্প চার মিনিটে বলো। চারটা খুঁটি ধরে এগোও, আর ফলাফলে অন্তত একটা সংখ্যা বলো।",
+        "frame": [
+          "Let me tell you about …",
+          "The client was …",
+          "The problem was that …",
+          "So I …",
+          "In the end, …"
+        ],
+        "seconds": 240,
+        "sample": "Let me tell you about a project from last year. The client was a dental clinic in Sydney. They had a nice website, but it was very slow, and it didn't show up when people searched for a dentist nearby. The problem was that new patients couldn't find them online, so almost all new patients came through friends and family. So I started with speed. I made the images smaller and moved the site to better hosting. After that, I fixed the page titles and set up their Google business profile. In the end, the site loaded in under two seconds. Within four months, calls from Google went up by about sixty percent. What I'm proud of is that they're still my client today."
+      },
+      "mission": "তোমার আগের তিনটা প্রজেক্টের নাম লেখো, প্রতিটার পাশে ফলাফলের একটা সংখ্যা: কত দ্রুত হলো, ট্রাফিক কত বাড়ল, বা কত ঘণ্টা বাঁচল। তারপর একটা নিয়ে \"Let me tell you about…\" দিয়ে এক মিনিট জোরে বলো।"
+    },
+    {
+      "id": "w10d3",
+      "title": "নিজের জীবনের গল্প",
+      "titleEn": "Telling a personal story",
+      "goal": "তুমি কীভাবে এই কাজে এলে, কোন কঠিন সময় পার হলে আর কী বদলাল, এই গল্পটা English এ টানা বলতে পারবে।",
+      "idea": {
+        "title": "তোমার গল্পটাই তোমার প্রমাণ",
+        "body": [
+          "নিজের গল্প বলতে অনেকে লজ্জা পায়: আমার তো বড় ডিগ্রি নেই, কী বলব। কিন্তু ক্লায়েন্ট আর সহকর্মীরা ঠিক এই গল্পটাই মনে রাখে, একজন মানুষ নিজে নিজে শিখে এতদূর এসেছে। এটা দুর্বলতা না। এটা প্রমাণ যে তুমি কঠিন জিনিস শিখতে পারো, আর লেগে থাকতে পারো।",
+          "গল্পটা তিন ভাগে ভাগ করো: শুরুটা কেমন ছিল, একটা কঠিন সময়, তারপর কী বদলাল। শুরুতে \"When I started…\", মাঝে \"At that time…\", শেষে \"What I learned was…\"। এই তিনটা শুরুর কথা মুখে থাকলেই চলবে, বাকিটা তোমার জীবন থেকে আসবে। নিজের জীবন তো মুখস্থ করতে হয় না।",
+          "মাঝখানে আটকে গেলে একটা ছোট দৃশ্য বলো: কোথায় বসে কাজ করতে, কেমন কম্পিউটার ছিল, প্রথম পেমেন্ট পেয়ে কেমন লেগেছিল। ছোট বিবরণ মনে করা সহজ, আর এগুলোই গল্পকে জীবন্ত করে। তারপর \"Anyway…\" বলে মূল গল্পে ফিরে এসো।"
+        ]
+      },
+      "chunks": [
+        { "en": "It was a hard time for me.", "bn": "সময়টা আমার জন্য কঠিন ছিল।" },
+        { "en": "When I started, I learned everything from YouTube.", "bn": "শুরুতে আমি সবকিছু ইউটিউব থেকে শিখেছি।", "note": "\"When I started\" দিয়ে যেকোনো শুরুর গল্প খোলা যায়।" },
+        { "en": "At that time, I didn't have many clients.", "bn": "তখন আমার বেশি ক্লায়েন্ট ছিল না।", "note": "\"At that time\" এর পরে একটু থামো। শ্রোতা বোঝে তুমি অতীতের একটা ছবি আঁকছ।" },
+        { "en": "Things changed when I got my first client from abroad.", "bn": "বিদেশ থেকে প্রথম ক্লায়েন্ট পাওয়ার পর সবকিছু বদলে গেল।" },
+        { "en": "What I learned was that slow progress is still progress.", "bn": "আমি যা শিখলাম, ধীরে এগোনোও এগোনো।", "note": "গল্পের শেষে শিক্ষাটা বলতে। \"progress\" এ জোর শুরুতে: প্রা-গ্রেস।" },
+        { "en": "Looking back, I'm really glad I didn't give up.", "bn": "পেছন ফিরে তাকালে মনে হয়, হাল ছাড়িনি বলে আমি সত্যিই খুশি।" }
+      ],
+      "dialogue": {
+        "setting": "একটা প্রজেক্ট শেষ হওয়ার পর হালকা মেজাজের কলে পুরনো ক্লায়েন্ট জানতে চাইল তুমি কীভাবে এই কাজে এলে।",
+        "otherName": "Emma",
+        "otherRole": "পুরনো ক্লায়েন্ট",
+        "lines": [
+          { "who": "other", "en": "Can I ask you something? How did you get into this work?", "bn": "একটা কথা জিজ্ঞেস করি? আপনি এই কাজে এলেন কীভাবে?" },
+          { "who": "you", "en": "Sure. When I started, I learned everything from YouTube. I never studied computer science.", "bn": "অবশ্যই। শুরুতে আমি সবকিছু ইউটিউব থেকে শিখেছি। কম্পিউটার সায়েন্স কখনো পড়িনি।" },
+          { "who": "other", "en": "Really? That's impressive. Was it hard?", "bn": "সত্যি? দারুণ ব্যাপার। কঠিন ছিল না?" },
+          { "who": "you", "en": "Yes, at first. At that time, I didn't have many clients. Some months, I earned almost nothing.", "bn": "হ্যাঁ, শুরুতে। তখন আমার বেশি ক্লায়েন্ট ছিল না। কোনো কোনো মাসে প্রায় কিছুই আয় হতো না।" },
+          { "who": "other", "en": "So what changed?", "bn": "তাহলে বদলাল কী?" },
+          { "who": "you", "en": "Things changed when I got my first client from abroad. He trusted me, and he kept sending me more work.", "bn": "বিদেশ থেকে প্রথম ক্লায়েন্ট পাওয়ার পর সব বদলে গেল। তিনি আমাকে বিশ্বাস করেছিলেন, আর একের পর এক কাজ দিতে থাকলেন।" },
+          { "who": "other", "en": "That's a great story.", "bn": "দারুণ গল্প।" },
+          { "who": "you", "en": "Thank you. What I learned was that slow progress is still progress.", "bn": "ধন্যবাদ। আমি যা শিখলাম, ধীরে এগোনোও এগোনো।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তুমি কীভাবে এই কাজে এলে, চার মিনিটে বলো: শুরুটা, একটা কঠিন সময়, কী বদলাল, আর কী শিখলে। মাঝে মাঝে ছোট ছোট বিবরণ দাও।",
+        "frame": [
+          "When I started, …",
+          "At that time, …",
+          "It was hard because …",
+          "Things changed when …",
+          "What I learned was …"
+        ],
+        "seconds": 240,
+        "sample": "When I started, I was working at a small computer shop in my town. I liked computers, so I began to watch coding videos at night. At that time, I didn't have a laptop at home, and my English was weak. It was hard because I worked all day and studied late. My first websites were not very good, but I kept going. Things changed when I got my first client from abroad. He was from the UK, and he needed a simple website for his shop. I worked on it every night for two weeks. He liked it, and after that, he sent me three more projects. What I learned was that slow progress is still progress. Looking back, I'm really glad I didn't give up."
+      },
+      "mission": "আয়নার সামনে দাঁড়িয়ে \"When I started…\" দিয়ে নিজের গল্পের প্রথম অংশটা এক মিনিট বলো। একটা ছোট বিবরণ অবশ্যই রাখো: তখন কোথায় বসে কাজ করতে, বা প্রথম কাজটা কী ছিল।"
+    },
+    {
+      "id": "w10d4",
+      "title": "ধাপে ধাপে বুঝিয়ে বলা",
+      "titleEn": "Explaining step by step",
+      "goal": "যেকোনো কাজের প্রক্রিয়া \"First\", \"Then\", \"Once that's done\", \"Finally\" দিয়ে ধাপে ধাপে বুঝিয়ে বলতে পারবে।",
+      "idea": {
+        "title": "আগে ধাপের সংখ্যা, তারপর ধাপ",
+        "body": [
+          "প্রক্রিয়া বোঝাতে গিয়ে আমরা সব ধাপ একসাথে বলে ফেলি, কারণ মাথায় পুরো ছবিটা একসাথে থাকে। শ্রোতা তখন হারিয়ে যায়। সমাধান সোজা: শুরুতেই বলো কয়টা ধাপ, \"There are four main steps.\" এটা শুনলে ক্লায়েন্ট নিশ্চিন্ত হয়, আর তুমিও জানো কোথায় থামতে হবে।",
+          "তারপর প্রতিটা ধাপ এক-দুই বাক্যে, আর সামনে একটা চিহ্নের শব্দ: \"First\", \"Then\", \"After that\", \"Once that's done\", \"Finally\"। প্রতিটা ধাপের পরে একটু থামো। এই থামাটা দুর্বলতা না, শ্রোতাকে বোঝার সময় দেওয়া।",
+          "মাঝখানে খেই হারালে আঙুলে গুনে নাও কোন ধাপে আছ, তারপর বলো \"So that was step two.\" আর পরের ধাপে যাও। একটা ধাপ বাদ পড়ে গেলেও চিন্তা নেই, শেষে বলো \"Oh, one more thing…\"। এতে কেউ খারাপ ভাবে না, বরং মনে হয় তুমি খুঁটিয়ে ভাবো।"
+        ]
+      },
+      "chunks": [
+        { "en": "There are four main steps.", "bn": "মূল ধাপ চারটা।", "note": "শুরুতেই সংখ্যাটা বলো। শ্রোতা তখন জানে কতক্ষণ শুনতে হবে।" },
+        { "en": "First, we have a short call about your goals.", "bn": "প্রথমে আপনার লক্ষ্য নিয়ে আমরা একটা ছোট কল করি।" },
+        { "en": "Then I send you a simple plan and a price.", "bn": "তারপর আমি আপনাকে একটা সহজ পরিকল্পনা আর দাম পাঠাই।" },
+        { "en": "After that, I build the first version.", "bn": "এরপর আমি প্রথম ভার্সনটা বানাই।" },
+        { "en": "Once that's done, you test it and send me your feedback.", "bn": "ওটা শেষ হলে আপনি টেস্ট করে আপনার মতামত পাঠান।", "note": "মানে \"ওটা শেষ হলে\"। আগের ধাপ শেষ না হলে পরেরটা শুরু হয় না, এটা বোঝাতে।" },
+        { "en": "Finally, we launch, and I check everything for the next two weeks.", "bn": "সবশেষে আমরা লঞ্চ করি, আর পরের দুই সপ্তাহ আমি সবকিছু দেখে রাখি।" }
+      ],
+      "dialogue": {
+        "setting": "একজন রেস্টুরেন্ট মালিক প্রথমবার ওয়েবসাইট বানাচ্ছে, জানতে চায় তোমার সাথে কাজটা কীভাবে চলবে।",
+        "otherName": "David",
+        "otherRole": "রেস্টুরেন্টের মালিক",
+        "lines": [
+          { "who": "other", "en": "I've never had a website built before. How does it work with you?", "bn": "আগে কখনো ওয়েবসাইট বানাইনি। আপনার সাথে কাজটা কীভাবে চলে?" },
+          { "who": "you", "en": "It's simple. There are four main steps.", "bn": "খুব সহজ। মূল ধাপ চারটা।" },
+          { "who": "other", "en": "Okay. What's the first one?", "bn": "আচ্ছা। প্রথমটা কী?" },
+          { "who": "you", "en": "First, we have a short call about your goals. Then I send you a simple plan and a price.", "bn": "প্রথমে আপনার লক্ষ্য নিয়ে একটা ছোট কল করি। তারপর আপনাকে একটা সহজ পরিকল্পনা আর দাম পাঠাই।" },
+          { "who": "other", "en": "And when do you start building?", "bn": "আর বানানো শুরু করেন কখন?" },
+          { "who": "you", "en": "As soon as you approve the plan. After that, I build the first version. It usually takes about two weeks.", "bn": "আপনি পরিকল্পনাটা অনুমোদন করলেই। এরপর আমি প্রথম ভার্সনটা বানাই। সাধারণত দুই সপ্তাহের মতো লাগে।" },
+          { "who": "other", "en": "What if I don't like something?", "bn": "কিছু পছন্দ না হলে?" },
+          { "who": "you", "en": "No problem. Once the first version is ready, you test it and send me your feedback. I change what you don't like, and finally, we launch.", "bn": "কোনো সমস্যা নেই। প্রথম ভার্সন তৈরি হলে আপনি টেস্ট করে মতামত পাঠাবেন। যা পছন্দ হয়নি আমি বদলে দেব, তারপর সবশেষে লঞ্চ।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তোমার কাজের একটা প্রক্রিয়া চার মিনিটে বুঝিয়ে বলো, যেমন নতুন ক্লায়েন্টের SEO কীভাবে করো। শুরুতে ধাপের সংখ্যা বলো, প্রতিটা ধাপের পরে একটু থামো।",
+        "frame": [
+          "There are four main steps. First, …",
+          "Then …",
+          "After that, …",
+          "Once that's done, …",
+          "Finally, …"
+        ],
+        "seconds": 240,
+        "sample": "When a new client asks for SEO, I follow the same process. There are four main steps. First, I check the website. I look at the speed, broken links, and how Google sees each page. Then I talk to the client about their customers, and I find the words those customers search for. After that, I fix the technical problems and improve the main pages. This part usually takes about a month. Once that's done, I start writing new content, two or three articles every month. Finally, I send a short report at the end of each month, so the client can see what changed. SEO is slow, so I always say this at the start. Real results usually take three to six months."
+      },
+      "mission": "চা বানানোর পুরো প্রক্রিয়াটা English এ নিজেকে বলো, \"First\", \"Then\", \"Once that's done\", \"Finally\" দিয়ে। শুনতে হাস্যকর লাগলেও এটা দারুণ অনুশীলন, কারণ ধাপগুলো তুমি ঘুমের মধ্যেও জানো, শুধু English টা খুঁজতে হয়।"
+    },
+    {
+      "id": "w10d5",
+      "title": "উদাহরণ দিয়ে কথা বড় করা",
+      "titleEn": "Expanding with examples",
+      "goal": "এক লাইনের উত্তরের সাথে কারণ, উদাহরণ, বিবরণ আর তুলনা যোগ করে সেটাকে গোছানো লম্বা উত্তর বানাতে পারবে।",
+      "idea": {
+        "title": "এক লাইনের উত্তরের পেছনে আরও চার লাইন",
+        "body": [
+          "ক্লায়েন্ট প্রশ্ন করলে আমরা \"Yes, it's possible.\" বলে থেমে যাই, তারপর অস্বস্তিকর নীরবতা। ছোট উত্তর ভুল না, কিন্তু এতে ক্লায়েন্ট বুঝতে পারে না তুমি আসলে কতটা জানো। ভালো উত্তর ছোট বাক্য দিয়েই শুরু হয়, তারপর ধীরে ধীরে বাড়ে।",
+          "চারটা জিনিস যোগ করা যায়: একটা কারণ, \"The main reason is…\"; একটা উদাহরণ, \"For instance…\"; একটা বিবরণ, \"To give you an idea…\"; আর একটা তুলনা, \"It's a bit like…\"। চারটাই লাগবে না। যেকোনো দুটো যোগ করলেই উত্তর তিনগুণ লম্বা হয়, আর অনেক বেশি বিশ্বাসযোগ্য শোনায়।",
+          "কথার মাঝে মাথা ফাঁকা হলে বলো \"Let me give you an example.\" এই বাক্যটা বলতে যে দুই সেকেন্ড লাগে, তার মধ্যেই একটা উদাহরণ মনে চলে আসে। উদাহরণ সবসময় নিজের কাজ থেকে দাও। নিজের ঘটনা মুখস্থ করতে হয় না, ওটা তোমার মনে আগে থেকেই আছে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Let me give you an example.", "bn": "একটা উদাহরণ দিই।", "note": "মাথা ফাঁকা হলে এটা বলো। বলতে বলতেই উদাহরণ মনে আসবে।" },
+        { "en": "To give you an idea, it takes about two weeks.", "bn": "একটা ধারণা দিই, এতে মোটামুটি দুই সপ্তাহ লাগে।", "note": "সংখ্যা বা মাপ দিয়ে বিষয়টা চোখের সামনে আনতে।" },
+        { "en": "For instance, one of my clients sells handmade bags online.", "bn": "যেমন, আমার এক ক্লায়েন্ট অনলাইনে হাতে বানানো ব্যাগ বিক্রি করেন।" },
+        { "en": "The main reason is that most people search on their phones.", "bn": "মূল কারণ হলো, বেশিরভাগ মানুষ ফোনে সার্চ করে।" },
+        { "en": "Ranking on Google is a bit like having a shop on a busy street.", "bn": "গুগলে ওপরে থাকা অনেকটা ব্যস্ত রাস্তার ধারে দোকান থাকার মতো।", "note": "তুলনা দিলে কঠিন জিনিস এক সেকেন্ডে বোঝা যায়। \"a bit like\" মানে \"অনেকটা এমন\"।" },
+        { "en": "So it's not only about design, it's about getting real customers.", "bn": "তাই ব্যাপারটা শুধু ডিজাইনের না, আসল ক্রেতা পাওয়ার।" }
+      ],
+      "dialogue": {
+        "setting": "একজন অনলাইন গয়নার দোকানের মালিক জানতে চায়, সুন্দর ওয়েবসাইট থাকার পরও SEO কেন লাগবে।",
+        "otherName": "Maria",
+        "otherRole": "অনলাইন গয়নার দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Honestly, do I really need SEO? My website already looks nice.", "bn": "সত্যি বলতে, আমার কি আসলেই SEO লাগবে? ওয়েবসাইট তো এমনিতেই সুন্দর।" },
+          { "who": "you", "en": "Good question. A nice design helps, but people need to find it first. Ranking on Google is a bit like having a shop on a busy street.", "bn": "ভালো প্রশ্ন। সুন্দর ডিজাইন কাজে লাগে, কিন্তু মানুষকে আগে সাইটটা খুঁজে পেতে হবে। গুগলে ওপরে থাকা অনেকটা ব্যস্ত রাস্তার ধারে দোকান থাকার মতো।" },
+          { "who": "other", "en": "Hmm. Can you explain a bit more?", "bn": "হুম। আরেকটু বুঝিয়ে বলবেন?" },
+          { "who": "you", "en": "Sure. Let me give you an example. One of my clients sells handmade bags online. Her site looked great, but almost nobody visited it.", "bn": "অবশ্যই। একটা উদাহরণ দিই। আমার এক ক্লায়েন্ট অনলাইনে হাতে বানানো ব্যাগ বিক্রি করেন। সাইটটা দেখতে দারুণ ছিল, কিন্তু প্রায় কেউ ঢুকত না।" },
+          { "who": "other", "en": "So what happened?", "bn": "তারপর কী হলো?" },
+          { "who": "you", "en": "We worked on her SEO for six months. To give you an idea, she now gets about three hundred visitors a day from Google.", "bn": "ছয় মাস তার SEO নিয়ে কাজ করলাম। একটা ধারণা দিই, এখন গুগল থেকে দিনে প্রায় তিনশো মানুষ তার সাইটে আসে।" },
+          { "who": "other", "en": "Three hundred a day? That's a lot.", "bn": "দিনে তিনশো? সে তো অনেক।" },
+          { "who": "you", "en": "It is, and a lot of them buy something. So it's not only about design, it's about getting real customers.", "bn": "হ্যাঁ, আর তাদের অনেকেই কিছু না কিছু কেনে। তাই ব্যাপারটা শুধু ডিজাইনের না, আসল ক্রেতা পাওয়ার।" }
+        ]
+      },
+      "speak": {
+        "prompt": "এই প্রশ্নের উত্তর চার মিনিটে দাও: \"Why should a small business use AI?\" প্রথমে এক লাইনে উত্তর, তারপর কারণ, উদাহরণ, সংখ্যা দিয়ে বিবরণ আর একটা তুলনা যোগ করো।",
+        "frame": [
+          "The short answer is …",
+          "The main reason is that …",
+          "For instance, one of my clients …",
+          "To give you an idea, …",
+          "It's a bit like …"
+        ],
+        "seconds": 240,
+        "sample": "The short answer is that AI can save a small business a lot of time. The main reason is that small teams do the same tasks again and again, like answering the same customer questions. For instance, one of my clients runs an online shoe store. Every day, people asked her about sizes and delivery. I built a simple AI assistant for her website. To give you an idea, it now answers about seventy percent of those questions. She saves around two hours a day. It's a bit like hiring a helper who never gets tired. But a person still checks the hard questions, because AI can make mistakes. So it's not about replacing people. It's about giving them time for real work."
+      },
+      "mission": "আজ কেউ তোমাকে কিছু জিজ্ঞেস করলে, বাংলায় হলেও, উত্তরের পরে একটা উদাহরণ যোগ করো। রাতে একই প্রশ্নের উত্তর English এ নিজেকে বলো, মাঝে একবার \"Let me give you an example.\" রেখে।"
+    },
+    {
+      "id": "w10d6",
+      "title": "৪-৩-২ অনুশীলন",
+      "titleEn": "The 4-3-2 fluency drill",
+      "goal": "একই কথা চার, তিন আর দুই মিনিটে বলে কথার গতি বাড়াতে পারবে, আর যেকোনো লম্বা কথা গুছিয়ে শুরু ও শেষ করতে পারবে।",
+      "idea": {
+        "title": "একই কথা তিনবার, প্রতিবার কম সময়ে",
+        "body": [
+          "৪-৩-২ একটা পরীক্ষিত অনুশীলন। একটা বিষয় বেছে নাও, টাইমার চালিয়ে চার মিনিট বলো। তারপর একই কথা তিন মিনিটে, তারপর দুই মিনিটে। নতুন কিছু যোগ করতে হবে না। একই গল্প, শুধু সময় কম। চাইলে প্রতিবার আলাদা একজন কাল্পনিক শ্রোতাকে বলো, যাতে একঘেয়ে না লাগে।",
+          "কেন কাজ করে: প্রথমবার মাথা শব্দ খোঁজে, তাই বারবার থামো। দ্বিতীয়বার শব্দগুলো হাতের কাছে থাকে, তাই কম থামো। তৃতীয়বার কথা প্রায় নিজে থেকেই বের হয়, কারণ মাথাকে আর খুঁজতে হচ্ছে না। মসৃণ কথা বলার ওই অনুভূতিটাই আসল লাভ, আর মুখ সেটা মনে রাখে।",
+          "চার মিনিটের মাঝখানে কথা ফুরিয়ে গেলে থেমো না। বলো \"Let me go back to my first point for a second.\" আর আগের কোনো অংশে একটা উদাহরণ যোগ করো। শুরু আর শেষের বাক্য আগে থেকে ঠিক রাখো। তাহলে অন্তত দুই জায়গায় তুমি কখনো আটকাবে না: শুরুতে আর শেষে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Let me start with a quick story.", "bn": "একটা ছোট গল্প দিয়ে শুরু করি।", "note": "লম্বা কথার সবচেয়ে সহজ শুরু। গল্প দিয়ে শুরু করলে শ্রোতা মন দেয়।" },
+        { "en": "That's all from me. Thanks for listening.", "bn": "আমার কথা এটুকুই। শোনার জন্য ধন্যবাদ।" },
+        { "en": "Today I'd like to talk about how I work with clients.", "bn": "আজ আমি বলতে চাই, ক্লায়েন্টদের সাথে আমি কীভাবে কাজ করি।" },
+        { "en": "Let me go back to my first point for a second.", "bn": "এক মুহূর্তের জন্য আমার প্রথম কথায় ফিরে যাই।", "note": "কথা ফুরিয়ে গেলে এটা বলে আগের অংশে নতুন উদাহরণ যোগ করো।" },
+        { "en": "So, to finish, I want you to remember two things.", "bn": "তো, শেষ করার আগে, দুটো জিনিস মনে রাখতে বলব।" },
+        { "en": "If I had to say it in one sentence, it would be this.", "bn": "এক বাক্যে বলতে হলে, কথাটা এই।", "note": "মূল কথাটা এক লাইনে বলার আগে। এটা বলে একটু থামো, তারপর কথাটা বলো।" }
+      ],
+      "dialogue": {
+        "setting": "মিটিংয়ের শেষে সময় প্রায় নেই, ক্লায়েন্ট তোমার পুরো পরিকল্পনা ছোট করে শুনতে চায়।",
+        "otherName": "Chen",
+        "otherRole": "সফটওয়্যার কোম্পানির ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Sorry, we're almost out of time. Can you give me the short version of your plan?", "bn": "দুঃখিত, সময় প্রায় শেষ। আপনার পরিকল্পনাটা ছোট করে বলবেন?" },
+          { "who": "you", "en": "Sure. If I had to say it in one sentence, it would be this. Speed first, then content.", "bn": "অবশ্যই। এক বাক্যে বলতে হলে, কথাটা এই। আগে স্পিড, তারপর কনটেন্ট।" },
+          { "who": "other", "en": "What do you mean by content? Blog posts?", "bn": "কনটেন্ট বলতে কী বোঝাচ্ছেন? ব্লগ পোস্ট?" },
+          { "who": "you", "en": "Yes, blog posts and better product pages. But let me go back to my first point for a second. Your home page takes six seconds to load.", "bn": "হ্যাঁ, ব্লগ পোস্ট আর আরও ভালো প্রোডাক্ট পেজ। কিন্তু এক মুহূর্তের জন্য প্রথম কথায় ফিরে যাই। আপনার হোম পেজ লোড হতে ছয় সেকেন্ড লাগে।" },
+          { "who": "other", "en": "Six seconds? That's slow.", "bn": "ছয় সেকেন্ড? সে তো অনেক ধীর।" },
+          { "who": "you", "en": "It is. Many visitors leave before it opens. So, to finish, I want you to remember two things. Speed first, then content.", "bn": "হ্যাঁ। অনেকে পেজ খোলার আগেই চলে যায়। তো, শেষ করার আগে, দুটো জিনিস মনে রাখতে বলব। আগে স্পিড, তারপর কনটেন্ট।" },
+          { "who": "other", "en": "Very clear. Can you send me the details by email?", "bn": "খুব পরিষ্কার। বিস্তারিত ইমেইলে পাঠাতে পারবেন?" },
+          { "who": "you", "en": "Of course, I'll send them today. Thanks for your time, Chen.", "bn": "অবশ্যই, আজই পাঠাব। সময় দেওয়ার জন্য ধন্যবাদ, চেন।" }
+        ]
+      },
+      "speak": {
+        "prompt": "আজকের ৪-৩-২, বিষয় \"how I work with clients\"। এখানে চার মিনিট বলো। তারপর রেকর্ডার ছাড়া একই কথা তিন মিনিটে, তারপর দুই মিনিটে বলো। শুরু আর শেষের বাক্য প্রতিবার একই রাখো।",
+        "frame": [
+          "Today I'd like to talk about …",
+          "Let me start with a quick story. …",
+          "The most important thing I do is …",
+          "Let me go back to …",
+          "So, to finish, …"
+        ],
+        "seconds": 240,
+        "sample": "Today I'd like to talk about how I work with clients. Let me start with a quick story. Last year, a client from Canada sent me a long list of features on the first day. I didn't start coding. I asked him one question. What is the main goal? That question changed the whole project. So the most important thing I do is listen first. After that, I make a simple plan with clear steps and dates. I send an update every Friday, so the client always knows where we are. Let me go back to my story for a second. In the end, we built only half of his list, and he was happier. So, to finish, I want you to remember two things. Listen first, and keep the plan simple. That's all from me. Thanks for listening."
+      },
+      "mission": "এখনই একটা ছোট ৪-৩-২ করো, বিষয় \"my hometown\": দুই মিনিট, তারপর দেড় মিনিট, তারপর এক মিনিট। ছোট দিয়ে শুরু করলে ভয় কম লাগে। শেষের এক মিনিটটা রেকর্ড করে শোনো, কতটা মসৃণ হলো।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w10cp",
+    "title": "সপ্তাহ ১০ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে তুমি ছোট বাক্য জোড়া লাগিয়ে লম্বা কথা বলতে শিখেছ: প্রজেক্টের গল্প, নিজের গল্প, ধাপে ধাপে প্রক্রিয়া, উদাহরণ দিয়ে উত্তর বড় করা। আর ৪-৩-২ দিয়ে দেখেছ, একই কথা বারবার বললে কথা নিজেই মসৃণ হয়ে যায়।",
+    "selfCheck": [
+      "আমি এখন \"so\", \"because\", \"on top of that\" দিয়ে ছোট বাক্য জুড়ে টানা কথা বলতে পারি।",
+      "আমি এখন একটা প্রজেক্টের গল্প অবস্থা, সমস্যা, কাজ আর সংখ্যাসহ ফলাফল দিয়ে বলতে পারি।",
+      "আমি এখন কীভাবে এই কাজে এলাম, সেই গল্পটা English এ বলতে পারি।",
+      "আমি এখন যেকোনো প্রক্রিয়া ধাপের সংখ্যা বলে ধাপে ধাপে বুঝিয়ে বলতে পারি।",
+      "আমি এখন ছোট উত্তরে কারণ, উদাহরণ আর তুলনা যোগ করে সেটা লম্বা করতে পারি।"
+    ],
+    "talk": {
+      "prompt": "পাঁচ মিনিট বলো: তোমার সবচেয়ে ভালো প্রজেক্ট, তুমি এই কাজে কীভাবে এলে, আর কাজটা কোন ধাপে করেছিলে। গল্প, ধাপ আর উদাহরণ এক কথায় মিশিয়ে দাও।",
+      "frame": [
+        "Let me start with a quick story. …",
+        "When I started, …",
+        "The client was … and the problem was that …",
+        "First, I … Then …",
+        "For instance, …",
+        "In the end, …"
+      ],
+      "seconds": 300
+    },
+    "roleplay": {
+      "title": "সম্ভাব্য ক্লায়েন্টকে নিজের গল্প বলা",
+      "scenario": "David কানাডায় একটা ছোট অনলাইন ফার্নিচারের দোকান চালায়। নতুন ওয়েবসাইট আর SEO এর জন্য লোক খুঁজছে। ভিডিও কলে সে তোমার আগের কাজ, তোমার শুরুর গল্প আর কাজের ধাপ জানতে চাইবে, আর বারবার উদাহরণ চাইবে। লম্বা করে উত্তর দাও।",
+      "prompt": "Let's do a speaking practice. You are David, the owner of a small online furniture store in Canada. You need a new website and help with SEO, and you are on a video call with me, a freelance developer from Bangladesh. You want to hear stories, not short answers. Ask me about a project I'm proud of, how I got started in this work, and the steps I follow with a new client. When my answer is short, ask a follow-up question like \"Can you give me an example?\" or \"What happened next?\" Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for my answer, and let me talk as long as I want. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Start now by greeting me and asking your first question."
+    }
+  }
+}

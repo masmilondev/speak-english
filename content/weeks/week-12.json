@@ -1,0 +1,334 @@
+{
+  "week": 12,
+  "lessons": [
+    {
+      "id": "w12d1",
+      "title": "প্রেজেন্টেশন শুরু আর সাজানো",
+      "titleEn": "Opening and structuring a presentation",
+      "goal": "প্রেজেন্টেশনের শুরুতে বিষয় আর তিন ভাগের মানচিত্র দিয়ে, এক ভাগ থেকে আরেক ভাগে মসৃণভাবে গিয়ে গুছিয়ে শেষ করতে পারবে।",
+      "idea": {
+        "title": "শুরুতে মানচিত্র দাও, তাহলে কেউ হারাবে না",
+        "body": [
+          "প্রেজেন্টেশনে মানুষ সবচেয়ে বেশি আটকায় দুই জায়গায়: শুরুতে, আর এক অংশ থেকে আরেক অংশে যাওয়ার সময়। সমাধান হলো শুরুতেই একটা মানচিত্র দেওয়া: \"I've divided this into three parts.\" এই এক বাক্য শ্রোতাকে বলে কী আসছে, আর তোমাকে বলে এরপর কী বলতে হবে।",
+          "পুরো কাঠামোটা এমন: বিষয়, তিনটা ভাগের নাম, তারপর একে একে প্রতিটা ভাগ, শেষে ছোট সারাংশ। এক ভাগ থেকে আরেক ভাগে যাওয়ার সময় সেটা জোরে বলো: \"That's the first part. Now let's move on to…\"। এই সেতু-বাক্যগুলো থাকলে বিশ মিনিটের কথাও গোছানো শোনায়।",
+          "মাঝখানে মাথা ফাঁকা হলে কাগজে বা স্লাইডে লেখা তিনটা ভাগের নাম দেখো, আর বলো \"So, where was I? Right, part two.\" শ্রোতারা এতে কিছু মনে করে না, বরং তারাও মনে করে নেয়। কাগজে শুধু তিনটা শব্দ রাখো, পুরো বাক্য না। বাক্য পড়তে গেলে চোখ আটকে যায়, শব্দ দেখলে মুখ চলে।"
+        ]
+      },
+      "chunks": [
+        { "en": "Let's start with the problem.", "bn": "সমস্যাটা দিয়ে শুরু করি।" },
+        { "en": "I've divided this into three parts.", "bn": "পুরো কথাটা আমি তিন ভাগে ভাগ করেছি।", "note": "শুরুতেই মানচিত্র। \"divided\" এ জোর মাঝখানে: ডি-ভাই-ডেড, জোরটা \"ভাই\" তে।" },
+        { "en": "Today I'm going to talk about the new booking system.", "bn": "আজ আমি নতুন বুকিং সিস্টেম নিয়ে কথা বলব।" },
+        { "en": "First the problem, then our solution, and finally the results.", "bn": "প্রথমে সমস্যা, তারপর আমাদের সমাধান, আর শেষে ফলাফল।" },
+        { "en": "That's the first part. Now let's move on to the solution.", "bn": "এটা ছিল প্রথম ভাগ। এবার সমাধানের দিকে যাই।", "note": "এক ভাগ থেকে আরেক ভাগে যাওয়ার সেতু। বলার আগে একটু থামো।" },
+        { "en": "Before we finish, let me quickly go over the three main points.", "bn": "শেষ করার আগে, তিনটা মূল কথা আরেকবার ঝটপট বলে নিই।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্ট কোম্পানির পাঁচজনের সামনে অনলাইন মিটিংয়ে তুমি নতুন বুকিং সিস্টেম নিয়ে প্রেজেন্টেশন শুরু করছ।",
+        "otherName": "Chen",
+        "otherRole": "ক্লায়েন্ট কোম্পানির অপারেশনস ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "Okay, everyone's here. Please go ahead whenever you're ready.", "bn": "ঠিক আছে, সবাই চলে এসেছে। আপনি তৈরি হলে শুরু করুন।" },
+          { "who": "you", "en": "Thank you, Chen. Today I'm going to talk about the new booking system. It will take about fifteen minutes.", "bn": "ধন্যবাদ, চেন। আজ আমি নতুন বুকিং সিস্টেম নিয়ে কথা বলব। পনেরো মিনিটের মতো লাগবে।" },
+          { "who": "other", "en": "Sounds good. Will there be time for questions?", "bn": "ভালো। প্রশ্নের জন্য সময় থাকবে তো?" },
+          { "who": "you", "en": "Yes, at the end. I've divided this into three parts. First the problem, then our solution, and finally the results.", "bn": "হ্যাঁ, শেষে। পুরো কথাটা আমি তিন ভাগে ভাগ করেছি। প্রথমে সমস্যা, তারপর আমাদের সমাধান, আর শেষে ফলাফল।" },
+          { "who": "other", "en": "Great. Go ahead.", "bn": "দারুণ। শুরু করুন।" },
+          { "who": "you", "en": "Let's start with the problem. Right now, about thirty percent of your bookings come by phone, and many calls are missed.", "bn": "সমস্যাটা দিয়ে শুরু করি। এখন আপনাদের প্রায় তিরিশ শতাংশ বুকিং আসে ফোনে, আর অনেক কল ধরা হয় না।" },
+          { "who": "other", "en": "Yes, that's our biggest issue.", "bn": "হ্যাঁ, এটাই আমাদের সবচেয়ে বড় সমস্যা।" },
+          { "who": "you", "en": "Exactly. That's the first part. Now let's move on to the solution.", "bn": "ঠিক তাই। এটা ছিল প্রথম ভাগ। এবার সমাধানের দিকে যাই।" }
+        ]
+      },
+      "speak": {
+        "prompt": "পাঁচ মিনিটের একটা ছোট প্রেজেন্টেশন দাও: তোমার করা একটা প্রজেক্ট, তিন ভাগে। শুরুতে মানচিত্র, প্রতিটা ভাগের মাঝে সেতু-বাক্য, শেষে তিনটা মূল কথার সারাংশ। প্রতিটা ভাগে অন্তত একটা উদাহরণ বা সংখ্যা রাখো।",
+        "frame": [
+          "Today I'm going to talk about …",
+          "I've divided this into three parts. First …",
+          "Let's start with …",
+          "That's the first part. Now let's move on to …",
+          "Before we finish, let me quickly go over …"
+        ],
+        "seconds": 300,
+        "sample": "Good morning, everyone. Today I'm going to talk about the new website for Green Leaf Cafe. I've divided this into three parts. First the problem, then our solution, and finally the results. Let's start with the problem. The old site was slow, and people couldn't order from their phones. That's the first part. Now let's move on to the solution. We built a simple new site with online ordering. It works well on any phone, and the staff can change the menu in two minutes. Now, the third part, the results. In the first month, online orders went up by forty percent. Before we finish, let me quickly go over the three main points. The old site lost customers, the new one is fast and simple, and orders are already growing. Thank you."
+      },
+      "mission": "আজকের কাজ নিয়ে কাগজে শুধু তিনটা শব্দ লেখো, তিনটা ভাগের নাম। তারপর জোরে শুধু শুরুটা বলো: \"Today I'm going to talk about… I've divided this into three parts.\" আর তিনটা নাম। এক মিনিটের কাজ।"
+    },
+    {
+      "id": "w12d2",
+      "title": "প্রশ্নোত্তর পর্ব",
+      "titleEn": "Handling questions and answers",
+      "goal": "প্রশ্নোত্তরে প্রশ্নটা মিলিয়ে নিয়ে ছোট আর গোছানো উত্তর দিতে, আর উত্তরটা কাজে লাগল কি না জেনে নিতে পারবে।",
+      "idea": {
+        "title": "প্রতিটা প্রশ্নের জন্য একই ছোট চক্র",
+        "body": [
+          "প্রেজেন্টেশন ভালো হলেও অনেকে প্রশ্নোত্তরকে ভয় পায়, কারণ কী প্রশ্ন আসবে জানা নেই। কিন্তু প্রশ্ন যাই হোক, উত্তরের চক্রটা একই: ধন্যবাদ দাও, প্রশ্নটা নিজের ভাষায় ফিরিয়ে বলো, ছোট উত্তর দাও, তারপর জিজ্ঞেস করো উত্তরটা কাজে লাগল কি না।",
+          "প্রশ্ন ফিরিয়ে বলাটাই আসল চাবি: \"If I understand correctly, you're asking…\"। এতে তিনটা লাভ। তুমি নিশ্চিত হও ঠিক প্রশ্নের উত্তর দিচ্ছ, বাকিরাও প্রশ্নটা পরিষ্কার শুনতে পায়, আর তুমি ভাবার জন্য কয়েক সেকেন্ড পাও। একসাথে দুটো প্রশ্ন এলে বলে দাও, কোনটা আগে ধরছ।",
+          "উত্তর দিতে দিতে খেই হারালে থামো আর ছোট করে শেষ করো: \"So, in short…\", তারপর \"Does that answer your question?\" লম্বা অগোছালো উত্তরের চেয়ে ছোট পরিষ্কার উত্তর ভালো। উত্তর না জানলে দ্বিতীয় সপ্তাহের বাক্যটা তো আছেই: \"Let me check and get back to you.\""
+        ]
+      },
+      "chunks": [
+        { "en": "Thanks for the question.", "bn": "প্রশ্নের জন্য ধন্যবাদ।" },
+        { "en": "Does that answer your question?", "bn": "এতে কি আপনার প্রশ্নের উত্তর পেলেন?", "note": "উত্তরের শেষে এটা বলো। \"No\" শুনলেও সমস্যা নেই, আরেকটু বুঝিয়ে বলো।" },
+        { "en": "If I understand correctly, you're asking about the cost.", "bn": "আমি ঠিক বুঝে থাকলে, আপনি খরচের কথা জানতে চাইছেন।", "note": "প্রশ্নটা ফিরিয়ে বললে ভুল উত্তরের ভয় থাকে না, আর ভাবার সময়ও পাও।" },
+        { "en": "So, in short, it's possible, but it takes more time.", "bn": "তো, সংক্ষেপে বললে, এটা সম্ভব, তবে সময় বেশি লাগবে।" },
+        { "en": "That's a great point. I didn't cover that, so let me explain.", "bn": "খুব ভালো কথা বলেছেন। ওটা আমি বলিনি, তাই বুঝিয়ে বলি।" },
+        { "en": "Let me answer the first part now, and the second one by email.", "bn": "প্রথম অংশের উত্তর এখন দিই, আর দ্বিতীয়টা ইমেইলে।", "note": "একসাথে দুটো প্রশ্ন এলে, বা একটার উত্তর এখনই হাতে না থাকলে।" }
+      ],
+      "dialogue": {
+        "setting": "প্রেজেন্টেশন শেষে প্রশ্নোত্তর পর্ব, ক্লায়েন্ট টিমের মার্কেটিং লিড একসাথে দুটো প্রশ্ন করলেন।",
+        "otherName": "Priya",
+        "otherRole": "ক্লায়েন্ট টিমের মার্কেটিং লিড",
+        "lines": [
+          { "who": "other", "en": "Thanks, that was clear. I have a question about the AI chatbot. What happens when it doesn't know the answer?", "bn": "ধন্যবাদ, বেশ পরিষ্কার ছিল। AI চ্যাটবট নিয়ে একটা প্রশ্ন আছে। উত্তর না জানলে ওটা কী করে?" },
+          { "who": "you", "en": "Thanks for the question. If I understand correctly, you're asking what the chatbot does with a hard question. Is that right?", "bn": "প্রশ্নের জন্য ধন্যবাদ। আমি ঠিক বুঝে থাকলে, কঠিন প্রশ্ন এলে চ্যাটবট কী করে, সেটা জানতে চাইছেন। তাই তো?" },
+          { "who": "other", "en": "Yes. And also, how much will it cost us every month?", "bn": "হ্যাঁ। আর, প্রতি মাসে আমাদের খরচ কত পড়বে?" },
+          { "who": "you", "en": "Two good questions. Let me answer the first part now, and the second one by email, because the cost depends on how many people use it.", "bn": "দুটোই ভালো প্রশ্ন। প্রথম অংশের উত্তর এখন দিই, আর দ্বিতীয়টা ইমেইলে, কারণ খরচ নির্ভর করে কতজন এটা ব্যবহার করে তার ওপর।" },
+          { "who": "other", "en": "That's fine.", "bn": "ঠিক আছে।" },
+          { "who": "you", "en": "When the chatbot isn't sure, it doesn't guess. It sends the question to your team. So, in short, a person handles the hard ones. Does that answer your question?", "bn": "চ্যাটবট নিশ্চিত না হলে আন্দাজে উত্তর দেয় না। প্রশ্নটা আপনাদের টিমের কাছে পাঠিয়ে দেয়। তো, সংক্ষেপে বললে, কঠিন প্রশ্নগুলো একজন মানুষই সামলায়। এতে কি আপনার প্রশ্নের উত্তর পেলেন?" },
+          { "who": "other", "en": "Yes, it does. That makes me feel much better.", "bn": "হ্যাঁ, পেয়েছি। এখন অনেকটা নিশ্চিন্ত লাগছে।" },
+          { "who": "you", "en": "Great. I'll send you the monthly cost by email today.", "bn": "দারুণ। মাসিক খরচের হিসাব আজই ইমেইলে পাঠিয়ে দেব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "পাঁচ মিনিট: নিজেকে তিনটা কঠিন প্রশ্ন করো, আর প্রতিটার উত্তর পুরো চক্র ধরে দাও। প্রশ্নগুলো: \"Why is your price higher?\", \"How long will it take?\", \"What if the AI makes a mistake?\"",
+        "frame": [
+          "Thanks for the question. …",
+          "If I understand correctly, you're asking …",
+          "The short answer is …",
+          "For example, …",
+          "So, in short, …"
+        ],
+        "seconds": 300,
+        "sample": "Thanks for the question. If I understand correctly, you're asking why my price is higher than other offers you got. That's fair. The short answer is that my price includes things that others often leave out. For example, I set up the SEO basics, I test the site on real phones, and I support you for one month after launch. Some cheaper offers only include the design. So, in short, you pay a bit more at the start, but you don't pay again to fix problems later. Does that answer your question? Okay, good. Next question. If I understand correctly, you're asking how long it will take. The short answer is about four weeks."
+      },
+      "mission": "আজকের কোনো ইমেইল বা মেসেজ থেকে একটা প্রশ্ন বেছে নাও। জোরে উত্তর দাও পুরো চক্রে: \"Thanks for the question.\", প্রশ্নটা ফিরিয়ে বলা, ছোট উত্তর, তারপর \"Does that answer your question?\"। এক মিনিটের কাজ।"
+    },
+    {
+      "id": "w12d3",
+      "title": "আড্ডা চালিয়ে যাওয়া",
+      "titleEn": "Keeping a casual chat going",
+      "goal": "মিটিংয়ের আগে-পরে বা অনলাইন আড্ডায় পাল্টা প্রশ্ন করে, আগ্রহ দেখিয়ে আর দরকারে বিষয় বদলে কথা অনেকক্ষণ চালিয়ে যেতে পারবে।",
+      "idea": {
+        "title": "আড্ডা চলে প্রশ্নে, লম্বা উত্তরে না",
+        "body": [
+          "কাজের কথা আমরা পারি, কিন্তু \"How was your weekend?\" শুনলেই আটকে যাই। \"Good.\" বলি, তারপর নীরবতা। আসলে আড্ডায় কেউ বক্তৃতা চায় না। আড্ডা চলে একটা সহজ নিয়মে: ছোট উত্তর দাও, একটা ছোট তথ্য যোগ করো, তারপর পাল্টা প্রশ্ন।",
+          "যেমন: \"Not bad, thanks. I spent the weekend with my family. How about you?\" অন্যজন কিছু বললে তার কথা থেকে একটা শব্দ ধরে প্রশ্ন করো: \"Oh really? How was it?\", \"What did you like most about it?\" মানুষ নিজের কথা বলতে ভালোবাসে। তুমি শুধু দরজাটা খুলে দিচ্ছ, আর এতে তোমাকে কম বলতে হয়।",
+          "কথা থেমে গেলে নতুন বিষয় আনো \"By the way…\" দিয়ে, বা তার কথার সাথে নিজের কিছু মিলিয়ে: \"That reminds me of…\"। হাতে তিনটা সহজ বিষয় তৈরি রাখো: আবহাওয়া, খাবার আর ছুটি। বাংলাদেশের খাবার, বৃষ্টি আর উৎসব নিয়ে বিদেশিরা সত্যিই জানতে চায়।"
+        ]
+      },
+      "chunks": [
+        { "en": "Oh really? How was it?", "bn": "তাই নাকি? কেমন লাগল?", "note": "গলায় সত্যিকারের আগ্রহ রাখো। \"really\" তে গলা একটু ওপরে ওঠে।" },
+        { "en": "What did you like most about it?", "bn": "সবচেয়ে ভালো লেগেছে কোন জিনিসটা?" },
+        { "en": "By the way, how's the new office?", "bn": "ভালো কথা, নতুন অফিস কেমন চলছে?", "note": "নতুন বিষয়ে যাওয়ার সবচেয়ে সহজ দরজা।" },
+        { "en": "That sounds amazing. I'd love to go there one day.", "bn": "দারুণ শোনাচ্ছে। একদিন ওখানে যাওয়ার খুব ইচ্ছা।" },
+        { "en": "Not bad, thanks. I spent the weekend with my family. How about you?", "bn": "ভালোই, ধন্যবাদ। ছুটির দিনগুলো পরিবারের সাথে কাটালাম। আপনার কেমন কাটল?", "note": "ছোট উত্তর, একটা তথ্য, তারপর পাল্টা প্রশ্ন। আড্ডার পুরো নিয়ম এই এক লাইনে।" },
+        { "en": "That reminds me of my trip to Cox's Bazar. The beach there is huge.", "bn": "এটা শুনে কক্সবাজারে আমার বেড়ানোর কথা মনে পড়ল। ওখানকার সৈকতটা বিশাল।" }
+      ],
+      "dialogue": {
+        "setting": "সাপ্তাহিক কলের শুরুতে কাজের কথার আগে পুরনো ক্লায়েন্টের সাথে কয়েক মিনিট হালকা আড্ডা।",
+        "otherName": "Sarah",
+        "otherRole": "অনেক দিনের ক্লায়েন্ট",
+        "lines": [
+          { "who": "other", "en": "Hi! How was your weekend?", "bn": "হাই। ছুটির দিনগুলো কেমন কাটল?" },
+          { "who": "you", "en": "Not bad, thanks. I spent the weekend with my family. How about you?", "bn": "ভালোই, ধন্যবাদ। পরিবারের সাথে কাটালাম। আপনার কেমন কাটল?" },
+          { "who": "other", "en": "Lovely, thanks. We drove to the coast on Saturday. The weather was perfect.", "bn": "খুব সুন্দর, ধন্যবাদ। শনিবার গাড়ি নিয়ে সমুদ্রের ধারে গিয়েছিলাম। আবহাওয়া একদম চমৎকার ছিল।" },
+          { "who": "you", "en": "Oh really? How was it? What did you like most about it?", "bn": "তাই নাকি? কেমন লাগল? সবচেয়ে ভালো লেগেছে কোন জিনিসটা?" },
+          { "who": "other", "en": "Honestly, just walking on the beach. It was so quiet.", "bn": "সত্যি বলতে, শুধু সৈকতে হাঁটা। এত শান্ত ছিল।" },
+          { "who": "you", "en": "That reminds me of my trip to Cox's Bazar. The beach there is huge. You can walk for hours.", "bn": "এটা শুনে কক্সবাজারে আমার বেড়ানোর কথা মনে পড়ল। ওখানকার সৈকতটা বিশাল। ঘণ্টার পর ঘণ্টা হাঁটা যায়।" },
+          { "who": "other", "en": "I've heard of it. I'd love to visit Bangladesh one day.", "bn": "নাম শুনেছি। একদিন বাংলাদেশে যাওয়ার খুব ইচ্ছা।" },
+          { "who": "you", "en": "You'd love the food, I promise. By the way, how's the new office?", "bn": "খাবারটা আপনার খুব ভালো লাগবে, কথা দিচ্ছি। ভালো কথা, নতুন অফিস কেমন চলছে?" }
+        ]
+      },
+      "speak": {
+        "prompt": "পাঁচ মিনিট ধরে একটা আড্ডায় তোমার অংশটা বলো। কেউ জিজ্ঞেস করেছে \"How was your weekend?\" উত্তর দাও, ছোট একটা গল্প বলো, পাল্টা প্রশ্ন করো, \"That reminds me of…\" দিয়ে আরেকটা গল্পে যাও, তারপর \"By the way…\" দিয়ে নতুন বিষয়।",
+        "frame": [
+          "Not bad, thanks. On Saturday, I …",
+          "The best part was …",
+          "That reminds me of …",
+          "How about you? Did you …",
+          "By the way, …"
+        ],
+        "seconds": 300,
+        "sample": "Not bad, thanks. On Saturday, I went to a big park near our home in Dhaka with my family. It was very hot, but nobody cared. The best part was the street food outside the park. We had fuchka. It's a small crispy snack with spicy, sour water inside. My little nephew ate ten of them. That reminds me of my trip to Cox's Bazar a few years ago. I ate so much fresh fish there that I couldn't move. How about you? Did you do anything fun? Oh really? How was it? What did you like most about it? That sounds amazing. I'd love to go there one day. By the way, how's the new office?"
+      },
+      "mission": "আজ যেকোনো একজনের সাথে কথা বলার সময়, বাংলায় হলেও, তার কথা থেকে তিনটা পাল্টা প্রশ্ন করো। রাতে সেই প্রশ্নগুলো English এ নিজেকে বলো, যেমন \"Oh really? How was it?\""
+    },
+    {
+      "id": "w12d4",
+      "title": "হাসি-ঠাট্টা আর সম্পর্ক গড়া",
+      "titleEn": "Humor, warmth and rapport",
+      "goal": "নিজেকে নিয়ে হালকা মজা, সত্যিকারের প্রশংসা আর মনে রাখা ছোট বিবরণ দিয়ে ক্লায়েন্টের সাথে উষ্ণ সম্পর্ক গড়তে পারবে।",
+      "idea": {
+        "title": "মানুষ মনে রাখে তুমি তাকে কেমন অনুভব করিয়েছ",
+        "body": [
+          "অনেক ক্লায়েন্ট বছরের পর বছর একই ডেভেলপারের সাথে কাজ করে, সবচেয়ে সস্তা বা সবচেয়ে সেরা বলে না, তার সাথে কাজ করতে ভালো লাগে বলে। এই উষ্ণতা তৈরি হয় ছোট ছোট জিনিসে: আগের কলের একটা কথা মনে রাখা, একটা সত্যি প্রশংসা, একটু হাসি।",
+          "মজা করার নিরাপদ নিয়ম: শুধু নিজেকে নিয়ে মজা করো, অন্যকে নিয়ে না। \"I'm great with code, but my cooking is a disaster.\" ধর্ম, রাজনীতি, চেহারা বা কোনো দেশ নিয়ে কখনো না। আর ভুল English এর ভয়ে হাসতে ভুলো না। একসাথে হাসলে ভাষার ছোট ভুল কেউ খেয়ালই করে না।",
+          "প্রতিটা কলের পরে নোটে একটা ব্যক্তিগত বিবরণ লিখে রাখো: মেয়ের পরীক্ষা, নতুন অফিস, প্রোডাক্ট লঞ্চ। পরের কলে প্রথমেই জিজ্ঞেস করো \"How did the launch go?\" কলের মাঝখানে কথা খুঁজে না পেলেও এই নোটটাই তোমার পরের বাক্য।"
+        ]
+      },
+      "chunks": [
+        { "en": "Haha, same here.", "bn": "হাহা, আমারও একই অবস্থা।", "note": "অন্যজন নিজেকে নিয়ে মজা করলে এটা বলো। হাসিটা আসল হলেই যথেষ্ট।" },
+        { "en": "I really appreciate that.", "bn": "এটা শুনে সত্যিই ভালো লাগল।", "note": "প্রশংসা পেলে \"No, no\" বলে ফিরিয়ে দিও না। এটা বলে হাসিমুখে নাও।" },
+        { "en": "How did the launch go?", "bn": "লঞ্চটা কেমন হলো?" },
+        { "en": "Your team did a great job with the new photos.", "bn": "নতুন ছবিগুলো আপনাদের টিম দারুণ করেছে।", "note": "নির্দিষ্ট করে প্রশংসা করো। কোন জিনিসটা ভালো লাগল সেটা বললে কথাটা অনেক বেশি আন্তরিক শোনায়।" },
+        { "en": "I'm great with code, but my cooking is a disaster.", "bn": "কোডে আমি ভালো, কিন্তু রান্নায় একদম যা-তা।" },
+        { "en": "Last time you mentioned your daughter's exams. How did they go?", "bn": "গতবার আপনার মেয়ের পরীক্ষার কথা বলেছিলেন। কেমন হলো?" }
+      ],
+      "dialogue": {
+        "setting": "দুই সপ্তাহ পর পুরনো ক্লায়েন্টের সাথে কল, গতবার সে বলেছিল তাদের নতুন প্রোডাক্ট লঞ্চ হবে।",
+        "otherName": "David",
+        "otherRole": "স্কিনকেয়ার ব্র্যান্ডের মালিক",
+        "lines": [
+          { "who": "you", "en": "Hi David, good to see you. How did the launch go?", "bn": "হাই ডেভিড, দেখে ভালো লাগছে। লঞ্চটা কেমন হলো?" },
+          { "who": "other", "en": "Really well, thanks for asking. We sold out in three days.", "bn": "খুব ভালো, জিজ্ঞেস করার জন্য ধন্যবাদ। তিন দিনেই সব বিক্রি হয়ে গেছে।" },
+          { "who": "you", "en": "That's amazing, congratulations. Your team did a great job with the new photos.", "bn": "অসাধারণ, অভিনন্দন। নতুন ছবিগুলো আপনাদের টিম দারুণ করেছে।" },
+          { "who": "other", "en": "Thanks. And your landing page helped a lot. People loved it.", "bn": "ধন্যবাদ। আর আপনার ল্যান্ডিং পেজটা অনেক কাজে দিয়েছে। মানুষ খুব পছন্দ করেছে।" },
+          { "who": "you", "en": "I really appreciate that. It was a fun project.", "bn": "এটা শুনে সত্যিই ভালো লাগল। কাজটা করে মজা পেয়েছি।" },
+          { "who": "other", "en": "Honestly, I barely slept that week. I lived on coffee and pizza.", "bn": "সত্যি বলতে, ওই সপ্তাহে প্রায় ঘুমাইনি। কফি আর পিৎজা খেয়েই কেটেছে।" },
+          { "who": "you", "en": "Haha, same here. I'm great with code, but my cooking is a disaster.", "bn": "হাহা, আমারও একই অবস্থা। কোডে আমি ভালো, কিন্তু রান্নায় একদম যা-তা।" },
+          { "who": "other", "en": "Ha, then we're a good team. Okay, let's talk about the next step.", "bn": "হা হা, তাহলে তো আমরা ভালো টিম। আচ্ছা, এবার পরের ধাপ নিয়ে কথা বলি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "পাঁচ মিনিট: একজন পুরনো ক্লায়েন্টের সাথে কলের শুরুটা বলো। আগের কলের একটা বিবরণ নিয়ে প্রশ্ন করো, একটা নির্দিষ্ট প্রশংসা করো, নিজেকে নিয়ে একটা হালকা মজা করো, তারপর আস্তে আস্তে কাজের কথায় এসো।",
+        "frame": [
+          "Hi Maria, good to see you again. How did …",
+          "Last time you mentioned …",
+          "Your team did a great job with …",
+          "Honestly, I …",
+          "Okay, shall we look at …"
+        ],
+        "seconds": 300,
+        "sample": "Hi Maria, good to see you again. How did the launch go? Last time you mentioned you were worried about the first week. Wow, two hundred orders. Congratulations, that's a great start. Your team did a great job with the new photos, by the way. They look really professional. Thank you, I really appreciate that. Honestly, I was nervous too. I checked the site at two in the morning, just to be sure. My family says I love my laptop more than them. Haha, same here, we both need more sleep. Okay, shall we look at the numbers from the first week? I have a few ideas to make the checkout even faster."
+      },
+      "mission": "তিনজন ক্লায়েন্ট বা সহকর্মীর নাম লেখো, প্রতিটার পাশে তাদের জীবনের একটা ছোট বিবরণ যা তুমি জানো। পরের কলে প্রথম প্রশ্নটা হবে সেটা নিয়ে, যেমন \"How did the launch go?\""
+    },
+    {
+      "id": "w12d5",
+      "title": "যেকোনো বিষয়ে ১০ মিনিট",
+      "titleEn": "Ten minutes on any topic",
+      "goal": "যেকোনো বিষয় পেলে তিনটা কাঠামোর একটা বেছে নিয়ে টানা দশ মিনিট কথা বলতে পারবে, না থেমে, না হারিয়ে।",
+      "idea": {
+        "title": "দশ মিনিট মানে তিনটা কাঠামো আর কয়েকটা সেতু",
+        "body": [
+          "দশ মিনিট শুনতে বিশাল, কিন্তু আসলে এটা তিনটা তিন মিনিটের কথা, মাঝে দুটো সেতু। বিষয় পেলে আগে একটা কাঠামো বেছে নাও। এক, অতীত-বর্তমান-ভবিষ্যৎ: আগে কেমন ছিল, এখন কেমন, সামনে কী হবে। দুই, সমস্যা-কারণ-সমাধান: কী সমস্যা, কেন হয়, কী করা যায়। তিন, তিনটা পয়েন্ট, প্রতিটার সাথে একটা উদাহরণ।",
+          "প্রায় সব বিষয় এই তিনের একটায় বসে যায়। ঢাকার ট্রাফিক? সমস্যা-কারণ-সমাধান। AI? অতীত-বর্তমান-ভবিষ্যৎ। তোমার কাজ? তিনটা পয়েন্ট। প্রতিটা ভাগ ভরাও আগের সপ্তাহগুলোর জিনিস দিয়ে: গল্প, উদাহরণ, সংখ্যা, তুলনা। একটা ভাগ শেষ হলে জোরে সেতু-বাক্য বলো: \"So that was the past. Now, what about today?\"",
+          "মাঝপথে মাথা ফাঁকা হলে এই তিনটার যেকোনো একটা করো। এক, যা বললে তা এক বাক্যে বলো: \"So what I'm saying is…\"। দুই, নিজের জীবন থেকে একটা উদাহরণ দাও: \"Let me give you a real example from my own life.\" তিন, সোজা পরের ভাগে চলে যাও। ধীরে বলা চলবে, থেমে চুপ হয়ে যাওয়া না। নীরবতার চেয়ে সারাংশ সবসময় ভালো।"
+        ]
+      },
+      "chunks": [
+        { "en": "The second point is even more important.", "bn": "দ্বিতীয় পয়েন্টটা আরও বেশি গুরুত্বপূর্ণ।", "note": "তিন পয়েন্টের কাঠামোয় এক পয়েন্ট থেকে আরেকটায় যাওয়ার সেতু।" },
+        { "en": "So that was the past. Now, what about today?", "bn": "তো, এই ছিল অতীত। এবার, আজকের অবস্থা কী?", "note": "অতীত থেকে বর্তমানে যাওয়ার সেতু। \"Now\" বলার আগে একটু থামো।" },
+        { "en": "Now let's look at what we can do about it.", "bn": "এবার দেখি, এটা নিয়ে আমরা কী করতে পারি।", "note": "সমস্যা আর কারণ বলার পরে সমাধানে যাওয়ার সেতু।" },
+        { "en": "Let me give you a real example from my own life.", "bn": "আমার নিজের জীবন থেকে একটা সত্যি উদাহরণ দিই।" },
+        { "en": "So what I'm saying is that small steps make a big difference.", "bn": "তো, আমি যা বলতে চাইছি, ছোট ছোট পদক্ষেপই বড় পার্থক্য গড়ে।", "note": "মাথা ফাঁকা হলে \"So what I'm saying is\" দিয়ে আগের কথার সারাংশ বলো, তারপর এগোও।" },
+        { "en": "If I look ahead five years, I think things will be very different.", "bn": "পাঁচ বছর সামনে তাকালে মনে হয়, সবকিছু অনেক আলাদা হবে।" }
+      ],
+      "dialogue": {
+        "setting": "একটা অনলাইন ফ্রিল্যান্সার কমিউনিটির লাইভ সেশনে হোস্ট তোমাকে AI আর ছোট ব্যবসা নিয়ে দশ মিনিট বলতে বলেছেন।",
+        "otherName": "Maria",
+        "otherRole": "লাইভ সেশনের হোস্ট",
+        "lines": [
+          { "who": "other", "en": "Our next speaker builds AI tools for small businesses. The next ten minutes are yours.", "bn": "আমাদের পরের বক্তা ছোট ব্যবসার জন্য AI টুল বানান। পরের দশ মিনিট আপনার।" },
+          { "who": "you", "en": "Thank you, Maria. I'll talk about AI in three parts. The past, today, and the future. Five years ago, most small businesses didn't use AI at all.", "bn": "ধন্যবাদ, মারিয়া। AI নিয়ে তিন ভাগে বলব: অতীত, আজ আর ভবিষ্যৎ। পাঁচ বছর আগে বেশিরভাগ ছোট ব্যবসা AI একদমই ব্যবহার করত না।" },
+          { "who": "other", "en": "Sorry to jump in. Were you using AI back then?", "bn": "মাঝখানে ঢুকে পড়লাম, দুঃখিত। আপনি কি তখন AI ব্যবহার করতেন?" },
+          { "who": "you", "en": "Not really. Let me give you a real example from my own work. I used to write every product description by hand.", "bn": "আসলে না। আমার নিজের কাজ থেকে একটা সত্যি উদাহরণ দিই। আগে প্রতিটা প্রোডাক্টের বর্ণনা আমি হাতে লিখতাম।" },
+          { "who": "other", "en": "That sounds slow. And now?", "bn": "সে তো অনেক সময়ের কাজ। আর এখন?" },
+          { "who": "you", "en": "So that was the past. Now, what about today? Today, an AI tool writes the first draft, and I check and fix it.", "bn": "তো, এই ছিল অতীত। এবার, আজকের অবস্থা কী? এখন একটা AI টুল প্রথম খসড়াটা লেখে, আর আমি সেটা দেখে ঠিক করি।" },
+          { "who": "other", "en": "Interesting. Please go on.", "bn": "মজার ব্যাপার। বলতে থাকুন।" },
+          { "who": "you", "en": "So what I'm saying is that AI saves time, but people still check the work. Now, if I look ahead five years, I think things will be very different.", "bn": "তো, আমি যা বলতে চাইছি, AI সময় বাঁচায়, কিন্তু কাজটা এখনো মানুষই যাচাই করে। এবার পাঁচ বছর সামনে তাকালে মনে হয়, সবকিছু অনেক আলাদা হবে।" }
+        ]
+      },
+      "speak": {
+        "prompt": "দশ মিনিট, টাইমার চালিয়ে। বিষয়: \"How the internet changed work in Bangladesh\"। অতীত-বর্তমান-ভবিষ্যৎ কাঠামো নাও, প্রতিটা ভাগে একটা গল্প বা উদাহরণ দাও, আর ভাগের মাঝে সেতু-বাক্য বলো। আটকে গেলে আগের কথার সারাংশ বলো, তারপর এগোও।",
+        "frame": [
+          "I'd like to talk about this in three parts. Let's start with the past. …",
+          "Let me give you a real example from my own life. …",
+          "So that was the past. Now, what about today? …",
+          "If I look ahead five years, …",
+          "So what I'm saying is …"
+        ],
+        "seconds": 600,
+        "sample": "I'd like to talk about how the internet changed work in Bangladesh, in three parts. Let's start with the past. Fifteen years ago, most people here worked in offices, shops, or factories. Working for a client in another country sounded like a dream. Let me give you a real example from my own life. My first internet connection was so slow that one short video took an hour to load. So that was the past. Now, what about today? Today, thousands of people in Bangladesh work online for clients all over the world. I'm one of them. I build websites and AI tools from my home. If I look ahead five years, I think things will be very different again. AI will do many simple tasks, so we'll all need new skills. So what I'm saying is that the internet opened the door, and now we have to keep learning."
+      },
+      "mission": "কাগজে তিনটা বিষয় লেখো, যেমন \"rain\", \"my phone\", \"Dhaka food\"। প্রতিটার পাশে লেখো কোন কাঠামো মানায়: অতীত-বর্তমান-ভবিষ্যৎ, সমস্যা-কারণ-সমাধান, নাকি তিন পয়েন্ট। তারপর একটা নিয়ে দুই মিনিট বলো।"
+    },
+    {
+      "id": "w12d6",
+      "title": "সারা জীবনের অভ্যাস",
+      "titleEn": "Your lifelong speaking habit",
+      "goal": "নিজের অগ্রগতি নিয়ে English এ সহজে কথা বলতে পারবে, আর কোর্সের পরেও তিনটা অভ্যাস দিয়ে প্রতিদিন বলা চালিয়ে যাবে।",
+      "idea": {
+        "title": "কোর্স শেষ, অভ্যাস শুরু",
+        "body": [
+          "বারো সপ্তাহ আগে এক মিনিট বলতেই আটকে যেতে। এখন তুমি টানা কয়েক মিনিট বলতে পারো, রাগী ক্লায়েন্ট সামলাতে পারো, প্রেজেন্টেশন দিতে পারো। এটা স্মৃতিশক্তির জোরে হয়নি, প্রতিদিন একটু একটু মুখে বলার জোরে হয়েছে। মানে সবচেয়ে কঠিন কাজটা, রোজ বলার অভ্যাস গড়া, তুমি করে ফেলেছ। আর মনে রেখো, তোমার মেমোরি দুর্বল ছিল না, শুধু ঠিক পদ্ধতিটা পাওনি।",
+          "সৎ কথা হলো, এখানে থেমে গেলে ছয় মাসে অনেকটায় আবার মরিচা ধরবে। আর তিনটা অভ্যাস রাখলে বাড়তেই থাকবে। এক, প্রতিদিন পাঁচ মিনিট নিজের সাথে English এ কথা, হাঁটার বা রান্নার সময়। দুই, সপ্তাহে একবার AI এর সাথে বিশ মিনিটের ভয়েস কথা। তিন, প্রতিটা মিটিংয়ের পরে ইশ্ খাতায় লেখো, কী বলতে চেয়েছিলে কিন্তু পারোনি।",
+          "ঘণ্টার পর ঘণ্টা সহজে বলার ক্ষমতা কোনো এক দিনে আসে না, আসে চুপচাপ, মাসের পর মাস। কোনো দিন বাদ পড়লে নিজেকে দোষ দিও না, পরের দিন আবার শুরু করো। কলের মাঝে মাথা ফাঁকা হলেও এখন তুমি জানো কী করতে হয়: সময় নেওয়ার একটা বাক্য, ছোট সারাংশ, তারপর আবার শুরু। একদিন কোনো মিটিং শেষে খেয়াল করবে, পুরো কলে একবারও ভয় লাগেনি। সেই দিনটা আসবে, যদি বলা না থামাও।"
+        ]
+      },
+      "chunks": [
+        { "en": "I'm still learning, but I'm getting better.", "bn": "এখনো শিখছি, তবে দিন দিন ভালো হচ্ছে।" },
+        { "en": "I practice speaking for a few minutes every day.", "bn": "প্রতিদিন কয়েক মিনিট বলার অনুশীলন করি।" },
+        { "en": "Every week, I have a practice conversation with an AI.", "bn": "প্রতি সপ্তাহে একটা AI এর সাথে অনুশীলনের জন্য কথা বলি।" },
+        { "en": "My English is much better than it was three months ago.", "bn": "তিন মাস আগের চেয়ে আমার English এখন অনেক ভালো।" },
+        { "en": "After every meeting, I write down what I wanted to say.", "bn": "প্রতিটা মিটিংয়ের পরে লিখে রাখি, কী বলতে চেয়েছিলাম।", "note": "এটাই তোমার ইশ্ খাতা। মিটিংয়ে যা মুখে আসেনি, সেটাই কাল তোমার নতুন বাক্য।" },
+        { "en": "A few months ago, I was afraid of calls. Now I actually enjoy them.", "bn": "কয়েক মাস আগেও কলে ভয় পেতাম। এখন সত্যি বলতে উপভোগ করি।", "note": "\"actually\" এখানে মানে \"অবাক হলেও সত্যি\"।" }
+      ],
+      "dialogue": {
+        "setting": "কলের শেষে পুরনো এক ক্লায়েন্ট খেয়াল করল তোমার English আগের চেয়ে অনেক সহজ, জানতে চাইল কীভাবে।",
+        "otherName": "Emma",
+        "otherRole": "পুরনো ক্লায়েন্ট",
+        "lines": [
+          { "who": "other", "en": "Can I say something? You sound really confident on calls these days.", "bn": "একটা কথা বলি? আজকাল কলে আপনাকে খুব আত্মবিশ্বাসী শোনায়।" },
+          { "who": "you", "en": "Thank you, I really appreciate that. I'm still learning, but I'm getting better.", "bn": "ধন্যবাদ, শুনে সত্যিই ভালো লাগল। এখনো শিখছি, তবে দিন দিন ভালো হচ্ছে।" },
+          { "who": "other", "en": "What changed? Did you take a course?", "bn": "কী বদলাল? কোনো কোর্স করেছেন?" },
+          { "who": "you", "en": "Yes, a twelve-week speaking course. And now I practice speaking for a few minutes every day.", "bn": "হ্যাঁ, বারো সপ্তাহের একটা স্পিকিং কোর্স। আর এখন প্রতিদিন কয়েক মিনিট বলার অনুশীলন করি।" },
+          { "who": "other", "en": "Every day? Even when you're busy?", "bn": "প্রতিদিন? ব্যস্ত থাকলেও?" },
+          { "who": "you", "en": "Even then. I talk to myself while I walk. And every week, I have a practice conversation with an AI.", "bn": "তখনো। হাঁটার সময় নিজের সাথে কথা বলি। আর প্রতি সপ্তাহে একটা AI এর সাথে অনুশীলনের জন্য কথা বলি।" },
+          { "who": "other", "en": "That's smart. Does it really help?", "bn": "বুদ্ধিমানের কাজ। সত্যিই কাজে দেয়?" },
+          { "who": "you", "en": "A lot. A few months ago, I was afraid of calls. Now I actually enjoy them, like this one.", "bn": "অনেক। কয়েক মাস আগেও কলে ভয় পেতাম। এখন সত্যি বলতে উপভোগ করি, যেমন এই কলটা।" }
+        ]
+      },
+      "speak": {
+        "prompt": "পাঁচ মিনিট বলো: এই বারো সপ্তাহে তোমার কী বদলাল, কোথায় এখনো কঠিন লাগে, আর সামনের ছয় মাস কীভাবে অনুশীলন চালাবে। রেকর্ডটা রেখে দিও, ছয় মাস পরে আবার শুনবে।",
+        "frame": [
+          "Three months ago, I …",
+          "Now I can …",
+          "The hardest part is still …",
+          "From now on, every day I'll …",
+          "My goal for the next six months is …"
+        ],
+        "seconds": 300,
+        "sample": "Three months ago, I was afraid of speaking English. In meetings, I said yes to everything, even when I didn't understand. Now I can run a full client call, and I can talk about my work for ten minutes without stopping. I'm still learning, but I'm getting better. The hardest part is still fast speakers and new accents. Sometimes I still freeze for a second, but now I know what to say when that happens. From now on, every day I'll talk to myself in English for five minutes, usually while I walk. Every week, I'll have a practice conversation with an AI. And after every meeting, I'll write down what I wanted to say. My goal for the next six months is to lead a one-hour meeting with a new client and enjoy it."
+      },
+      "mission": "আজই তিনটা অভ্যাসের সময় ঠিক করো: রোজ কখন নিজের সাথে কথা বলবে, সপ্তাহের কোন দিন AI এর সাথে কথা বলবে, আর ইশ্ খাতা কোথায় থাকবে। ফোনে তিনটা রিমাইন্ডার সেট করে ফেলো।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w12cp",
+    "title": "সপ্তাহ ১২ চেকপয়েন্ট",
+    "intro": "এই শেষ সপ্তাহে তুমি লম্বা সময় বলার সব টুকরো জোড়া দিয়েছ: প্রেজেন্টেশন, প্রশ্নোত্তর, আড্ডা, উষ্ণ সম্পর্ক, আর যেকোনো বিষয়ে দশ মিনিট। এখন নতুন বাক্য শেখার চেয়েও বেশি দরকার রোজ একটু বলা।",
+    "selfCheck": [
+      "আমি এখন প্রেজেন্টেশন তিন ভাগের মানচিত্র দিয়ে শুরু করে, সেতু-বাক্য দিয়ে এগিয়ে, গুছিয়ে শেষ করতে পারি।",
+      "আমি এখন প্রশ্নোত্তরে প্রশ্নটা মিলিয়ে নিয়ে ছোট আর পরিষ্কার উত্তর দিতে পারি।",
+      "আমি এখন পাল্টা প্রশ্ন করে আর বিষয় বদলে হালকা আড্ডা অনেকক্ষণ চালাতে পারি।",
+      "আমি এখন একটা কাঠামো বেছে নিয়ে যেকোনো বিষয়ে দশ মিনিট টানা বলতে পারি।",
+      "আমি এখন জানি কোর্সের পরে প্রতিদিন, প্রতি সপ্তাহে আর প্রতিটা মিটিংয়ের পরে কী করব।"
+    ],
+    "talk": {
+      "prompt": "দশ মিনিট, টাইমার চালিয়ে: \"My work, my country, and the future of my field\"। তিন পয়েন্টের কাঠামো নাও, প্রতিটা পয়েন্টে গল্প আর উদাহরণ দাও, পয়েন্টের মাঝে সেতু-বাক্য বলো। এটা কোর্সের শেষ বড় কথা, রেকর্ড করে রেখে দিও।",
+      "frame": [
+        "Today I'd like to talk about three things. …",
+        "Let's start with my work. …",
+        "Let me give you a real example. …",
+        "That brings me to my second point, my country. …",
+        "Now, what about the future? If I look ahead, …",
+        "So what I'm saying is …"
+      ],
+      "seconds": 600
+    },
+    "roleplay": {
+      "title": "প্রেজেন্টেশন, প্রশ্ন, তারপর আড্ডা",
+      "scenario": "এমা যুক্তরাজ্যে একটা ছোট মার্কেটিং এজেন্সি চালায়। তুমি তাকে দেখাবে AI টুল কীভাবে তার টিমের সময় বাঁচাতে পারে। আগে তোমার ছোট প্রেজেন্টেশন, তারপর তার প্রশ্ন, শেষে কাজের বাইরে হালকা আড্ডা। যতক্ষণ পারো কথা চালিয়ে যাও।",
+      "prompt": "Let's do a speaking practice. You are Emma, the owner of a small marketing agency in the UK. I am a developer from Bangladesh, and I'm on a video call to show you how AI tools could save your team time. First, let me give a short presentation, and just listen until I finish. Then ask me two or three questions about cost, mistakes, and time. After that, move into casual chat. Ask about my weekend, food in Bangladesh, or my plans, and share small stories of your own. Keep the conversation going and give me space to talk for a long time. Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for my answer. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Start now by saying hello and asking me to begin."
+    }
+  }
+}

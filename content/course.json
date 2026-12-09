@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "phases": [
+    { "id": 1, "title": "মুখ খোলা", "summary": "ভয় ভাঙা, থেমে না যাওয়া, পরিষ্কার করে বলা" },
+    { "id": 2, "title": "কাজের English", "summary": "মিটিং, প্রজেক্ট, সমস্যা আর টাকার আলোচনা" },
+    { "id": 3, "title": "গভীরে যাওয়া", "summary": "বুঝিয়ে বলা, রাজি করানো, গল্প বলা" },
+    { "id": 4, "title": "যেখানে খুশি, যতক্ষণ খুশি", "summary": "কঠিন পরিস্থিতি আর লম্বা সময় ধরে কথা বলা" }
+  ],
+  "weeks": [
+    {
+      "week": 1, "phase": 1, "title": "নিজের কথা বলা", "titleEn": "Talking about yourself",
+      "summary": "নিজের পরিচয়, কাজ আর প্রতিদিনের কথা সহজ বাক্যে বলা।",
+      "lessons": [
+        { "id": "w01d1", "title": "নিজের পরিচয়", "titleEn": "Introducing yourself" },
+        { "id": "w01d2", "title": "আমি কী কাজ করি", "titleEn": "Describing what you do" },
+        { "id": "w01d3", "title": "আমার একটা দিন", "titleEn": "Talking about your day" },
+        { "id": "w01d4", "title": "গতকাল কী করলাম", "titleEn": "Talking about what you did" },
+        { "id": "w01d5", "title": "সামনে কী করব", "titleEn": "Talking about your plans" },
+        { "id": "w01d6", "title": "পছন্দ-অপছন্দ আর কারণ", "titleEn": "Likes, dislikes and reasons" }
+      ],
+      "checkpoint": { "id": "w01cp", "title": "সপ্তাহ ১ চেকপয়েন্ট" }
+    },
+    {
+      "week": 2, "phase": 1, "title": "থেমে না যাওয়া", "titleEn": "Never getting stuck",
+      "summary": "কথা আটকে গেলে যে বাক্যগুলো তোমাকে বাঁচাবে।",
+      "lessons": [
+        { "id": "w02d1", "title": "ভাবার সময় নেওয়া", "titleEn": "Buying time to think" },
+        { "id": "w02d2", "title": "আবার বলতে বলা", "titleEn": "Asking someone to repeat" },
+        { "id": "w02d3", "title": "ঠিক বুঝেছি কি না মিলিয়ে নেওয়া", "titleEn": "Checking you understood" },
+        { "id": "w02d4", "title": "শব্দ মনে না পড়লে", "titleEn": "When you can't find the word" },
+        { "id": "w02d5", "title": "\"জানি না\" সুন্দর করে বলা", "titleEn": "Saying \"I don't know\" professionally" },
+        { "id": "w02d6", "title": "ভুল হলে ঠিক করে এগিয়ে যাওয়া", "titleEn": "Correcting yourself and moving on" }
+      ],
+      "checkpoint": { "id": "w02cp", "title": "সপ্তাহ ২ চেকপয়েন্ট" }
+    },
+    {
+      "week": 3, "phase": 1, "title": "পরিষ্কার করে বলা", "titleEn": "Speaking clearly",
+      "summary": "ধীরে, থেমে থেমে, জোর দিয়ে বলা আর কঠিন ধ্বনিগুলো ঠিক করা।",
+      "lessons": [
+        { "id": "w03d1", "title": "ধীরে বলা আর থামা", "titleEn": "Slowing down and pausing" },
+        { "id": "w03d2", "title": "দরকারি শব্দে জোর দেওয়া", "titleEn": "Stressing the key words" },
+        { "id": "w03d3", "title": "কঠিন ধ্বনি ১: F, V, W", "titleEn": "Tricky sounds 1: F, V, W" },
+        { "id": "w03d4", "title": "কঠিন ধ্বনি ২: Z, SH, TH", "titleEn": "Tricky sounds 2: Z, SH, TH" },
+        { "id": "w03d5", "title": "সংখ্যা, তারিখ, সময়, টাকা", "titleEn": "Numbers, dates, times and money" },
+        { "id": "w03d6", "title": "ইমেইল, লিংক আর বানান বলা", "titleEn": "Spelling out emails, links and names" }
+      ],
+      "checkpoint": { "id": "w03cp", "title": "সপ্তাহ ৩ চেকপয়েন্ট" }
+    },
+    {
+      "week": 4, "phase": 2, "title": "মিটিং চালানো", "titleEn": "Running a meeting",
+      "summary": "মিটিং শুরু থেকে শেষ পর্যন্ত প্রতিটা ধাপের কথা।",
+      "lessons": [
+        { "id": "w04d1", "title": "মিটিং শুরু আর হালকা কথা", "titleEn": "Starting a call and small talk" },
+        { "id": "w04d2", "title": "আজ কী নিয়ে কথা হবে", "titleEn": "Setting the agenda" },
+        { "id": "w04d3", "title": "প্রশ্ন করা আর মতামত চাওয়া", "titleEn": "Asking questions and inviting input" },
+        { "id": "w04d4", "title": "একমত আর দ্বিমত", "titleEn": "Agreeing and disagreeing politely" },
+        { "id": "w04d5", "title": "কথার মাঝে ঢোকা আর নিজের কথা শেষ করা", "titleEn": "Interrupting politely and holding the floor" },
+        { "id": "w04d6", "title": "সারাংশ, পরের ধাপ, বিদায়", "titleEn": "Summarizing, next steps and closing" }
+      ],
+      "checkpoint": { "id": "w04cp", "title": "সপ্তাহ ৪ চেকপয়েন্ট" }
+    },
+    {
+      "week": 5, "phase": 2, "title": "প্রজেক্ট নিয়ে কথা", "titleEn": "Talking about projects",
+      "summary": "চাহিদা বোঝা, কাজ বুঝিয়ে বলা, সময় আর অগ্রগতি জানানো।",
+      "lessons": [
+        { "id": "w05d1", "title": "ক্লায়েন্ট কী চায় তা বোঝা", "titleEn": "Understanding what the client needs" },
+        { "id": "w05d2", "title": "প্রজেক্ট বুঝিয়ে বলা", "titleEn": "Explaining a project" },
+        { "id": "w05d3", "title": "কাজের সীমা ঠিক করা", "titleEn": "Defining the scope" },
+        { "id": "w05d4", "title": "সময় আর ডেডলাইন", "titleEn": "Timelines and deadlines" },
+        { "id": "w05d5", "title": "কাজ কতদূর এগোল", "titleEn": "Giving a progress update" },
+        { "id": "w05d6", "title": "স্ক্রিন শেয়ার করে ডেমো দেখানো", "titleEn": "Walking through a demo" }
+      ],
+      "checkpoint": { "id": "w05cp", "title": "সপ্তাহ ৫ চেকপয়েন্ট" }
+    },
+    {
+      "week": 6, "phase": 2, "title": "সমস্যা আর সমাধান", "titleEn": "Problems and solutions",
+      "summary": "খারাপ খবর, দেরি, অভিযোগ, সব শান্তভাবে সামলানো।",
+      "lessons": [
+        { "id": "w06d1", "title": "সমস্যা সহজ করে বোঝানো", "titleEn": "Explaining a problem simply" },
+        { "id": "w06d2", "title": "খারাপ খবর দেওয়া", "titleEn": "Giving bad news" },
+        { "id": "w06d3", "title": "দুঃখ প্রকাশ আর দায়িত্ব নেওয়া", "titleEn": "Apologizing and taking ownership" },
+        { "id": "w06d4", "title": "সমাধান আর বিকল্প দেওয়া", "titleEn": "Offering solutions and options" },
+        { "id": "w06d5", "title": "ভদ্রভাবে \"না\" বলা", "titleEn": "Saying no politely" },
+        { "id": "w06d6", "title": "অভিযোগ সামলানো", "titleEn": "Handling a complaint" }
+      ],
+      "checkpoint": { "id": "w06cp", "title": "সপ্তাহ ৬ চেকপয়েন্ট" }
+    },
+    {
+      "week": 7, "phase": 2, "title": "টাকা আর দর-কষাকষি", "titleEn": "Money and negotiation",
+      "summary": "দাম বলা, প্রস্তাব দেওয়া, দর-কষাকষি আর পেমেন্ট চাওয়া।",
+      "lessons": [
+        { "id": "w07d1", "title": "আত্মবিশ্বাসের সাথে দাম বলা", "titleEn": "Stating your price with confidence" },
+        { "id": "w07d2", "title": "প্রস্তাব বুঝিয়ে বলা", "titleEn": "Presenting a proposal" },
+        { "id": "w07d3", "title": "দর-কষাকষি", "titleEn": "Negotiating" },
+        { "id": "w07d4", "title": "বাড়তি কাজের অনুরোধ এলে", "titleEn": "Handling extra work requests" },
+        { "id": "w07d5", "title": "পেমেন্ট আর ইনভয়েস", "titleEn": "Payments and invoices" },
+        { "id": "w07d6", "title": "কাজ চূড়ান্ত করা", "titleEn": "Closing the deal" }
+      ],
+      "checkpoint": { "id": "w07cp", "title": "সপ্তাহ ৭ চেকপয়েন্ট" }
+    },
+    {
+      "week": 8, "phase": 3, "title": "নিজের কাজ সহজ ভাষায়", "titleEn": "Explaining your field simply",
+      "summary": "Development, SEO আর AI এমনভাবে বলা যাতে যে কেউ বোঝে।",
+      "lessons": [
+        { "id": "w08d1", "title": "টেকনিক্যাল কথা সহজ করে বলা", "titleEn": "Explaining technical things simply" },
+        { "id": "w08d2", "title": "ওয়েবসাইট আর সফটওয়্যার নিয়ে কথা", "titleEn": "Talking about websites and software" },
+        { "id": "w08d3", "title": "SEO বুঝিয়ে বলা", "titleEn": "Explaining SEO and results" },
+        { "id": "w08d4", "title": "AI কী পারে, কী পারে না", "titleEn": "What AI can and can't do" },
+        { "id": "w08d5", "title": "পরামর্শ দেওয়া", "titleEn": "Making recommendations" },
+        { "id": "w08d6", "title": "দুটো উপায়ের তুলনা", "titleEn": "Comparing options" }
+      ],
+      "checkpoint": { "id": "w08cp", "title": "সপ্তাহ ৮ চেকপয়েন্ট" }
+    },
+    {
+      "week": 9, "phase": 3, "title": "মতামত আর যুক্তি", "titleEn": "Opinions and persuasion",
+      "summary": "গুছিয়ে উত্তর দেওয়া, যুক্তি দেখানো, আপত্তি সামলানো।",
+      "lessons": [
+        { "id": "w09d1", "title": "গুছিয়ে উত্তর দেওয়া", "titleEn": "Giving a structured answer" },
+        { "id": "w09d2", "title": "মতামত আর তার পক্ষে যুক্তি", "titleEn": "Giving and supporting opinions" },
+        { "id": "w09d3", "title": "\"যদি\" দিয়ে কথা বলা", "titleEn": "Talking about \"what if\"" },
+        { "id": "w09d4", "title": "আপত্তি সামলানো", "titleEn": "Handling objections" },
+        { "id": "w09d5", "title": "রাজি করানো", "titleEn": "Persuading" },
+        { "id": "w09d6", "title": "হঠাৎ প্রশ্নের উত্তর", "titleEn": "Answering unexpected questions" }
+      ],
+      "checkpoint": { "id": "w09cp", "title": "সপ্তাহ ৯ চেকপয়েন্ট" }
+    },
+    {
+      "week": 10, "phase": 3, "title": "গল্প আর লম্বা কথা", "titleEn": "Stories and longer talk",
+      "summary": "কথা জোড়া লাগিয়ে কয়েক মিনিট টানা বলা।",
+      "lessons": [
+        { "id": "w10d1", "title": "কথা জোড়া লাগানো", "titleEn": "Linking your ideas" },
+        { "id": "w10d2", "title": "আগের প্রজেক্টের গল্প", "titleEn": "Telling a project story" },
+        { "id": "w10d3", "title": "নিজের জীবনের গল্প", "titleEn": "Telling a personal story" },
+        { "id": "w10d4", "title": "ধাপে ধাপে বুঝিয়ে বলা", "titleEn": "Explaining step by step" },
+        { "id": "w10d5", "title": "উদাহরণ দিয়ে কথা বড় করা", "titleEn": "Expanding with examples" },
+        { "id": "w10d6", "title": "৪-৩-২ অনুশীলন", "titleEn": "The 4-3-2 fluency drill" }
+      ],
+      "checkpoint": { "id": "w10cp", "title": "সপ্তাহ ১০ চেকপয়েন্ট" }
+    },
+    {
+      "week": 11, "phase": 4, "title": "কঠিন পরিস্থিতি", "titleEn": "Difficult situations",
+      "summary": "রাগী ক্লায়েন্ট, কঠিন প্রশ্ন, নতুন মানুষ, সবখানে শান্ত থাকা।",
+      "lessons": [
+        { "id": "w11d1", "title": "রাগী ক্লায়েন্ট", "titleEn": "Dealing with an upset client" },
+        { "id": "w11d2", "title": "কেউ কারও কথা বুঝতে না পারলে", "titleEn": "When you can't understand each other" },
+        { "id": "w11d3", "title": "চাপের মুখে শান্ত থাকা", "titleEn": "Staying calm under pressure" },
+        { "id": "w11d4", "title": "নতুন ক্লায়েন্টের সাথে প্রথম কল", "titleEn": "First call with a new client" },
+        { "id": "w11d5", "title": "ইন্টারভিউ আর নিজেকে তুলে ধরা", "titleEn": "Interviews and presenting yourself" },
+        { "id": "w11d6", "title": "টিমের সাথে কথা", "titleEn": "Talking with your team" }
+      ],
+      "checkpoint": { "id": "w11cp", "title": "সপ্তাহ ১১ চেকপয়েন্ট" }
+    },
+    {
+      "week": 12, "phase": 4, "title": "ঘণ্টার পর ঘণ্টা", "titleEn": "Speaking for hours",
+      "summary": "প্রেজেন্টেশন, আড্ডা আর যেকোনো বিষয়ে লম্বা সময় বলা।",
+      "lessons": [
+        { "id": "w12d1", "title": "প্রেজেন্টেশন শুরু আর সাজানো", "titleEn": "Opening and structuring a presentation" },
+        { "id": "w12d2", "title": "প্রশ্নোত্তর পর্ব", "titleEn": "Handling questions and answers" },
+        { "id": "w12d3", "title": "আড্ডা চালিয়ে যাওয়া", "titleEn": "Keeping a casual chat going" },
+        { "id": "w12d4", "title": "হাসি-ঠাট্টা আর সম্পর্ক গড়া", "titleEn": "Humor, warmth and rapport" },
+        { "id": "w12d5", "title": "যেকোনো বিষয়ে ১০ মিনিট", "titleEn": "Ten minutes on any topic" },
+        { "id": "w12d6", "title": "সারা জীবনের অভ্যাস", "titleEn": "Your lifelong speaking habit" }
+      ],
+      "checkpoint": { "id": "w12cp", "title": "সপ্তাহ ১২ চেকপয়েন্ট" }
+    }
+  ]
+}

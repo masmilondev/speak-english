@@ -1,0 +1,330 @@
+{
+  "week": 6,
+  "lessons": [
+    {
+      "id": "w06d1",
+      "title": "সমস্যা সহজ করে বোঝানো",
+      "titleEn": "Explaining a problem simply",
+      "goal": "একটা বাগ বা সমস্যা চার ধাপে সহজ করে বোঝাতে পারবে: কী হচ্ছে, কখন থেকে, কারা ভুগছে, আর তুমি এ পর্যন্ত কী পেয়েছ।",
+      "idea": {
+        "title": "ভয় দেখিয়েও না, লুকিয়েও না",
+        "body": [
+          "সমস্যার কথা বলতে গিয়ে আমরা দুটো ভুল করি। হয় টেকনিক্যাল শব্দে ভরিয়ে ফেলি, ক্লায়েন্ট কিছুই বোঝে না। নয়তো এত ঘুরিয়ে বলি যে আসল কথাটাই হারিয়ে যায়। দুটোর পেছনে একই ভয় কাজ করে, ক্লায়েন্ট রেগে যাবে।",
+          "সমস্যা বলার চারটা খোপ: কী হচ্ছে, কখন থেকে, কারা ভুগছে, আর তুমি এ পর্যন্ত কী খুঁজে পেয়েছ। ছোট বাক্য, সাধারণ শব্দ। ক্লায়েন্ট সমস্যা শুনে রাগে না, রাগে যখন বুঝতে পারে না কী চলছে। তুমি পরিষ্কার করে বললে সে বোঝে পরিস্থিতি তোমার হাতে আছে।",
+          "আর পারলে ক্লায়েন্ট টের পাওয়ার আগেই তুমি নিজে জানাও। খবরটা তোমার মুখ থেকে এলে ক্লায়েন্টের ভরসা বাড়ে।"
+        ]
+      },
+      "chunks": [
+        { "en": "It only happens on iPhones.", "bn": "এটা শুধু আইফোনে হচ্ছে।" },
+        { "en": "There's a problem with the checkout page.", "bn": "চেকআউট পেজে একটা সমস্যা হয়েছে।", "note": "প্রথম বাক্যেই বলো সমস্যাটা কোথায়। ভূমিকা দিয়ে ঘোরালে ক্লায়েন্টের দুশ্চিন্তা বাড়ে।" },
+        { "en": "It started yesterday evening, after the update.", "bn": "কাল সন্ধ্যায় আপডেটের পর থেকে এটা শুরু হয়েছে।" },
+        { "en": "Some customers can't finish their payment.", "bn": "কিছু কাস্টমার পেমেন্ট শেষ করতে পারছেন না।" },
+        { "en": "Customers on computers and Android phones are not affected.", "bn": "কম্পিউটার আর অ্যান্ড্রয়েড ফোনের কাস্টমারদের কোনো সমস্যা হচ্ছে না।", "note": "কারা ভুগছে না, সেটাও বলো। এতে ক্লায়েন্ট বোঝে সমস্যাটা কতটা বড়।" },
+        { "en": "I've found the cause, and I'm working on a fix right now.", "bn": "কারণটা খুঁজে পেয়েছি, এখনই ঠিক করার কাজ করছি।", "note": "কারণ এখনো না পেলে বলো \"I'm still looking for the cause\"। না জেনে অনুমান বোলো না।" }
+      ],
+      "dialogue": {
+        "setting": "সকালে তুমি দেখলে ক্লায়েন্টের দোকানের চেকআউটে সমস্যা। ক্লায়েন্ট জানার আগেই তুমি নিজে কল করে জানাচ্ছ।",
+        "otherName": "Chen",
+        "otherRole": "অনলাইন চা আর কফির দোকানের মালিক",
+        "lines": [
+          { "who": "you", "en": "Hi Chen, thanks for taking my call. There's a problem with the checkout page, and I wanted to tell you right away.", "bn": "হাই চেন, কলটা ধরার জন্য ধন্যবাদ। চেকআউট পেজে একটা সমস্যা হয়েছে, তাই সাথে সাথে আপনাকে জানাতে চাইলাম।" },
+          { "who": "other", "en": "Oh no. What's happening?", "bn": "ওহ না। কী হচ্ছে?" },
+          { "who": "you", "en": "Some customers can't finish their payment. It only happens on iPhones.", "bn": "কিছু কাস্টমার পেমেন্ট শেষ করতে পারছেন না। এটা শুধু আইফোনে হচ্ছে।" },
+          { "who": "other", "en": "Since when?", "bn": "কখন থেকে?" },
+          { "who": "you", "en": "It started yesterday evening, after the update. Customers on computers and Android phones are not affected.", "bn": "কাল সন্ধ্যায় আপডেটের পর থেকে শুরু হয়েছে। কম্পিউটার আর অ্যান্ড্রয়েড ফোনের কাস্টমারদের কোনো সমস্যা হচ্ছে না।" },
+          { "who": "other", "en": "How many orders did we lose?", "bn": "কতগুলো অর্ডার হাতছাড়া হলো?" },
+          { "who": "you", "en": "I can see about six failed orders. I've found the cause, and I'm working on a fix right now.", "bn": "মোটামুটি ছয়টা অর্ডার আটকে গেছে দেখতে পাচ্ছি। কারণটা খুঁজে পেয়েছি, এখনই ঠিক করার কাজ করছি।" },
+          { "who": "other", "en": "Okay. Please let me know as soon as it's fixed.", "bn": "আচ্ছা। ঠিক হলেই আমাকে জানাবেন।" }
+        ]
+      },
+      "speak": {
+        "prompt": "তোমার কাজে আসলেই ঘটেছিল এমন একটা সমস্যা ভাবো, যেমন ওয়েবসাইট ডাউন, র‍্যাংকিং পড়ে যাওয়া বা চ্যাটবটের ভুল উত্তর। ক্লায়েন্টকে চার খোপে বোঝাও: কী হচ্ছে, কখন থেকে, কারা ভুগছে, তুমি কী পেয়েছ।",
+        "frame": [
+          "There's a problem with …",
+          "It started …",
+          "It only happens …",
+          "This affects …",
+          "So far, I've found …"
+        ],
+        "seconds": 120,
+        "sample": "Hi Maria, I have a quick update about your chatbot. There's a problem with some of its answers. It started on Monday, after we added the new price list. It only happens when customers ask about delivery to other countries. The chatbot gives them the old delivery price. This affects about ten or fifteen customers a day, not everyone. So far, I've found that the old price list is still saved in one place, and the chatbot sometimes reads that one. I'm working on a fix right now. I'll test it this afternoon and send you a message when it's done."
+      },
+      "mission": "তোমার ফোন বা ল্যাপটপে যেকোনো ছোট সমস্যা খোঁজো, যেমন ধীর হয়ে যাওয়া বা কোনো অ্যাপ হঠাৎ বন্ধ হওয়া। ক্লায়েন্টকে বলছ ভেবে চার লাইনে জোরে বলো: কী হচ্ছে, কখন থেকে, কার উপর প্রভাব, কী পেয়েছ।"
+    },
+    {
+      "id": "w06d2",
+      "title": "খারাপ খবর দেওয়া",
+      "titleEn": "Giving bad news",
+      "goal": "দেরি বা সমস্যার খবর আগেভাগে, সোজাসুজি আর শান্তভাবে দিতে পারবে, সাথে কারণ আর নতুন পরিকল্পনা।",
+      "idea": {
+        "title": "খারাপ খবর যত আগে, তত হালকা",
+        "body": [
+          "খারাপ খবর দিতে আমরা দেরি করি, ভাবি হয়তো শেষ মুহূর্তে সামলে নেব। ইমেইলটা লিখি, মুছি, আবার লিখি। কিন্তু ডেডলাইনের আগের দিন জানালে ক্লায়েন্ট শুধু দেরিটা দেখে না, দেখে যে তুমি লুকিয়ে রেখেছিলে। আস্থা ভাঙে ঠিক সেখানেই।",
+          "যেদিন বুঝবে সমস্যা হবে, সেদিনই বলো, চার ধাপে: এক লাইনে সতর্ক করো, খবরটা এক বাক্যে বলো, কারণ বলো, তারপর নতুন পরিকল্পনা। কারণটা ছোট রাখো, লম্বা ব্যাখ্যা অজুহাতের মতো শোনায়। সবচেয়ে বেশি সময় দাও নতুন পরিকল্পনায়, কারণ ক্লায়েন্ট আসলে সেটাই শুনতে চায়।"
+        ]
+      },
+      "chunks": [
+        { "en": "Here's the new plan.", "bn": "এবার নতুন পরিকল্পনাটা বলি।" },
+        { "en": "I wanted to tell you as early as possible.", "bn": "যত তাড়াতাড়ি সম্ভব আপনাকে জানাতে চেয়েছি।" },
+        { "en": "I have an update, and it's not great news.", "bn": "একটা আপডেট আছে, খবরটা খুব একটা ভালো না।", "note": "খারাপ খবরের আগে এই এক লাইনের সতর্কতা দাও। এতে ক্লায়েন্ট মন তৈরি করে নেয়।" },
+        { "en": "We're going to be about two days late.", "bn": "আমাদের মোটামুটি দুই দিন দেরি হবে।", "note": "খবরটা এক বাক্যে, সোজাসুজি বলো। সংখ্যাটা পরিষ্কার করে, একটু জোর দিয়ে উচ্চারণ করো।" },
+        { "en": "The main reason is that the payment setup took longer than expected.", "bn": "মূল কারণ হলো, পেমেন্টের সেটআপে ভাবার চেয়ে বেশি সময় লেগেছে।", "note": "কারণ এক-দুই বাক্যে রাখো। লম্বা ব্যাখ্যা অজুহাতের মতো শোনায়।" },
+        { "en": "The new date is Wednesday, and I'm confident we can meet it.", "bn": "নতুন তারিখ বুধবার, আর আমি নিশ্চিত যে এই তারিখ রাখতে পারব।" }
+      ],
+      "dialogue": {
+        "setting": "সোমবার লঞ্চ হওয়ার কথা, কিন্তু বুধবার পর্যন্ত লাগবে। শুক্রবার বিকেলেই তুমি ক্লায়েন্টকে কল করে জানাচ্ছ।",
+        "otherName": "Emma",
+        "otherRole": "অনলাইন কোর্স প্ল্যাটফর্মের মালিক",
+        "lines": [
+          { "who": "you", "en": "Hi Emma. I have an update, and it's not great news.", "bn": "হাই এমা। একটা আপডেট আছে, খবরটা খুব একটা ভালো না।" },
+          { "who": "other", "en": "Okay. What happened?", "bn": "আচ্ছা। কী হয়েছে?" },
+          { "who": "you", "en": "We're going to be about two days late. I wanted to tell you as early as possible.", "bn": "আমাদের মোটামুটি দুই দিন দেরি হবে। যত তাড়াতাড়ি সম্ভব আপনাকে জানাতে চেয়েছি।" },
+          { "who": "other", "en": "Two days? We already planned the launch email for Monday.", "bn": "দুই দিন? আমরা তো সোমবারের জন্য লঞ্চের ইমেইল ঠিক করে ফেলেছি।" },
+          { "who": "you", "en": "I understand. The main reason is that the payment setup took longer than expected.", "bn": "বুঝতে পারছি। মূল কারণ হলো, পেমেন্টের সেটআপে ভাবার চেয়ে বেশি সময় লেগেছে।" },
+          { "who": "other", "en": "So what happens now?", "bn": "তাহলে এখন কী হবে?" },
+          { "who": "you", "en": "Here's the new plan. I'll finish the payment part this weekend and test everything on Tuesday. The new date is Wednesday, and I'm confident we can meet it.", "bn": "এবার নতুন পরিকল্পনাটা বলি। এই সপ্তাহান্তে পেমেন্টের অংশটা শেষ করব, মঙ্গলবার সব টেস্ট করব। নতুন তারিখ বুধবার, আর আমি নিশ্চিত এই তারিখ রাখতে পারব।" },
+          { "who": "other", "en": "Okay. Thanks for telling me early. I'll move the email to Wednesday.", "bn": "আচ্ছা। আগে জানানোর জন্য ধন্যবাদ। ইমেইলটা বুধবারে সরিয়ে দিচ্ছি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "এই মাসে ক্লায়েন্টের ওয়েবসাইটের ট্রাফিক পনেরো শতাংশ কমেছে, কারণ গুগল তার নিয়ম বদলেছে। ক্লায়েন্ট রিপোর্ট দেখার আগেই তাকে জানাও, চার ধাপে: সতর্ক করা, খবর, কারণ, নতুন পরিকল্পনা।",
+        "frame": [
+          "I have an update, and …",
+          "I wanted to tell you …",
+          "The main reason is …",
+          "Here's the new plan. First, …",
+          "I expect …"
+        ],
+        "seconds": 120,
+        "sample": "Hi David, I have an update, and it's not great news. Your website traffic went down by fifteen percent this month. I wanted to tell you before you see it in the report. The main reason is that Google changed how it ranks pages, and many websites like yours dropped too. Your sales pages are still doing fine, so the drop is mostly on the blog. Here's the new plan. First, I'll update your ten most popular blog posts this month. Then I'll add more useful details, because that's what Google wants to see now. I expect the traffic to come back slowly over the next two or three months. I'll update you every two weeks."
+      },
+      "mission": "যে খবরটা কাউকে দিতে তুমি দেরি করছ, কাজের বা বাড়ির, সেটা আজ চার লাইনে লেখো: সতর্ক করা, খবর, কারণ, নতুন পরিকল্পনা। English-এ জোরে দুবার বলো। সম্ভব হলে আজই মানুষটাকে জানাও।"
+    },
+    {
+      "id": "w06d3",
+      "title": "দুঃখ প্রকাশ আর দায়িত্ব নেওয়া",
+      "titleEn": "Apologizing and taking ownership",
+      "goal": "নিজের ভুল হলে একবার পরিষ্কার করে দুঃখ প্রকাশ করে, দায় নিয়ে, কী ঠিক করছ আর কবে, তা শান্তভাবে বলতে পারবে।",
+      "idea": {
+        "title": "একবার দুঃখ প্রকাশ, তারপর সমাধান",
+        "body": [
+          "ভুল হলে আমরা দুই দিকে যাই। হয় অজুহাত দিই, ইন্টারনেট, বিদ্যুৎ, শরীর খারাপ। নয়তো পাঁচবার \"sorry\" বলে নিজেকে ছোট করে ফেলি। দুটোই আস্থা কমায়। প্রথমটায় মনে হয় তুমি দায় নিচ্ছ না, দ্বিতীয়টায় মনে হয় তুমি পরিস্থিতি সামলাতে পারছ না।",
+          "পেশাদার মানুষ একবার পরিষ্কার করে বলে \"I'm sorry about that, that was my mistake\", তারপর সোজা চলে যায় তিনটা কথায়: কী ঠিক করছ, কবের মধ্যে, আর আবার যেন না হয় তার জন্য কী বদলাচ্ছ। দুঃখ প্রকাশ দশ সেকেন্ড, বাকি সময়টা সমাধান। দায় নেওয়া দুর্বলতা না, এটাই আসল আত্মবিশ্বাস।"
+        ]
+      },
+      "chunks": [
+        { "en": "I'm sorry about that.", "bn": "এর জন্য আমি দুঃখিত।", "note": "একবার বলো, পরিষ্কার করে। বারবার বললে দুর্বল শোনায়, আর আসল সমাধান চাপা পড়ে যায়।" },
+        { "en": "That was my mistake.", "bn": "ভুলটা আমার ছিল।", "note": "অজুহাত ছাড়া, সোজা গলায় বলো। দায় নিলে ক্লায়েন্টের রাগ দ্রুত কমে।" },
+        { "en": "Thanks for letting me know so quickly.", "bn": "এত তাড়াতাড়ি জানানোর জন্য ধন্যবাদ।" },
+        { "en": "Here's what I'm doing to fix it.", "bn": "এটা ঠিক করতে আমি যা করছি, সেটা বলি।" },
+        { "en": "It will be fixed within the next hour.", "bn": "পরের এক ঘণ্টার মধ্যে এটা ঠিক হয়ে যাবে।" },
+        { "en": "To make sure it doesn't happen again, I've added an extra check before every update.", "bn": "আবার যেন না হয়, সেজন্য প্রতিটা আপডেটের আগে একটা বাড়তি চেক যোগ করেছি।", "note": "ভবিষ্যতে কী বদলাচ্ছ, সেটা বললেই দুঃখ প্রকাশটা বিশ্বাসযোগ্য হয়।" }
+      ],
+      "dialogue": {
+        "setting": "তুমি ভুল করে ক্লায়েন্টের ওয়েবসাইটে পুরোনো দামের তালিকা আপলোড করেছ। ক্লায়েন্ট সেটা দেখে কল করেছে।",
+        "otherName": "James",
+        "otherRole": "অনলাইন সাইকেলের দোকানের মালিক",
+        "lines": [
+          { "who": "other", "en": "Hi. The prices on the website are wrong. Some bikes show last year's prices.", "bn": "হাই। ওয়েবসাইটে দামগুলো ভুল। কিছু সাইকেলে গত বছরের দাম দেখাচ্ছে।" },
+          { "who": "you", "en": "Thanks for letting me know so quickly. I'm sorry about that. That was my mistake.", "bn": "এত তাড়াতাড়ি জানানোর জন্য ধন্যবাদ। এর জন্য আমি দুঃখিত। ভুলটা আমার ছিল।" },
+          { "who": "other", "en": "We already got two orders at the old price.", "bn": "পুরোনো দামে এর মধ্যেই দুটো অর্ডার এসে গেছে।" },
+          { "who": "you", "en": "I understand. Here's what I'm doing to fix it. I'm uploading the correct price list right now.", "bn": "বুঝতে পারছি। এটা ঠিক করতে আমি যা করছি, সেটা বলি। এখনই সঠিক দামের তালিকা আপলোড করছি।" },
+          { "who": "other", "en": "How long will that take?", "bn": "এতে কতক্ষণ লাগবে?" },
+          { "who": "you", "en": "It will be fixed within the next hour. I'll send you a message when it's done.", "bn": "পরের এক ঘণ্টার মধ্যে ঠিক হয়ে যাবে। হয়ে গেলে আপনাকে মেসেজ দেব।" },
+          { "who": "other", "en": "Okay. And how do we stop this from happening again?", "bn": "আচ্ছা। আর এটা যেন আবার না হয়, তার কী ব্যবস্থা?" },
+          { "who": "you", "en": "To make sure it doesn't happen again, I've added an extra check before every update. I'll also send you the details of those two orders today.", "bn": "আবার যেন না হয়, সেজন্য প্রতিটা আপডেটের আগে একটা বাড়তি চেক যোগ করেছি। ওই দুটো অর্ডারের বিস্তারিতও আজ আপনাকে পাঠিয়ে দেব।" }
+        ]
+      },
+      "speak": {
+        "prompt": "ধরো তুমি একটা ক্লায়েন্ট মিটিং ভুলে গিয়েছিলে, ক্লায়েন্ট পনেরো মিনিট অপেক্ষা করে চলে গেছে। তাকে কল করে বলো: একবার দুঃখ প্রকাশ, দায় নেওয়া, এখন কী করবে, আর ভবিষ্যতে কী বদলাবে। কোনো অজুহাত না।",
+        "frame": [
+          "I missed …",
+          "I'm sorry about …",
+          "Here's what I'd like to do …",
+          "To make sure it doesn't happen again, …",
+          "Thanks for …"
+        ],
+        "seconds": 120,
+        "sample": "Hi Sarah, I'm calling about our meeting this morning. I missed it, and I'm sorry about that. That was my mistake. I know you waited for fifteen minutes, and your time is important. Here's what I'd like to do. I can meet you today at four or tomorrow at ten, whichever is better for you. I'll also send you the design files before the call, so we can save time. To make sure it doesn't happen again, I've set two reminders for every client meeting, one the day before and one an hour before. Thanks for being patient with me. Let me know which time works for you."
+      },
+      "mission": "আজ আয়নার সামনে একটা পুরোনো ভুলের কথা ভাবো, কাজের হলে ভালো। মাত্র একবার \"I'm sorry about that, that was my mistake\" বলো, তারপর পুরো মনোযোগ দাও সমাধানের লাইনে। দ্বিতীয়বার sorry বলে ফেললে আবার শুরু করো।"
+    },
+    {
+      "id": "w06d4",
+      "title": "সমাধান আর বিকল্প দেওয়া",
+      "titleEn": "Offering solutions and options",
+      "goal": "সমস্যার সামনে দুটো পরিষ্কার বিকল্প দিয়ে, প্রতিটার ভালো-মন্দ বলে, নিজের পরামর্শ জানিয়ে ক্লায়েন্টকে বেছে নিতে দিতে পারবে।",
+      "idea": {
+        "title": "একটা উত্তর না, দুটো পথ",
+        "body": [
+          "সমস্যার সময় ক্লায়েন্ট সবচেয়ে অসহায় বোধ করে, কারণ সে জানে না কী করা যায়। তুমি যদি শুধু সমস্যাটা বলে থেমে যাও, পুরো চাপ পড়ে তার উপর। আবার একটাই সমাধান চাপিয়ে দিলে সে ভাবে তার মতের কোনো দাম নেই।",
+          "দুটো বিকল্প দাও, প্রতিটার একটা ভালো দিক আর একটা খরচ বা ঝুঁকি। তারপর নিজের পরামর্শ বলো, \"I'd suggest\", আর শেষে প্রশ্ন \"Which one do you prefer?\" তিনটার বেশি বিকল্প দিও না, মানুষ গুলিয়ে ফেলে। এভাবে বললে তুমি আর সমস্যা নিয়ে আসা মানুষ থাকো না, হয়ে যাও সমাধান নিয়ে আসা মানুষ।"
+        ]
+      },
+      "chunks": [
+        { "en": "We have two options.", "bn": "আমাদের হাতে দুটো উপায় আছে।" },
+        { "en": "Which one do you prefer?", "bn": "আপনার কোনটা পছন্দ?", "note": "শেষ সিদ্ধান্ত ক্লায়েন্টের হাতে দাও। এতে সে বোঝে তার মতের দাম আছে।" },
+        { "en": "Option one is faster, but it costs more.", "bn": "প্রথম উপায়টা দ্রুত, তবে খরচ বেশি।" },
+        { "en": "Option two is cheaper, but it takes a week longer.", "bn": "দ্বিতীয়টায় খরচ কম, তবে এক সপ্তাহ বেশি লাগে।" },
+        { "en": "I'd suggest option one, because your sale starts next week.", "bn": "আমি প্রথমটার পরামর্শ দেব, কারণ আপনার সেল পরের সপ্তাহে শুরু।", "note": "শুধু বিকল্প দিয়ে থেমে যেও না। নিজের পরামর্শ আর একটা কারণ বলো, এটাই তোমার অভিজ্ঞতার দাম।" },
+        { "en": "Either way, your current site will keep working until we switch.", "bn": "যেটাই বেছে নিন, নতুনটায় যাওয়ার আগ পর্যন্ত আপনার এখনকার সাইট চালু থাকবে।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্টের ওয়েবসাইট খুব ধীর, কারণ সার্ভারটা দুর্বল। তুমি দুটো সমাধান নিয়ে কল করেছ।",
+        "otherName": "Ahmed",
+        "otherRole": "দুবাইয়ের একটা ট্রাভেল এজেন্সির মালিক",
+        "lines": [
+          { "who": "other", "en": "So, can we fix the speed problem?", "bn": "তো, স্পিডের সমস্যাটা কি ঠিক করা যাবে?" },
+          { "who": "you", "en": "Yes. We have two options. Option one is faster, but it costs more. We move your site to a better server.", "bn": "হ্যাঁ। আমাদের হাতে দুটো উপায় আছে। প্রথমটা দ্রুত, তবে খরচ বেশি। আপনার সাইটটা একটা ভালো সার্ভারে সরিয়ে নেব।" },
+          { "who": "other", "en": "How much more?", "bn": "কত বেশি?" },
+          { "who": "you", "en": "About thirty dollars a month. Option two is cheaper, but it takes a week longer, because I need to clean up the current site.", "bn": "মাসে মোটামুটি ত্রিশ ডলার। দ্বিতীয়টায় খরচ কম, তবে এক সপ্তাহ বেশি লাগবে, কারণ এখনকার সাইটটা গুছিয়ে হালকা করতে হবে।" },
+          { "who": "other", "en": "Hmm. What would you do?", "bn": "হুম। আপনি হলে কী করতেন?" },
+          { "who": "you", "en": "I'd suggest option one, because your big sale starts next week.", "bn": "আমি প্রথমটার পরামর্শ দেব, কারণ আপনার বড় সেলটা পরের সপ্তাহে শুরু।" },
+          { "who": "other", "en": "That makes sense. Will the site go down during the move?", "bn": "যুক্তি আছে। সরানোর সময় কি সাইট বন্ধ থাকবে?" },
+          { "who": "you", "en": "No. Either way, your current site will keep working until we switch. Which one do you prefer?", "bn": "না। যেটাই বেছে নিন, নতুনটায় যাওয়ার আগ পর্যন্ত এখনকার সাইট চালু থাকবে। আপনার কোনটা পছন্দ?" }
+        ]
+      },
+      "speak": {
+        "prompt": "ক্লায়েন্টের AI চ্যাটবট মাঝে মাঝে ভুল উত্তর দিচ্ছে। দুটো বিকল্প দাও: চ্যাটবট শুধু ঠিক করে দেওয়া প্রশ্নের উত্তর দেবে, অথবা কঠিন প্রশ্ন মানুষের কাছে পাঠাবে। দুটোর ভালো-মন্দ বলো, তোমার পরামর্শ দাও, শেষে প্রশ্ন করো।",
+        "frame": [
+          "We have two options …",
+          "Option one is …",
+          "Option two is …",
+          "I'd suggest …",
+          "Which one …"
+        ],
+        "seconds": 120,
+        "sample": "Thanks for waiting, Maria. I've looked at the chatbot problem. We have two options. Option one is to limit the chatbot to a fixed list of questions. It's safer, but it can't help with new or unusual questions. Option two is to keep it open, but send difficult questions to your support team. It's more helpful for customers, but your team will get a few more messages each day. I'd suggest option two, because your customers ask very different questions, and a person can answer when the chatbot isn't sure. Either way, I'll test it with your real questions before we switch. Which one do you prefer?"
+      },
+      "mission": "আজকের একটা ছোট সিদ্ধান্ত বেছে নাও, যেমন দুপুরে কী খাবে বা কোন কাজ আগে করবে। জোরে বলো \"We have two options…\", দুটোর ভালো-মন্দ, তারপর \"I'd suggest…\"। শুনতে মজার লাগবে, কিন্তু কাঠামোটা মুখে বসে যাবে।"
+    },
+    {
+      "id": "w06d5",
+      "title": "ভদ্রভাবে \"না\" বলা",
+      "titleEn": "Saying no politely",
+      "goal": "যে কাজ তুমি এখন পারবে না বা যেটা কাজের সীমার বাইরে, তাতে সম্মান রেখে না বলে, বদলে কী করতে পারবে তা জানাতে পারবে।",
+      "idea": {
+        "title": "না বলো, কিন্তু দরজা খোলা রাখো",
+        "body": [
+          "আমাদের সংস্কৃতিতে সরাসরি না বলা কঠিন, আর বিদেশি ক্লায়েন্ট হলে আরও কঠিন, মনে হয় কাজটাই চলে যাবে। তাই আমরা বলি \"I'll try\", তারপর হয় রাত জেগে কাজ করি, নয়তো কাজটা হয়ই না। দুটোতেই শেষে ক্ষতি তোমার।",
+          "ভদ্র না-এর তিনটা অংশ: আগে আগ্রহ দেখাও, তারপর পরিষ্কার না, শেষে একটা বিকল্প। যেমন \"I'd love to help, but I can't do that this week\", তারপর \"What I can do is\"। না-টা ঘুরিয়ে বলো না, লম্বা কারণও দিও না। বিকল্প হতে পারে পরের সপ্তাহ, ছোট ভার্সন বা আলাদা দাম। ক্লায়েন্ট আসলে বিকল্পটাই মনে রাখে।"
+        ]
+      },
+      "chunks": [
+        { "en": "That's outside the current scope.", "bn": "এটা এখনকার কাজের সীমার বাইরে।", "note": "শান্ত, স্বাভাবিক গলায় বলো, যেন একটা তথ্য দিচ্ছ। এরপর বিকল্প দাও।" },
+        { "en": "What I can do is start on Monday.", "bn": "আমি যেটা করতে পারি, সোমবার থেকে শুরু করতে পারি।" },
+        { "en": "I don't want to promise something I can't deliver.", "bn": "যা দিতে পারব না, সেটার কথা দিতে চাই না।", "note": "এটা সততার লাইন। ক্লায়েন্ট এটা শুনে রাগ করে না, বরং ভরসা পায়।" },
+        { "en": "I'd love to help, but I can't do that this week.", "bn": "সাহায্য করতে পারলে খুশি হতাম, কিন্তু এই সপ্তাহে এটা পারব না।" },
+        { "en": "If it's urgent, I can do a smaller version by Friday.", "bn": "খুব জরুরি হলে শুক্রবারের মধ্যে একটা ছোট ভার্সন করে দিতে পারি।" },
+        { "en": "I can send you a separate quote for that, if you like.", "bn": "চাইলে এর জন্য আলাদা একটা দাম পাঠিয়ে দিতে পারি।" }
+      ],
+      "dialogue": {
+        "setting": "বৃহস্পতিবার রাতে ক্লায়েন্ট চাইছে কালকের মধ্যে একটা নতুন ল্যান্ডিং পেজ, যেটা কাজের মধ্যে ছিল না।",
+        "otherName": "Sarah",
+        "otherRole": "একটা ফিটনেস ব্র্যান্ডের মার্কেটিং ম্যানেজার",
+        "lines": [
+          { "who": "other", "en": "We're running a big ad tomorrow. Can you build a new landing page tonight?", "bn": "কাল আমাদের একটা বড় বিজ্ঞাপন চলবে। আজ রাতের মধ্যে একটা নতুন ল্যান্ডিং পেজ বানিয়ে দিতে পারবেন?" },
+          { "who": "you", "en": "I'd love to help, but I can't build a full new page by tomorrow.", "bn": "সাহায্য করতে পারলে খুশি হতাম, কিন্তু কালকের মধ্যে পুরো নতুন একটা পেজ বানাতে পারব না।" },
+          { "who": "other", "en": "Really? It's just one page.", "bn": "সত্যি? এটা তো মাত্র একটা পেজ।" },
+          { "who": "you", "en": "I don't want to promise something I can't deliver. A good landing page needs design, text, and testing.", "bn": "যা দিতে পারব না, সেটার কথা দিতে চাই না। একটা ভালো ল্যান্ডিং পেজে ডিজাইন, লেখা আর টেস্টিং সবই লাগে।" },
+          { "who": "other", "en": "But the ad is already booked.", "bn": "কিন্তু বিজ্ঞাপন তো বুক করা হয়ে গেছে।" },
+          { "who": "you", "en": "I understand. What I can do is update your current sale page tonight with the new offer.", "bn": "বুঝতে পারছি। আমি যেটা করতে পারি, আজ রাতেই আপনার এখনকার সেল পেজে নতুন অফারটা বসিয়ে দিতে পারি।" },
+          { "who": "other", "en": "Okay, that could work. And the new page?", "bn": "আচ্ছা, এটা চলতে পারে। আর নতুন পেজটা?" },
+          { "who": "you", "en": "That's outside the current scope, but I can send you a separate quote for that, if you like.", "bn": "ওটা এখনকার কাজের সীমার বাইরে, তবে চাইলে এর জন্য আলাদা একটা দাম পাঠিয়ে দিতে পারি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন ক্লায়েন্ট চাইছে তুমি এই সপ্তাহেই তার জন্য একটা মোবাইল অ্যাপ বানিয়ে দাও। এটা প্রজেক্টে ছিল না, আর এই সপ্তাহে তোমার সময়ও নেই। ভদ্রভাবে না বলো, কারণ ছোট রাখো, আর বদলে কী করতে পারবে বলো।",
+        "frame": [
+          "I'd love to help, but …",
+          "That's outside …",
+          "I don't want to …",
+          "What I can do is …",
+          "If you like, …"
+        ],
+        "seconds": 120,
+        "sample": "Thanks for asking, James. I'd love to help, but I can't build a mobile app this week. I already have two deadlines, and a good app needs at least a month of work. That's outside the current scope, too, because our project is the website only. I don't want to promise something I can't deliver, because that wouldn't be fair to you. What I can do is make sure your website works really well on phones. That covers most of what your customers need right now. If you like, I can send you a separate quote for an app next week. Would that work for you?"
+      },
+      "mission": "আজ কেউ এমন কিছু চাইলে যা তুমি সত্যিই পারবে না, কাজের হোক বা বাড়ির, ভদ্রভাবে না বলো আর একটা বিকল্প দাও। কেউ না চাইলে আয়নার সামনে \"I'd love to help, but…\" দিয়ে তিনটা আলাদা না বলো, প্রতিটার পরে একটা বিকল্প।"
+    },
+    {
+      "id": "w06d6",
+      "title": "অভিযোগ সামলানো",
+      "titleEn": "Handling a complaint",
+      "goal": "ক্লায়েন্ট অভিযোগ করলে শান্তভাবে শুনে, সমস্যাটা নিজের ভাষায় আবার বলে, ধন্যবাদ দিয়ে, কী করবে আর কবে জানাবে তা বলতে পারবে।",
+      "idea": {
+        "title": "আগে শোনো, পরে বলো",
+        "body": [
+          "অভিযোগ শুনলে বুক ধড়ফড় করে, আর আমরা সাথে সাথে নিজেকে বাঁচাতে নামি, \"But I did\" বা \"Actually\" দিয়ে। ক্লায়েন্ট তখন আরও রেগে যায়, কারণ তার মনে হয় কেউ শুনছে না। তর্কে জিতলেও শেষে ক্লায়েন্টটাই হারাও।",
+          "চারটা ধাপ মনে রাখো: শোনো, আবার বলো, ধন্যবাদ দাও, কাজ করো। পুরোটা শোনো, মাঝে থামিও না। তারপর বলো \"So the problem is, right?\" ধরনের একটা লাইন, এতে সে বোঝে তুমি শুনেছ। জানানোর জন্য ধন্যবাদ দাও, তারপর একটা নির্দিষ্ট সময় দাও, যেমন এক ঘণ্টা। সেই সময়ের মধ্যে আপডেট দিতেই হবে, কাজ শেষ না হলেও।",
+          "গলা নিচু রাখো, বাক্য ছোট রাখো। রাগের উত্তরে শান্ত গলাই সবচেয়ে শক্তিশালী।"
+        ]
+      },
+      "chunks": [
+        { "en": "I understand why you're upset.", "bn": "আপনি কেন বিরক্ত, আমি বুঝতে পারছি।", "note": "ধীরে, নিচু গলায় বলো। এই এক লাইনেই অর্ধেক রাগ কমে যায়।" },
+        { "en": "Thank you for telling me directly.", "bn": "সরাসরি আমাকে জানানোর জন্য ধন্যবাদ।" },
+        { "en": "Let me look into it right now.", "bn": "আমি এখনই বিষয়টা দেখছি।" },
+        { "en": "Could you tell me exactly what happened?", "bn": "ঠিক কী হয়েছিল, একটু বলবেন?", "note": "এরপর চুপ করে পুরোটা শোনো, মাঝে থামিও না। দরকার হলে নোট নাও।" },
+        { "en": "So the problem is that customers aren't getting the confirmation email, right?", "bn": "তাহলে সমস্যাটা হলো, কাস্টমাররা কনফার্মেশন ইমেইল পাচ্ছেন না, তাই তো?", "note": "সমস্যাটা নিজের ভাষায় আবার বলো। এতে ক্লায়েন্ট বোঝে তুমি সত্যিই শুনেছ।" },
+        { "en": "I'll update you within an hour, even if it's not fixed yet.", "bn": "এক ঘণ্টার মধ্যে আপনাকে আপডেট দেব, ঠিক না হলেও।", "note": "নির্দিষ্ট সময় দাও আর সেটা রাখো। কথা রাখাটাই আস্থা ফেরায়।" }
+      ],
+      "dialogue": {
+        "setting": "ক্লায়েন্ট রেগে কল করেছে, কারণ তার বুকিং সাইটে টাকা দেওয়ার পরও গ্রাহকরা কনফার্মেশন ইমেইল পাচ্ছে না।",
+        "otherName": "David",
+        "otherRole": "একটা ট্যুর কোম্পানির মালিক",
+        "lines": [
+          { "who": "other", "en": "This is really frustrating. Three customers called me today. They booked a tour and got nothing.", "bn": "এটা সত্যিই বিরক্তিকর। আজ তিনজন কাস্টমার আমাকে ফোন করেছে। তারা ট্যুর বুক করেছে, কিন্তু কিছুই পায়নি।" },
+          { "who": "you", "en": "I understand why you're upset. Could you tell me exactly what happened?", "bn": "আপনি কেন বিরক্ত, আমি বুঝতে পারছি। ঠিক কী হয়েছিল, একটু বলবেন?" },
+          { "who": "other", "en": "They paid on the website, but they didn't get any email. Now they think it's a scam.", "bn": "তারা ওয়েবসাইটে টাকা দিয়েছে, কিন্তু কোনো ইমেইল পায়নি। এখন তারা ভাবছে এটা প্রতারণা।" },
+          { "who": "you", "en": "So the problem is that customers aren't getting the confirmation email, right?", "bn": "তাহলে সমস্যাটা হলো, কাস্টমাররা কনফার্মেশন ইমেইল পাচ্ছেন না, তাই তো?" },
+          { "who": "other", "en": "Yes. And this is the busiest week of the year.", "bn": "হ্যাঁ। আর এটা বছরের সবচেয়ে ব্যস্ত সপ্তাহ।" },
+          { "who": "you", "en": "Thank you for telling me directly. Let me look into it right now.", "bn": "সরাসরি আমাকে জানানোর জন্য ধন্যবাদ। আমি এখনই বিষয়টা দেখছি।" },
+          { "who": "other", "en": "Okay. How long will it take?", "bn": "আচ্ছা। কতক্ষণ লাগবে?" },
+          { "who": "you", "en": "I'll update you within an hour, even if it's not fixed yet. For now, I'll send those three customers their booking details myself.", "bn": "এক ঘণ্টার মধ্যে আপনাকে আপডেট দেব, ঠিক না হলেও। আপাতত ওই তিনজন কাস্টমারকে আমি নিজেই বুকিংয়ের বিস্তারিত পাঠিয়ে দিচ্ছি।" }
+        ]
+      },
+      "speak": {
+        "prompt": "একজন SEO ক্লায়েন্ট রেগে বলছে, \"I've paid you for three months and I see no results\"। চার ধাপে সামলাও: তার অনুভূতি বুঝেছ বলো, সমস্যাটা আবার বলো, ধন্যবাদ দাও, তারপর কী করবে আর কবে জানাবে। শান্ত গলায়, ছোট বাক্যে।",
+        "frame": [
+          "I understand why …",
+          "So the problem is …",
+          "Thank you for …",
+          "Let me …",
+          "I'll update you …"
+        ],
+        "seconds": 120,
+        "sample": "I understand why you're upset, Chen. Three months is a long time, and you want to see results. So the problem is that you don't see more customers from Google yet, right? Thank you for telling me directly. I'd much rather hear it now than later. Let me look into it right now and check your numbers. Some of your pages are already moving up, but I know that's not enough for you. Here's what I'll do. I'll check every page this afternoon. I'll update you tomorrow before noon with a short report on what has improved, what hasn't, and what I'll change next month. Is that okay with you?"
+      },
+      "mission": "তুমি কোনোদিন পেয়েছ বা নিজে করেছ, এমন একটা অভিযোগ মনে করো। আয়নার সামনে চার ধাপে উত্তর দাও: শোনা, আবার বলা, ধন্যবাদ, কাজ আর সময়। গলা নিচু রাখো, বাক্য ছোট রাখো।"
+    }
+  ],
+  "checkpoint": {
+    "id": "w06cp",
+    "title": "সপ্তাহ ৬ চেকপয়েন্ট",
+    "intro": "এই সপ্তাহে শিখলে কঠিন মুহূর্তে শান্ত থাকার ভাষা: সমস্যা বোঝানো, খারাপ খবর, দুঃখ প্রকাশ, বিকল্প, না বলা আর অভিযোগ সামলানো। এগুলো পারলে ভুল হলেও ক্লায়েন্ট তোমাকে ভরসা করবে।",
+    "selfCheck": [
+      "আমি এখন একটা বাগ বা সমস্যা চার ধাপে সহজ করে বোঝাতে পারি।",
+      "আমি এখন দেরির খবর আগেভাগে, কারণ আর নতুন পরিকল্পনাসহ দিতে পারি।",
+      "আমি এখন একবার দুঃখ প্রকাশ করে, দায় নিয়ে, সমাধানের কথা বলতে পারি।",
+      "আমি এখন দুটো বিকল্প দিয়ে পরামর্শ জানাতে আর ভদ্রভাবে না বলতে পারি।",
+      "আমি এখন রাগী ক্লায়েন্টের অভিযোগ শান্তভাবে শুনে কী করব আর কবে জানাব তা বলতে পারি।"
+    ],
+    "talk": {
+      "prompt": "ধরো ক্লায়েন্টের অনলাইন দোকানে দুই দিন ধরে পেমেন্ট ঠিকমতো কাজ করছে না, আর ভুলটা কিছুটা তোমার। তিন মিনিটে পুরো কথাটা বলো: সমস্যা কী, খবরটা, দুঃখ প্রকাশ আর দায় নেওয়া, দুটো বিকল্প, তোমার পরামর্শ, আর পরের আপডেট কবে।",
+      "frame": [
+        "I have an update, and …",
+        "There's a problem with …",
+        "I'm sorry about …",
+        "We have two options …",
+        "I'd suggest …",
+        "I'll update you …"
+      ],
+      "seconds": 180
+    },
+    "roleplay": {
+      "title": "দেরির খবর আর অসন্তুষ্ট ক্লায়েন্ট",
+      "scenario": "তোমার ক্লায়েন্টের নতুন অনলাইন দোকানের লঞ্চ পিছিয়ে যাচ্ছে, আর সে এমন একটা বাড়তি কাজও চাইছে যেটা এখন সম্ভব না। শান্ত থেকে খবর দাও, দায় নাও, বিকল্প দাও আর ভদ্রভাবে না বলো।",
+      "prompt": "Let's do a speaking practice. You are Chen, the owner of a small furniture store in Vancouver. I am your web developer from Bangladesh. Your new online store was supposed to launch this Friday, and I am calling to tell you it will be a few days late. You are disappointed and a little angry, because you already paid for ads. Complain once or twice, but calm down if I answer well. Later in the call, ask me to add a new feature before the launch, so I can practice saying no politely and offering options. Speak simple English at a calm pace. Say one or two sentences at a time, and ask only one question at a time. Then wait for my answer. Do not correct my mistakes during the conversation. After about eight exchanges, or when I say \"feedback please\", stop the role-play and give me feedback in simple English: two things I did well, and three sentences I said, each with a more natural way to say it. Answer my call with a short hello, then let me speak."
+    }
+  }
+}
