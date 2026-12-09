@@ -1,0 +1,49 @@
+/*
+  Learning screens: home, course map, lesson, checkpoint, review.
+  Widgets live in src/components/lesson/. The ruled .sheet (components.css) is kept for the one
+  English line the learner is about to say; everything here stays quiet around it.
+    learn-lesson.css    step indicator, step controls, reveal card, speech check, timed talk
+    learn-dialogue.css  dialogue lines, play all, the learner's turn
+    learn-pages.css     home, course map, checkpoint, review summary
+*/
+
+@import url("./learn-lesson.css");
+@import url("./learn-dialogue.css");
+@import url("./learn-pages.css");
+
+/* Shared by several learning screens */
+
+.next-actions .row > .btn {
+  flex: 1 1 auto;
+}
+
+.done-list__row {
+  min-height: var(--touch);
+}
+
+.done-list__tick,
+.map-row__done {
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 2rem;
+  height: 2rem;
+  border-radius: var(--radius-pill);
+  background: var(--tick-wash);
+  color: var(--tick);
+}
+
+.frame-list__item {
+  padding: var(--s2) var(--s1);
+  font-size: var(--text-lg);
+  line-height: var(--leading-tight);
+}
+
+/* Revealed answers and newly added lines settle in; reduced motion turns this off in base.css. */
+
+@keyframes learn-rise {
+  from {
+    opacity: 0;
+    transform: translateY(0.375rem);
+  }
+}

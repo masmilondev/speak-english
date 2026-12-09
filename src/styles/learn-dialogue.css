@@ -1,0 +1,80 @@
+/* Dialogue: the other person on paper shade, the learner on white with a pen-blue edge. */
+
+.dlg {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s3);
+}
+
+.dlg-line {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s3);
+  padding: var(--s3) var(--s3) var(--s3) var(--s4);
+  border-radius: var(--radius-sheet);
+}
+
+.dlg-line--other {
+  margin-right: var(--s5);
+  background: var(--paper-shade);
+}
+
+.dlg-line--you {
+  margin-left: var(--s5);
+  border-left: 3px solid var(--pen);
+  background: var(--sheet);
+  box-shadow: var(--shadow-sheet);
+}
+
+.dlg-line.is-speaking {
+  outline: 2px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.dlg-turn .dlg-line {
+  scroll-margin-bottom: calc(var(--tabbar-height) + var(--s4) + env(safe-area-inset-bottom));
+  animation: learn-rise 200ms var(--ease);
+}
+
+.dlg-line__text {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.dlg-line__who {
+  color: var(--pencil);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.dlg-line__en {
+  font-family: var(--font-display);
+  font-size: var(--text-md);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.dlg-line--you .dlg-line__en {
+  color: var(--pen);
+}
+
+.dlg-line__bn {
+  color: var(--pencil);
+  font-size: var(--text-sm);
+}
+
+.dlg-line--hidden .dlg-line__bn {
+  color: var(--ink);
+  font-size: var(--text-md);
+}
+
+.dlg-line__actions {
+  padding-top: var(--s2);
+}
+
+.dlg-play {
+  align-self: flex-start;
+}
