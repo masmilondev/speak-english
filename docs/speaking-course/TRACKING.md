@@ -28,7 +28,7 @@ Update this file at every milestone. After a context compaction, read this befor
 | 2 Shell and design system | done: boots at `npm start`, shows the error state until views exist |
 | 3 Screens (wave 2) | done: 13 views, `npm test` 347 pass |
 | 4 Integration and verification | done: browser walk-through at phone size; on `dist/` the app loaded with the server stopped, and a rebuilt version showed the update offer and applied it |
-| 5 Publish | in progress: commit, push to `masmilondev/speak-english`, enable Pages |
+| 5 Publish | deployed: https://masmilondev.github.io/speak-english/ (version `cac2b23c5fe7`, 139 files cached by the service worker in desktop Chrome). Remaining: the user installs it on the phone and checks offline start, voice, microphone |
 
 ## Log
 
@@ -44,3 +44,5 @@ Update this file at every milestone. After a context compaction, read this befor
   for the tab bar, `bnDuration` input check, `resolveCard` returns null for a notebook entry with no English line.
 - Not verified by automation: real speech output, real speech recognition, real microphone recording, the
   install prompt on a phone. These need a check on the phone after the first deploy.
+- 2026-12-09: Pushed 8 commits to `main`, enabled Pages (Actions source), first deploy run succeeded. Live site
+  checked in desktop Chrome: lesson loads under the sub-path, service worker activated and controlling the page.

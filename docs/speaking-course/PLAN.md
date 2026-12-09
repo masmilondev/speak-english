@@ -84,7 +84,7 @@ Tiro Bangla (display, English sentences) and Anek Bangla (interface and body).
 ### Phase 5: Publish (needs the user's choices)
 - [x] `git init`, first commit
 - [x] GitHub repository: the user created `masmilondev/speak-english` (public)
-- [ ] Push, enable GitHub Pages with the Actions source, confirm the live link
+- [x] Push, enable GitHub Pages with the Actions source, confirm the live link: https://masmilondev.github.io/speak-english/
 - [ ] Install on the phone from Chrome and confirm offline start
 
 ## How to add lessons later
