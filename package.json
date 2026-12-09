@@ -1,0 +1,17 @@
+{
+  "name": "bolo-speak-english",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Bolo: an installable, offline English speaking course for Bangla speakers",
+  "scripts": {
+    "start": "node scripts/dev-server.mjs",
+    "test": "node --test",
+    "validate": "node scripts/validate-content.mjs",
+    "build": "node scripts/build-site.mjs",
+    "preview": "node scripts/dev-server.mjs --root dist --port 4174"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
